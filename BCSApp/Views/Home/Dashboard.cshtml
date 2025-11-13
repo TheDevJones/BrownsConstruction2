@@ -1,0 +1,275 @@
+﻿@model DashboardViewModel
+@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<div class="space-y-6">
+    <!-- Welcome Section -->
+    <div class="bg-gradient-to-r from-brand-navy to-brand-blue rounded-xl p-6 text-white">
+        <div class="flex items-center justify-between">
+            <div>
+                <h1 class="text-3xl font-bold mb-2">Welcome back, @Model.User.FirstName!</h1>
+                <p class="text-blue-100">Here's what's happening with your projects today.</p>
+            </div>
+            <div class="text-right">
+                <p class="text-sm text-blue-100">Role: @Model.User.Role</p>
+                <p class="text-sm text-blue-100">Company: @Model.User.Company</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Statistics Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-white rounded-xl p-6 shadow-lg border-l-4 border-brand-orange">
+            <div class="flex items-center justify-between">
+                <div>
+                    <p class="text-sm font-medium text-gray-600">Total Projects</p>
+                    <p class="text-3xl font-bold text-gray-900">@Model.TotalProjects</p>
+                </div>
+                <div class="w-12 h-12 bg-brand-orange bg-opacity-20 rounded-lg flex items-center justify-center">
+                    <i class="fas fa-project-diagram text-brand-orange text-xl"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-xl p-6 shadow-lg border-l-4 border-green-500">
+            <div class="flex items-center justify-between">
+                <div>
+                    <p class="text-sm font-medium text-gray-600">Active Projects</p>
+                    <p class="text-3xl font-bold text-gray-900">@Model.ActiveProjects</p>
+                </div>
+                <div class="w-12 h-12 bg-green-500 bg-opacity-20 rounded-lg flex items-center justify-center">
+                    <i class="fas fa-play-circle text-green-500 text-xl"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-xl p-6 shadow-lg border-l-4 border-blue-500">
+            <div class="flex items-center justify-between">
+                <div>
+                    <p class="text-sm font-medium text-gray-600">Maintenance Requests</p>
+                    <p class="text-3xl font-bold text-gray-900">@Model.TotalMaintenanceRequests</p>
+                </div>
+                <div class="w-12 h-12 bg-blue-500 bg-opacity-20 rounded-lg flex items-center justify-center">
+                    <i class="fas fa-tools text-blue-500 text-xl"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-xl p-6 shadow-lg border-l-4 border-red-500">
+            <div class="flex items-center justify-between">
+                <div>
+                    <p class="text-sm font-medium text-gray-600">Overdue Tasks</p>
+                    <p class="text-3xl font-bold text-gray-900">@Model.OverdueTasks</p>
+                </div>
+                <div class="w-12 h-12 bg-red-500 bg-opacity-20 rounded-lg flex items-center justify-center">
+                    <i class="fas fa-exclamation-triangle text-red-500 text-xl"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Charts Section -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <!-- Project Status Chart -->
+        <div class="bg-white rounded-xl p-6 shadow-lg">
+            <h3 class="text-lg font-semibold text-gray-900 mb-4">Project Status Distribution</h3>
+            <div class="relative h-64">
+                <canvas id="projectStatusChart"></canvas>
+            </div>
+        </div>
+
+        <!-- Task Status Chart -->
+        <div class="bg-white rounded-xl p-6 shadow-lg">
+            <h3 class="text-lg font-semibold text-gray-900 mb-4">Task Status Distribution</h3>
+            <div class="relative h-64">
+                <canvas id="taskStatusChart"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <!-- Recent Activity Section -->
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <!-- Recent Projects -->
+        <div class="bg-white rounded-xl p-6 shadow-lg">
+            <div class="flex items-center justify-between mb-4">
+                <h3 class="text-lg font-semibold text-gray-900">Recent Projects</h3>
+                <a asp-controller="Project" asp-action="Index" class="text-brand-blue hover:text-brand-orange text-sm font-medium">View All</a>
+            </div>
+            <div class="space-y-3">
+                @foreach (var project in Model.RecentProjects)
+                {
+                    <div class="flex items-center justify-between p-3 bg-gray-50 rounded-lg">
+                        <div>
+                            <p class="font-medium text-gray-900">@project.Name</p>
+                            <p class="text-sm text-gray-600">@project.Location</p>
+                        </div>
+                        <span class="px-2 py-1 text-xs font-medium rounded-full
+                            @(project.Status == "In Progress" ? "bg-green-100 text-green-800" :
+                              project.Status == "Planning" ? "bg-blue-100 text-blue-800" :
+                              project.Status == "Completed" ? "bg-gray-100 text-gray-800" :
+                              "bg-yellow-100 text-yellow-800")">
+                            @project.Status
+                        </span>
+                    </div>
+                }
+            </div>
+        </div>
+
+        <!-- Recent Maintenance Requests -->
+        <div class="bg-white rounded-xl p-6 shadow-lg">
+            <div class="flex items-center justify-between mb-4">
+                <h3 class="text-lg font-semibold text-gray-900">Recent Maintenance</h3>
+                <a asp-controller="Maintenance" asp-action="Index" class="text-brand-blue hover:text-brand-orange text-sm font-medium">View All</a>
+            </div>
+            <div class="space-y-3">
+                @foreach (var request in Model.RecentMaintenanceRequests)
+                {
+                    <div class="flex items-center justify-between p-3 bg-gray-50 rounded-lg">
+                        <div>
+                            <p class="font-medium text-gray-900">@request.Title</p>
+                            <p class="text-sm text-gray-600">@request.Location</p>
+                        </div>
+                        <span class="px-2 py-1 text-xs font-medium rounded-full
+                            @(request.Priority == "High" ? "bg-red-100 text-red-800" :
+                              request.Priority == "Medium" ? "bg-yellow-100 text-yellow-800" :
+                              "bg-gray-100 text-gray-800")">
+                            @request.Priority
+                        </span>
+                    </div>
+                }
+            </div>
+        </div>
+
+        <!-- Recent Tasks -->
+        <div class="bg-white rounded-xl p-6 shadow-lg">
+            <div class="flex items-center justify-between mb-4">
+                <h3 class="text-lg font-semibold text-gray-900">Recent Tasks</h3>
+                <a asp-controller="Task" asp-action="Index" class="text-brand-blue hover:text-brand-orange text-sm font-medium">View All</a>
+            </div>
+            <div class="space-y-3">
+                @foreach (var task in Model.RecentTasks)
+                {
+                    <div class="flex items-center justify-between p-3 bg-gray-50 rounded-lg">
+                        <div>
+                            <p class="font-medium text-gray-900">@task.Title</p>
+                            <p class="text-sm text-gray-600">Due: @task.DueDate.ToString("MMM dd")</p>
+                        </div>
+                        <span class="px-2 py-1 text-xs font-medium rounded-full
+                            @(task.Status == "Completed" ? "bg-green-100 text-green-800" :
+                              task.Status == "In Progress" ? "bg-blue-100 text-blue-800" :
+                              task.Status == "Pending" ? "bg-yellow-100 text-yellow-800" :
+                              "bg-red-100 text-red-800")">
+                            @task.Status
+                        </span>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="bg-white rounded-xl p-6 shadow-lg">
+        <h3 class="text-lg font-semibold text-gray-900 mb-4">Quick Actions</h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <a asp-controller="Project" asp-action="Create" class="flex flex-col items-center p-4 bg-gradient-to-r from-brand-orange to-brand-purple text-white rounded-lg hover:shadow-lg transition-all duration-200">
+                <i class="fas fa-plus-circle text-2xl mb-2"></i>
+                <span class="text-sm font-medium">New Project</span>
+            </a>
+            <a asp-controller="Maintenance" asp-action="Create" class="flex flex-col items-center p-4 bg-gradient-to-r from-blue-500 to-blue-600 text-white rounded-lg hover:shadow-lg transition-all duration-200">
+                <i class="fas fa-tools text-2xl mb-2"></i>
+                <span class="text-sm font-medium">Maintenance Request</span>
+            </a>
+            <a asp-controller="Task" asp-action="Create" class="flex flex-col items-center p-4 bg-gradient-to-r from-green-500 to-green-600 text-white rounded-lg hover:shadow-lg transition-all duration-200">
+                <i class="fas fa-tasks text-2xl mb-2"></i>
+                <span class="text-sm font-medium">New Task</span>
+            </a>
+            <a asp-controller="Document" asp-action="Upload" class="flex flex-col items-center p-4 bg-gradient-to-r from-purple-500 to-purple-600 text-white rounded-lg hover:shadow-lg transition-all duration-200">
+                <i class="fas fa-upload text-2xl mb-2"></i>
+                <span class="text-sm font-medium">Upload Document</span>
+            </a>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // Wait for DOM to be ready
+        document.addEventListener('DOMContentLoaded', function() {
+            // Project Status Chart
+            const projectStatusCtx = document.getElementById('projectStatusChart').getContext('2d');
+            const projectStatusData = @Html.Raw(Json.Serialize(Model.ProjectStatusChart));
+            
+            new Chart(projectStatusCtx, {
+                type: 'doughnut',
+                data: {
+                    labels: Object.keys(projectStatusData),
+                    datasets: [{
+                        data: Object.values(projectStatusData),
+                        backgroundColor: [
+                            '#FF6B35',
+                            '#3B82F6',
+                            '#10B981',
+                            '#F59E0B',
+                            '#EF4444'
+                        ],
+                        borderWidth: 2,
+                        borderColor: '#fff'
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: true,
+                    aspectRatio: 1.5,
+                    plugins: {
+                        legend: {
+                            position: 'bottom',
+                        }
+                    }
+                }
+            });
+
+            // Task Status Chart
+            const taskStatusCtx = document.getElementById('taskStatusChart').getContext('2d');
+            const taskStatusData = @Html.Raw(Json.Serialize(Model.TaskStatusChart));
+            
+            new Chart(taskStatusCtx, {
+                type: 'bar',
+                data: {
+                    labels: Object.keys(taskStatusData),
+                    datasets: [{
+                        label: 'Tasks',
+                        data: Object.values(taskStatusData),
+                        backgroundColor: [
+                            '#FF6B35',
+                            '#3B82F6',
+                            '#10B981',
+                            '#F59E0B',
+                            '#EF4444'
+                        ],
+                        borderRadius: 8,
+                        borderSkipped: false,
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: true,
+                    aspectRatio: 1.5,
+                    plugins: {
+                        legend: {
+                            display: false
+                        }
+                    },
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            ticks: {
+                                stepSize: 1
+                            }
+                        }
+                    }
+                }
+            });
+        });
+    </script>
+}

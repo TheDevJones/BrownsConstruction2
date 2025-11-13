@@ -1,0 +1,201 @@
+@{
+    ViewData["Title"] = "Admin Dashboard";
+    var stats = ViewBag.Stats as dynamic;
+}
+
+<div class="space-y-6">
+    <!-- Welcome Section -->
+    <div class="bg-gradient-to-r from-brand-navy to-brand-blue rounded-xl p-6 text-white">
+        <div class="flex items-center justify-between">
+            <div>
+                <h1 class="text-3xl font-bold mb-2">Admin Dashboard</h1>
+                <p class="text-blue-100">Oversee all operations and manage the system</p>
+            </div>
+            <div class="flex space-x-4">
+                <a asp-action="Users" class="px-4 py-2 bg-white bg-opacity-20 rounded-lg hover:bg-opacity-30 transition-colors">
+                    <i class="fas fa-users mr-2"></i> Manage Users
+                </a>
+                <a asp-action="AssignmentManager" class="px-4 py-2 bg-white bg-opacity-20 rounded-lg hover:bg-opacity-30 transition-colors">
+                    <i class="fas fa-user-tie mr-2"></i> Assignments
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Statistics Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-white rounded-xl p-6 shadow-lg border-l-4 border-brand-orange">
+            <div class="flex items-center justify-between">
+                <div>
+                    <p class="text-sm font-medium text-gray-600">Total Users</p>
+                    <p class="text-3xl font-bold text-gray-900">@stats?.TotalUsers</p>
+                </div>
+                <div class="w-12 h-12 bg-brand-orange bg-opacity-20 rounded-lg flex items-center justify-center">
+                    <i class="fas fa-users text-brand-orange text-xl"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-xl p-6 shadow-lg border-l-4 border-green-500">
+            <div class="flex items-center justify-between">
+                <div>
+                    <p class="text-sm font-medium text-gray-600">Total Projects</p>
+                    <p class="text-3xl font-bold text-gray-900">@stats?.TotalProjects</p>
+                </div>
+                <div class="w-12 h-12 bg-green-500 bg-opacity-20 rounded-lg flex items-center justify-center">
+                    <i class="fas fa-project-diagram text-green-500 text-xl"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-xl p-6 shadow-lg border-l-4 border-blue-500">
+            <div class="flex items-center justify-between">
+                <div>
+                    <p class="text-sm font-medium text-gray-600">Maintenance Requests</p>
+                    <p class="text-3xl font-bold text-gray-900">@stats?.TotalMaintenanceRequests</p>
+                </div>
+                <div class="w-12 h-12 bg-blue-500 bg-opacity-20 rounded-lg flex items-center justify-center">
+                    <i class="fas fa-tools text-blue-500 text-xl"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-xl p-6 shadow-lg border-l-4 border-red-500">
+            <div class="flex items-center justify-between">
+                <div>
+                    <p class="text-sm font-medium text-gray-600">Pending Maintenance</p>
+                    <p class="text-3xl font-bold text-gray-900">@stats?.PendingMaintenance</p>
+                </div>
+                <div class="w-12 h-12 bg-red-500 bg-opacity-20 rounded-lg flex items-center justify-center">
+                    <i class="fas fa-exclamation-triangle text-red-500 text-xl"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <a asp-action="Users" class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow border-2 border-transparent hover:border-brand-orange">
+            <div class="flex flex-col items-center text-center">
+                <div class="w-16 h-16 bg-brand-orange bg-opacity-20 rounded-full flex items-center justify-center mb-4">
+                    <i class="fas fa-user-plus text-brand-orange text-2xl"></i>
+                </div>
+                <h3 class="text-lg font-semibold text-gray-900 mb-2">Register Users</h3>
+                <p class="text-sm text-gray-600">Create new user accounts</p>
+            </div>
+        </a>
+
+        <a asp-controller="Message" asp-action="Index" class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow border-2 border-transparent hover:border-brand-blue">
+            <div class="flex flex-col items-center text-center">
+                <div class="w-16 h-16 bg-brand-blue bg-opacity-20 rounded-full flex items-center justify-center mb-4">
+                    <i class="fas fa-envelope text-brand-blue text-2xl"></i>
+                </div>
+                <h3 class="text-lg font-semibold text-gray-900 mb-2">Messaging</h3>
+                <p class="text-sm text-gray-600">Send and manage messages</p>
+            </div>
+        </a>
+
+        <a asp-action="Reports" class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow border-2 border-transparent hover:border-purple-500">
+            <div class="flex flex-col items-center text-center">
+                <div class="w-16 h-16 bg-purple-500 bg-opacity-20 rounded-full flex items-center justify-center mb-4">
+                    <i class="fas fa-chart-bar text-purple-500 text-2xl"></i>
+                </div>
+                <h3 class="text-lg font-semibold text-gray-900 mb-2">Reports Panel</h3>
+                <p class="text-sm text-gray-600">View and generate reports</p>
+            </div>
+        </a>
+
+        <a asp-action="AssignmentManager" class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow border-2 border-transparent hover:border-green-500">
+            <div class="flex flex-col items-center text-center">
+                <div class="w-16 h-16 bg-green-500 bg-opacity-20 rounded-full flex items-center justify-center mb-4">
+                    <i class="fas fa-user-tie text-green-500 text-2xl"></i>
+                </div>
+                <h3 class="text-lg font-semibold text-gray-900 mb-2">Assignment Manager</h3>
+                <p class="text-sm text-gray-600">Assign contractors and roles</p>
+            </div>
+        </a>
+    </div>
+
+    <!-- Charts Section -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="bg-white rounded-xl p-6 shadow-lg overflow-hidden">
+            <h3 class="text-lg font-semibold text-gray-900 mb-4">Users by Role</h3>
+            <div class="relative h-64 w-full overflow-hidden">
+                <canvas id="usersByRoleChart" style="max-width: 100%; max-height: 100%;"></canvas>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-xl p-6 shadow-lg overflow-hidden">
+            <h3 class="text-lg font-semibold text-gray-900 mb-4">Maintenance by Status</h3>
+            <div class="relative h-64 w-full overflow-hidden">
+                <canvas id="maintenanceStatusChart" style="max-width: 100%; max-height: 100%;"></canvas>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Users by Role Chart
+            const usersByRoleData = @Html.Raw(Json.Serialize(stats?.UsersByRole));
+            if (usersByRoleData) {
+                const ctx1 = document.getElementById('usersByRoleChart').getContext('2d');
+                new Chart(ctx1, {
+                    type: 'doughnut',
+                    data: {
+                        labels: usersByRoleData.map(u => u.role),
+                        datasets: [{
+                            data: usersByRoleData.map(u => u.count),
+                            backgroundColor: ['#FF6B35', '#3B82F6', '#10B981', '#F59E0B']
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: true,
+                        aspectRatio: 2,
+                        plugins: {
+                            legend: {
+                                position: 'bottom'
+                            }
+                        }
+                    }
+                });
+            }
+
+            // Maintenance by Status Chart
+            const maintenanceStatusData = @Html.Raw(Json.Serialize(stats?.MaintenanceByStatus));
+            if (maintenanceStatusData) {
+                const ctx2 = document.getElementById('maintenanceStatusChart').getContext('2d');
+                new Chart(ctx2, {
+                    type: 'bar',
+                    data: {
+                        labels: maintenanceStatusData.map(m => m.status),
+                        datasets: [{
+                            label: 'Maintenance Requests',
+                            data: maintenanceStatusData.map(m => m.count),
+                            backgroundColor: '#3B82F6'
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: true,
+                        aspectRatio: 2,
+                        plugins: {
+                            legend: {
+                                display: false
+                            }
+                        },
+                        scales: {
+                            y: {
+                                beginAtZero: true
+                            }
+                        }
+                    }
+                });
+            }
+        });
+    </script>
+}
+
+

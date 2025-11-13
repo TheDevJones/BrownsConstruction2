@@ -1,0 +1,7 @@
+@model ApplicationUser?
+@{
+    var userRole = Model?.Role ?? "Guest";
+    var userName = Model != null ? $"{Model.FirstName} {Model.LastName}" : "Guest";
+}
+
+

@@ -1,0 +1,1240 @@
+2025-11-07 18:57:09.896 +02:00 [INF] User profile is available. Using 'C:\Users\atleh\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-07 18:57:10.967 +02:00 [WRN] The foreign key property 'DocumentAccess.DocumentId1' was created in shadow state because a conflicting property with the simple name 'DocumentId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-11-07 18:57:10.974 +02:00 [WRN] The foreign key property 'Invoice.QuotationId1' was created in shadow state because a conflicting property with the simple name 'QuotationId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-11-07 18:57:13.106 +02:00 [INF] Executed DbCommand (20ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [AspNetUsers] AS [a]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-11-07 18:57:13.124 +02:00 [INF] Database already contains users, skipping seeding
+2025-11-07 18:57:13.208 +02:00 [INF] Creating key {0f6a831a-d363-43af-b988-9e149180b1ed} with creation date 2025-11-07 16:57:13Z, activation date 2025-11-07 16:57:13Z, and expiration date 2026-02-05 16:57:13Z.
+2025-11-07 18:57:13.220 +02:00 [INF] Writing data to file 'C:\Users\atleh\AppData\Local\ASP.NET\DataProtection-Keys\key-0f6a831a-d363-43af-b988-9e149180b1ed.xml'.
+2025-11-07 18:57:13.417 +02:00 [INF] Now listening on: https://localhost:5001
+2025-11-07 18:57:13.418 +02:00 [INF] Now listening on: http://localhost:5000
+2025-11-07 18:57:13.452 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-07 18:57:13.454 +02:00 [INF] Hosting environment: Development
+2025-11-07 18:57:13.455 +02:00 [INF] Content root path: C:\Users\atleh\Downloads\BCSApp_With_API_Integrated\Brown-s-Construction-Services-main\BCSApp
+2025-11-07 18:57:14.618 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/ - null null
+2025-11-07 18:57:15.172 +02:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-11-07 18:57:15.197 +02:00 [INF] AuthenticationScheme: Identity.Application was challenged.
+2025-11-07 18:57:15.205 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/ - 302 0 null 606.7739ms
+2025-11-07 18:57:15.213 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Account/Login?ReturnUrl=%2F - null null
+2025-11-07 18:57:15.236 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.AccountController.Login (BCSApp)'
+2025-11-07 18:57:15.272 +02:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(System.String) on controller BCSApp.Controllers.AccountController (BCSApp).
+2025-11-07 18:57:15.327 +02:00 [INF] Executing ViewResult, running view Login.
+2025-11-07 18:57:15.581 +02:00 [INF] Executed ViewResult - view Login executed in 252.7927ms.
+2025-11-07 18:57:15.592 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/lib/jquery-validation/dist/jquery.validate.min.js - null null
+2025-11-07 18:57:15.594 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 18:57:15.594 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js - null null
+2025-11-07 18:57:15.603 +02:00 [INF] Executed action BCSApp.Controllers.AccountController.Login (BCSApp) in 323.5328ms
+2025-11-07 18:57:15.629 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 35.6116ms
+2025-11-07 18:57:15.633 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.AccountController.Login (BCSApp)'
+2025-11-07 18:57:15.661 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Account/Login?ReturnUrl=%2F - 200 null text/html; charset=utf-8 447.708ms
+2025-11-07 18:57:15.749 +02:00 [INF] Sending file. Request path: '/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js'. Physical path: 'C:\Users\atleh\Downloads\BCSApp_With_API_Integrated\Brown-s-Construction-Services-main\BCSApp\wwwroot\lib\jquery-validation-unobtrusive\jquery.validate.unobtrusive.min.js'
+2025-11-07 18:57:15.749 +02:00 [INF] Sending file. Request path: '/lib/jquery-validation/dist/jquery.validate.min.js'. Physical path: 'C:\Users\atleh\Downloads\BCSApp_With_API_Integrated\Brown-s-Construction-Services-main\BCSApp\wwwroot\lib\jquery-validation\dist\jquery.validate.min.js'
+2025-11-07 18:57:15.752 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js - 200 5824 text/javascript 159.1377ms
+2025-11-07 18:57:15.754 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/lib/jquery-validation/dist/jquery.validate.min.js - 200 24601 text/javascript 162.3305ms
+2025-11-07 18:57:15.759 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 18:57:15.865 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 106.1791ms
+2025-11-07 18:57:15.981 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/favicon.ico - null null
+2025-11-07 18:57:16.012 +02:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'C:\Users\atleh\Downloads\BCSApp_With_API_Integrated\Brown-s-Construction-Services-main\BCSApp\wwwroot\favicon.ico'
+2025-11-07 18:57:16.018 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/favicon.ico - 200 5430 image/x-icon 37.5754ms
+2025-11-07 18:57:29.710 +02:00 [INF] Request starting HTTP/2 POST https://localhost:5001/Account/Login - application/x-www-form-urlencoded 247
+2025-11-07 18:57:29.732 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.AccountController.Login (BCSApp)'
+2025-11-07 18:57:29.757 +02:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(BCSApp.Models.LoginViewModel, System.String) on controller BCSApp.Controllers.AccountController (BCSApp).
+2025-11-07 18:57:30.054 +02:00 [INF] Executed DbCommand (101ms) [Parameters=[@__normalizedUserName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedUserName] = @__normalizedUserName_0
+2025-11-07 18:57:30.543 +02:00 [INF] Executed DbCommand (3ms) [Parameters=[@__user_Id_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[Id], [a].[ClaimType], [a].[ClaimValue], [a].[UserId]
+FROM [AspNetUserClaims] AS [a]
+WHERE [a].[UserId] = @__user_Id_0
+2025-11-07 18:57:30.635 +02:00 [INF] Executed DbCommand (7ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2025-11-07 18:57:30.670 +02:00 [INF] Executed DbCommand (3ms) [Parameters=[@__normalizedName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @__normalizedName_0
+2025-11-07 18:57:30.719 +02:00 [INF] Executed DbCommand (5ms) [Parameters=[@__role_Id_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[ClaimType], [a].[ClaimValue]
+FROM [AspNetRoleClaims] AS [a]
+WHERE [a].[RoleId] = @__role_Id_0
+2025-11-07 18:57:30.741 +02:00 [INF] AuthenticationScheme: Identity.Application signed in.
+2025-11-07 18:57:30.751 +02:00 [INF] Executing RedirectResult, redirecting to /Home/Dashboard.
+2025-11-07 18:57:30.753 +02:00 [INF] Executed action BCSApp.Controllers.AccountController.Login (BCSApp) in 983.9556ms
+2025-11-07 18:57:30.757 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.AccountController.Login (BCSApp)'
+2025-11-07 18:57:30.762 +02:00 [INF] Request finished HTTP/2 POST https://localhost:5001/Account/Login - 302 0 null 1051.4986ms
+2025-11-07 18:57:30.766 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Home/Dashboard - null null
+2025-11-07 18:57:30.796 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.HomeController.Dashboard (BCSApp)'
+2025-11-07 18:57:30.802 +02:00 [INF] Route matched with {action = "Dashboard", controller = "Home"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Dashboard() on controller BCSApp.Controllers.HomeController (BCSApp).
+2025-11-07 18:57:30.925 +02:00 [INF] Executed DbCommand (3ms) [Parameters=[@__p_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[Id] = @__p_0
+2025-11-07 18:57:30.982 +02:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Projects] AS [p]
+2025-11-07 18:57:31.000 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Projects] AS [p]
+WHERE [p].[Status] = N'In Progress'
+2025-11-07 18:57:31.015 +02:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [MaintenanceRequests] AS [m]
+2025-11-07 18:57:31.027 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [MaintenanceRequests] AS [m]
+WHERE [m].[Status] = N'Pending'
+2025-11-07 18:57:31.044 +02:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Tasks] AS [t]
+2025-11-07 18:57:31.060 +02:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Tasks] AS [t]
+WHERE [t].[DueDate] < GETDATE() AND [t].[Status] <> N'Completed'
+2025-11-07 18:57:31.128 +02:00 [INF] Executed DbCommand (5ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Id], [t].[ActualCost], [t].[Budget], [t].[ClientId], [t].[CreatedAt], [t].[Description], [t].[EndDate], [t].[Location], [t].[Name], [t].[ProjectManagerId], [t].[StartDate], [t].[Status], [t].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName], [a0].[Id], [a0].[AccessFailedCount], [a0].[Address], [a0].[Company], [a0].[ConcurrencyStamp], [a0].[CreatedAt], [a0].[Email], [a0].[EmailConfirmed], [a0].[FirstName], [a0].[IsActive], [a0].[LastName], [a0].[LockoutEnabled], [a0].[LockoutEnd], [a0].[NormalizedEmail], [a0].[NormalizedUserName], [a0].[PasswordHash], [a0].[Phone], [a0].[PhoneNumber], [a0].[PhoneNumberConfirmed], [a0].[Role], [a0].[SecurityStamp], [a0].[TwoFactorEnabled], [a0].[UpdatedAt], [a0].[UserName]
+FROM (
+    SELECT TOP(@__p_0) [p].[Id], [p].[ActualCost], [p].[Budget], [p].[ClientId], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Location], [p].[Name], [p].[ProjectManagerId], [p].[StartDate], [p].[Status], [p].[UpdatedAt]
+    FROM [Projects] AS [p]
+    ORDER BY [p].[CreatedAt] DESC
+) AS [t]
+LEFT JOIN [AspNetUsers] AS [a] ON [t].[ProjectManagerId] = [a].[Id]
+LEFT JOIN [AspNetUsers] AS [a0] ON [t].[ClientId] = [a0].[Id]
+ORDER BY [t].[CreatedAt] DESC
+2025-11-07 18:57:31.218 +02:00 [INF] Executed DbCommand (4ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Id], [t].[ActualCost], [t].[AssignedToId], [t].[ClientId], [t].[CompletedAt], [t].[CreatedAt], [t].[Description], [t].[DueDate], [t].[EstimatedCost], [t].[Location], [t].[Priority], [t].[ProjectId], [t].[PropertyType], [t].[Status], [t].[Title], [t].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName], [a0].[Id], [a0].[AccessFailedCount], [a0].[Address], [a0].[Company], [a0].[ConcurrencyStamp], [a0].[CreatedAt], [a0].[Email], [a0].[EmailConfirmed], [a0].[FirstName], [a0].[IsActive], [a0].[LastName], [a0].[LockoutEnabled], [a0].[LockoutEnd], [a0].[NormalizedEmail], [a0].[NormalizedUserName], [a0].[PasswordHash], [a0].[Phone], [a0].[PhoneNumber], [a0].[PhoneNumberConfirmed], [a0].[Role], [a0].[SecurityStamp], [a0].[TwoFactorEnabled], [a0].[UpdatedAt], [a0].[UserName]
+FROM (
+    SELECT TOP(@__p_0) [m].[Id], [m].[ActualCost], [m].[AssignedToId], [m].[ClientId], [m].[CompletedAt], [m].[CreatedAt], [m].[Description], [m].[DueDate], [m].[EstimatedCost], [m].[Location], [m].[Priority], [m].[ProjectId], [m].[PropertyType], [m].[Status], [m].[Title], [m].[UpdatedAt]
+    FROM [MaintenanceRequests] AS [m]
+    ORDER BY [m].[CreatedAt] DESC
+) AS [t]
+INNER JOIN [AspNetUsers] AS [a] ON [t].[ClientId] = [a].[Id]
+LEFT JOIN [AspNetUsers] AS [a0] ON [t].[AssignedToId] = [a0].[Id]
+ORDER BY [t].[CreatedAt] DESC
+2025-11-07 18:57:31.262 +02:00 [INF] Executed DbCommand (7ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [t0].[Id], [t0].[ActualCost], [t0].[AssignedToId], [t0].[CompletedAt], [t0].[CreatedAt], [t0].[CreatedById], [t0].[Description], [t0].[DueDate], [t0].[EstimatedCost], [t0].[MaintenanceRequestId], [t0].[Priority], [t0].[ProjectPhaseId], [t0].[Status], [t0].[Title], [t0].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName], [a0].[Id], [a0].[AccessFailedCount], [a0].[Address], [a0].[Company], [a0].[ConcurrencyStamp], [a0].[CreatedAt], [a0].[Email], [a0].[EmailConfirmed], [a0].[FirstName], [a0].[IsActive], [a0].[LastName], [a0].[LockoutEnabled], [a0].[LockoutEnd], [a0].[NormalizedEmail], [a0].[NormalizedUserName], [a0].[PasswordHash], [a0].[Phone], [a0].[PhoneNumber], [a0].[PhoneNumberConfirmed], [a0].[Role], [a0].[SecurityStamp], [a0].[TwoFactorEnabled], [a0].[UpdatedAt], [a0].[UserName]
+FROM (
+    SELECT TOP(@__p_0) [t].[Id], [t].[ActualCost], [t].[AssignedToId], [t].[CompletedAt], [t].[CreatedAt], [t].[CreatedById], [t].[Description], [t].[DueDate], [t].[EstimatedCost], [t].[MaintenanceRequestId], [t].[Priority], [t].[ProjectPhaseId], [t].[Status], [t].[Title], [t].[UpdatedAt]
+    FROM [Tasks] AS [t]
+    ORDER BY [t].[CreatedAt] DESC
+) AS [t0]
+INNER JOIN [AspNetUsers] AS [a] ON [t0].[AssignedToId] = [a].[Id]
+INNER JOIN [AspNetUsers] AS [a0] ON [t0].[CreatedById] = [a0].[Id]
+ORDER BY [t0].[CreatedAt] DESC
+2025-11-07 18:57:31.443 +02:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[Status], COUNT(*) AS [Count]
+FROM [Projects] AS [p]
+GROUP BY [p].[Status]
+2025-11-07 18:57:31.470 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [m].[Priority], COUNT(*) AS [Count]
+FROM [MaintenanceRequests] AS [m]
+GROUP BY [m].[Priority]
+2025-11-07 18:57:31.484 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Status], COUNT(*) AS [Count]
+FROM [Tasks] AS [t]
+GROUP BY [t].[Status]
+2025-11-07 18:57:31.501 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[Id], [p].[ActualCost], [p].[Budget], [p].[ClientId], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Location], [p].[Name], [p].[ProjectManagerId], [p].[StartDate], [p].[Status], [p].[UpdatedAt]
+FROM [Projects] AS [p]
+2025-11-07 18:57:31.513 +02:00 [INF] Executing ViewResult, running view Dashboard.
+2025-11-07 18:57:31.698 +02:00 [INF] Executed ViewResult - view Dashboard executed in 186.5845ms.
+2025-11-07 18:57:31.705 +02:00 [INF] Executed action BCSApp.Controllers.HomeController.Dashboard (BCSApp) in 897.7801ms
+2025-11-07 18:57:31.710 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.HomeController.Dashboard (BCSApp)'
+2025-11-07 18:57:31.711 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 18:57:31.715 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Home/Dashboard - 200 null text/html; charset=utf-8 949.2468ms
+2025-11-07 18:57:31.723 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 11.7949ms
+2025-11-07 18:57:31.727 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 18:57:31.761 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 34.3956ms
+2025-11-07 18:57:41.429 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Project - null null
+2025-11-07 18:57:41.447 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.ProjectController.Index (BCSApp)'
+2025-11-07 18:57:41.459 +02:00 [INF] Route matched with {action = "Index", controller = "Project"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller BCSApp.Controllers.ProjectController (BCSApp).
+2025-11-07 18:57:41.489 +02:00 [INF] Executed DbCommand (9ms) [Parameters=[@__p_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[Id] = @__p_0
+2025-11-07 18:57:41.564 +02:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[Id], [p].[ActualCost], [p].[Budget], [p].[ClientId], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Location], [p].[Name], [p].[ProjectManagerId], [p].[StartDate], [p].[Status], [p].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName], [a0].[Id], [a0].[AccessFailedCount], [a0].[Address], [a0].[Company], [a0].[ConcurrencyStamp], [a0].[CreatedAt], [a0].[Email], [a0].[EmailConfirmed], [a0].[FirstName], [a0].[IsActive], [a0].[LastName], [a0].[LockoutEnabled], [a0].[LockoutEnd], [a0].[NormalizedEmail], [a0].[NormalizedUserName], [a0].[PasswordHash], [a0].[Phone], [a0].[PhoneNumber], [a0].[PhoneNumberConfirmed], [a0].[Role], [a0].[SecurityStamp], [a0].[TwoFactorEnabled], [a0].[UpdatedAt], [a0].[UserName], [p0].[Id], [p0].[ActualCost], [p0].[Budget], [p0].[CreatedAt], [p0].[Description], [p0].[EndDate], [p0].[Name], [p0].[Order], [p0].[ProjectId], [p0].[StartDate], [p0].[Status], [p0].[UpdatedAt]
+FROM [Projects] AS [p]
+LEFT JOIN [AspNetUsers] AS [a] ON [p].[ProjectManagerId] = [a].[Id]
+LEFT JOIN [AspNetUsers] AS [a0] ON [p].[ClientId] = [a0].[Id]
+LEFT JOIN [ProjectPhases] AS [p0] ON [p].[Id] = [p0].[ProjectId]
+ORDER BY [p].[Id], [a].[Id], [a0].[Id]
+2025-11-07 18:57:41.580 +02:00 [INF] Executing ViewResult, running view Index.
+2025-11-07 18:57:41.616 +02:00 [INF] Executed ViewResult - view Index executed in 36.4683ms.
+2025-11-07 18:57:41.626 +02:00 [INF] Executed action BCSApp.Controllers.ProjectController.Index (BCSApp) in 161.3155ms
+2025-11-07 18:57:41.633 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.ProjectController.Index (BCSApp)'
+2025-11-07 18:57:41.634 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 18:57:41.635 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 18:57:41.637 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Project - 200 null text/html; charset=utf-8 208.6815ms
+2025-11-07 18:57:41.673 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 38.0375ms
+2025-11-07 18:57:41.677 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 42.3372ms
+2025-11-07 19:20:46.344 +02:00 [INF] User profile is available. Using 'C:\Users\atleh\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-07 19:20:48.322 +02:00 [WRN] The foreign key property 'DocumentAccess.DocumentId1' was created in shadow state because a conflicting property with the simple name 'DocumentId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-11-07 19:20:48.330 +02:00 [WRN] The foreign key property 'Invoice.QuotationId1' was created in shadow state because a conflicting property with the simple name 'QuotationId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-11-07 19:20:50.776 +02:00 [INF] Executed DbCommand (56ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [AspNetUsers] AS [a]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-11-07 19:20:50.850 +02:00 [INF] Database already contains users, skipping seeding
+2025-11-07 19:20:51.213 +02:00 [INF] Now listening on: https://localhost:5001
+2025-11-07 19:20:51.215 +02:00 [INF] Now listening on: http://localhost:5000
+2025-11-07 19:20:51.294 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-07 19:20:51.296 +02:00 [INF] Hosting environment: Development
+2025-11-07 19:20:51.297 +02:00 [INF] Content root path: C:\Users\atleh\Downloads\BCSApp_With_API_Integrated\Brown-s-Construction-Services-main\BCSApp
+2025-11-07 19:20:52.044 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/ - null null
+2025-11-07 19:20:52.301 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.HomeController.Index (BCSApp)'
+2025-11-07 19:20:52.321 +02:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller BCSApp.Controllers.HomeController (BCSApp).
+2025-11-07 19:20:52.339 +02:00 [INF] Executing ViewResult, running view Index.
+2025-11-07 19:20:52.549 +02:00 [INF] Executed ViewResult - view Index executed in 212.3016ms.
+2025-11-07 19:20:52.573 +02:00 [INF] Executed action BCSApp.Controllers.HomeController.Index (BCSApp) in 247.8488ms
+2025-11-07 19:20:52.576 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 19:20:52.578 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.HomeController.Index (BCSApp)'
+2025-11-07 19:20:52.596 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 19.3056ms
+2025-11-07 19:20:52.603 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 19:20:52.604 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/ - 200 null text/html; charset=utf-8 572.9565ms
+2025-11-07 19:20:52.695 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 92.3472ms
+2025-11-07 19:20:55.989 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Project - null null
+2025-11-07 19:20:56.017 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.ProjectController.Index (BCSApp)'
+2025-11-07 19:20:56.035 +02:00 [INF] Route matched with {action = "Index", controller = "Project"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller BCSApp.Controllers.ProjectController (BCSApp).
+2025-11-07 19:20:56.475 +02:00 [INF] Executed DbCommand (59ms) [Parameters=[@__p_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[Id] = @__p_0
+2025-11-07 19:20:56.904 +02:00 [INF] Executed DbCommand (22ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[Id], [p].[ActualCost], [p].[Budget], [p].[ClientId], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Location], [p].[Name], [p].[ProjectManagerId], [p].[StartDate], [p].[Status], [p].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName], [a0].[Id], [a0].[AccessFailedCount], [a0].[Address], [a0].[Company], [a0].[ConcurrencyStamp], [a0].[CreatedAt], [a0].[Email], [a0].[EmailConfirmed], [a0].[FirstName], [a0].[IsActive], [a0].[LastName], [a0].[LockoutEnabled], [a0].[LockoutEnd], [a0].[NormalizedEmail], [a0].[NormalizedUserName], [a0].[PasswordHash], [a0].[Phone], [a0].[PhoneNumber], [a0].[PhoneNumberConfirmed], [a0].[Role], [a0].[SecurityStamp], [a0].[TwoFactorEnabled], [a0].[UpdatedAt], [a0].[UserName], [p0].[Id], [p0].[ActualCost], [p0].[Budget], [p0].[CreatedAt], [p0].[Description], [p0].[EndDate], [p0].[Name], [p0].[Order], [p0].[ProjectId], [p0].[StartDate], [p0].[Status], [p0].[UpdatedAt]
+FROM [Projects] AS [p]
+LEFT JOIN [AspNetUsers] AS [a] ON [p].[ProjectManagerId] = [a].[Id]
+LEFT JOIN [AspNetUsers] AS [a0] ON [p].[ClientId] = [a0].[Id]
+LEFT JOIN [ProjectPhases] AS [p0] ON [p].[Id] = [p0].[ProjectId]
+ORDER BY [p].[Id], [a].[Id], [a0].[Id]
+2025-11-07 19:20:57.004 +02:00 [INF] Executing ViewResult, running view Index.
+2025-11-07 19:20:57.045 +02:00 [INF] Executed ViewResult - view Index executed in 41.5541ms.
+2025-11-07 19:20:57.049 +02:00 [INF] Executed action BCSApp.Controllers.ProjectController.Index (BCSApp) in 1004.6996ms
+2025-11-07 19:20:57.055 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 19:20:57.056 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.ProjectController.Index (BCSApp)'
+2025-11-07 19:20:57.067 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 12.6605ms
+2025-11-07 19:20:57.071 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 19:20:57.074 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Project - 200 null text/html; charset=utf-8 1084.5595ms
+2025-11-07 19:20:57.131 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 59.4664ms
+2025-11-07 19:22:50.534 +02:00 [INF] User profile is available. Using 'C:\Users\atleh\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-07 19:22:51.279 +02:00 [WRN] The foreign key property 'DocumentAccess.DocumentId1' was created in shadow state because a conflicting property with the simple name 'DocumentId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-11-07 19:22:51.283 +02:00 [WRN] The foreign key property 'Invoice.QuotationId1' was created in shadow state because a conflicting property with the simple name 'QuotationId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-11-07 19:22:51.807 +02:00 [INF] Executed DbCommand (15ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [AspNetUsers] AS [a]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-11-07 19:22:51.826 +02:00 [INF] Database already contains users, skipping seeding
+2025-11-07 19:22:51.961 +02:00 [INF] Now listening on: https://localhost:5001
+2025-11-07 19:22:51.965 +02:00 [INF] Now listening on: http://localhost:5000
+2025-11-07 19:22:52.010 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-07 19:22:52.012 +02:00 [INF] Hosting environment: Development
+2025-11-07 19:22:52.014 +02:00 [INF] Content root path: C:\Users\atleh\Downloads\BCSApp_With_API_Integrated\Brown-s-Construction-Services-main\BCSApp
+2025-11-07 19:22:52.551 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/ - null null
+2025-11-07 19:22:52.748 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.HomeController.Index (BCSApp)'
+2025-11-07 19:22:52.769 +02:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller BCSApp.Controllers.HomeController (BCSApp).
+2025-11-07 19:22:52.787 +02:00 [INF] Executing ViewResult, running view Index.
+2025-11-07 19:22:52.888 +02:00 [INF] Executed ViewResult - view Index executed in 104.5302ms.
+2025-11-07 19:22:52.898 +02:00 [INF] Executed action BCSApp.Controllers.HomeController.Index (BCSApp) in 122.7315ms
+2025-11-07 19:22:52.904 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.HomeController.Index (BCSApp)'
+2025-11-07 19:22:52.904 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 19:22:52.918 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/ - 200 null text/html; charset=utf-8 374.0924ms
+2025-11-07 19:22:52.923 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 19.4401ms
+2025-11-07 19:22:52.928 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 19:22:53.002 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 74.5823ms
+2025-11-07 19:23:51.188 +02:00 [INF] User profile is available. Using 'C:\Users\atleh\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-07 19:23:52.649 +02:00 [WRN] The foreign key property 'DocumentAccess.DocumentId1' was created in shadow state because a conflicting property with the simple name 'DocumentId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-11-07 19:23:52.654 +02:00 [WRN] The foreign key property 'Invoice.QuotationId1' was created in shadow state because a conflicting property with the simple name 'QuotationId' exists in the entity type, but is either not mapped, is already used for another relationship, or is incompatible with the associated primary key type. See https://aka.ms/efcore-relationships for information on mapping relationships in EF Core.
+2025-11-07 19:23:53.623 +02:00 [INF] Executed DbCommand (47ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [AspNetUsers] AS [a]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-11-07 19:23:53.653 +02:00 [INF] Database already contains users, skipping seeding
+2025-11-07 19:23:53.878 +02:00 [INF] Now listening on: https://localhost:5001
+2025-11-07 19:23:53.880 +02:00 [INF] Now listening on: http://localhost:5000
+2025-11-07 19:23:53.951 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-07 19:23:53.959 +02:00 [INF] Hosting environment: Development
+2025-11-07 19:23:53.967 +02:00 [INF] Content root path: C:\Users\atleh\Downloads\BCSApp_With_API_Integrated\Brown-s-Construction-Services-main\BCSApp
+2025-11-07 19:23:58.181 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/ - null null
+2025-11-07 19:23:58.425 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.HomeController.Index (BCSApp)'
+2025-11-07 19:23:58.443 +02:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller BCSApp.Controllers.HomeController (BCSApp).
+2025-11-07 19:23:58.459 +02:00 [INF] Executing ViewResult, running view Index.
+2025-11-07 19:23:58.578 +02:00 [INF] Executed ViewResult - view Index executed in 117.9279ms.
+2025-11-07 19:23:58.591 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 19:23:58.593 +02:00 [INF] Executed action BCSApp.Controllers.HomeController.Index (BCSApp) in 146.1869ms
+2025-11-07 19:23:58.610 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.HomeController.Index (BCSApp)'
+2025-11-07 19:23:58.621 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 29.8769ms
+2025-11-07 19:23:58.625 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 19:23:58.629 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/ - 200 null text/html; charset=utf-8 461.5951ms
+2025-11-07 19:23:58.704 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 80.2257ms
+2025-11-07 19:24:08.538 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Project - null null
+2025-11-07 19:24:08.580 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.ProjectController.Index (BCSApp)'
+2025-11-07 19:24:08.602 +02:00 [INF] Route matched with {action = "Index", controller = "Project"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller BCSApp.Controllers.ProjectController (BCSApp).
+2025-11-07 19:24:08.970 +02:00 [INF] Executed DbCommand (71ms) [Parameters=[@__p_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[Id] = @__p_0
+2025-11-07 19:24:09.358 +02:00 [INF] Executed DbCommand (18ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[Id], [p].[ActualCost], [p].[Budget], [p].[ClientId], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Location], [p].[Name], [p].[ProjectManagerId], [p].[StartDate], [p].[Status], [p].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName], [a0].[Id], [a0].[AccessFailedCount], [a0].[Address], [a0].[Company], [a0].[ConcurrencyStamp], [a0].[CreatedAt], [a0].[Email], [a0].[EmailConfirmed], [a0].[FirstName], [a0].[IsActive], [a0].[LastName], [a0].[LockoutEnabled], [a0].[LockoutEnd], [a0].[NormalizedEmail], [a0].[NormalizedUserName], [a0].[PasswordHash], [a0].[Phone], [a0].[PhoneNumber], [a0].[PhoneNumberConfirmed], [a0].[Role], [a0].[SecurityStamp], [a0].[TwoFactorEnabled], [a0].[UpdatedAt], [a0].[UserName], [p0].[Id], [p0].[ActualCost], [p0].[Budget], [p0].[CreatedAt], [p0].[Description], [p0].[EndDate], [p0].[Name], [p0].[Order], [p0].[ProjectId], [p0].[StartDate], [p0].[Status], [p0].[UpdatedAt]
+FROM [Projects] AS [p]
+LEFT JOIN [AspNetUsers] AS [a] ON [p].[ProjectManagerId] = [a].[Id]
+LEFT JOIN [AspNetUsers] AS [a0] ON [p].[ClientId] = [a0].[Id]
+LEFT JOIN [ProjectPhases] AS [p0] ON [p].[Id] = [p0].[ProjectId]
+ORDER BY [p].[Id], [a].[Id], [a0].[Id]
+2025-11-07 19:24:09.455 +02:00 [INF] Executing ViewResult, running view Index.
+2025-11-07 19:24:09.506 +02:00 [INF] Executed ViewResult - view Index executed in 51.78ms.
+2025-11-07 19:24:09.512 +02:00 [INF] Executed action BCSApp.Controllers.ProjectController.Index (BCSApp) in 898.4586ms
+2025-11-07 19:24:09.514 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 19:24:09.516 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.ProjectController.Index (BCSApp)'
+2025-11-07 19:24:09.525 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 11.137ms
+2025-11-07 19:24:09.531 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 19:24:09.533 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Project - 200 null text/html; charset=utf-8 996.5917ms
+2025-11-07 19:24:09.573 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 43.1737ms
+2025-11-07 19:24:10.808 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Maintenance - null null
+2025-11-07 19:24:10.843 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.MaintenanceController.Index (BCSApp)'
+2025-11-07 19:24:10.854 +02:00 [INF] Route matched with {action = "Index", controller = "Maintenance"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller BCSApp.Controllers.MaintenanceController (BCSApp).
+2025-11-07 19:24:10.950 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[@__p_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[Id] = @__p_0
+2025-11-07 19:24:11.023 +02:00 [INF] Executed DbCommand (20ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [m].[Id], [m].[ActualCost], [m].[AssignedToId], [m].[ClientId], [m].[CompletedAt], [m].[CreatedAt], [m].[Description], [m].[DueDate], [m].[EstimatedCost], [m].[Location], [m].[Priority], [m].[ProjectId], [m].[PropertyType], [m].[Status], [m].[Title], [m].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName], [a0].[Id], [a0].[AccessFailedCount], [a0].[Address], [a0].[Company], [a0].[ConcurrencyStamp], [a0].[CreatedAt], [a0].[Email], [a0].[EmailConfirmed], [a0].[FirstName], [a0].[IsActive], [a0].[LastName], [a0].[LockoutEnabled], [a0].[LockoutEnd], [a0].[NormalizedEmail], [a0].[NormalizedUserName], [a0].[PasswordHash], [a0].[Phone], [a0].[PhoneNumber], [a0].[PhoneNumberConfirmed], [a0].[Role], [a0].[SecurityStamp], [a0].[TwoFactorEnabled], [a0].[UpdatedAt], [a0].[UserName], [p].[Id], [p].[ActualCost], [p].[Budget], [p].[ClientId], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Location], [p].[Name], [p].[ProjectManagerId], [p].[StartDate], [p].[Status], [p].[UpdatedAt], [d].[Id], [d].[CreatedAt], [d].[Description], [d].[DocumentType], [d].[FileName], [d].[FilePath], [d].[FileSize], [d].[FileType], [d].[MaintenanceRequestId], [d].[Name], [d].[ProjectId], [d].[TaskId], [d].[UploadedById]
+FROM [MaintenanceRequests] AS [m]
+INNER JOIN [AspNetUsers] AS [a] ON [m].[ClientId] = [a].[Id]
+LEFT JOIN [AspNetUsers] AS [a0] ON [m].[AssignedToId] = [a0].[Id]
+LEFT JOIN [Projects] AS [p] ON [m].[ProjectId] = [p].[Id]
+LEFT JOIN [Documents] AS [d] ON [m].[Id] = [d].[MaintenanceRequestId]
+ORDER BY [m].[CreatedAt] DESC, [m].[Id], [a].[Id], [a0].[Id], [p].[Id]
+2025-11-07 19:24:11.043 +02:00 [INF] Executing ViewResult, running view Index.
+2025-11-07 19:24:11.062 +02:00 [INF] Executed ViewResult - view Index executed in 22.3759ms.
+2025-11-07 19:24:11.071 +02:00 [INF] Executed action BCSApp.Controllers.MaintenanceController.Index (BCSApp) in 211.764ms
+2025-11-07 19:24:11.075 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.MaintenanceController.Index (BCSApp)'
+2025-11-07 19:24:11.080 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Maintenance - 200 null text/html; charset=utf-8 272.3363ms
+2025-11-07 19:24:11.082 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 19:24:11.082 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 19:24:11.114 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 31.7703ms
+2025-11-07 19:24:11.136 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 54.0905ms
+2025-11-07 19:24:12.334 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Task - null null
+2025-11-07 19:24:12.350 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.TaskController.Index (BCSApp)'
+2025-11-07 19:24:12.360 +02:00 [INF] Route matched with {action = "Index", controller = "Task"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller BCSApp.Controllers.TaskController (BCSApp).
+2025-11-07 19:24:12.372 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[@__p_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[Id] = @__p_0
+2025-11-07 19:24:12.431 +02:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Id], [t].[ActualCost], [t].[AssignedToId], [t].[CompletedAt], [t].[CreatedAt], [t].[CreatedById], [t].[Description], [t].[DueDate], [t].[EstimatedCost], [t].[MaintenanceRequestId], [t].[Priority], [t].[ProjectPhaseId], [t].[Status], [t].[Title], [t].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName], [a0].[Id], [a0].[AccessFailedCount], [a0].[Address], [a0].[Company], [a0].[ConcurrencyStamp], [a0].[CreatedAt], [a0].[Email], [a0].[EmailConfirmed], [a0].[FirstName], [a0].[IsActive], [a0].[LastName], [a0].[LockoutEnabled], [a0].[LockoutEnd], [a0].[NormalizedEmail], [a0].[NormalizedUserName], [a0].[PasswordHash], [a0].[Phone], [a0].[PhoneNumber], [a0].[PhoneNumberConfirmed], [a0].[Role], [a0].[SecurityStamp], [a0].[TwoFactorEnabled], [a0].[UpdatedAt], [a0].[UserName], [p].[Id], [p].[ActualCost], [p].[Budget], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Name], [p].[Order], [p].[ProjectId], [p].[StartDate], [p].[Status], [p].[UpdatedAt], [m].[Id], [m].[ActualCost], [m].[AssignedToId], [m].[ClientId], [m].[CompletedAt], [m].[CreatedAt], [m].[Description], [m].[DueDate], [m].[EstimatedCost], [m].[Location], [m].[Priority], [m].[ProjectId], [m].[PropertyType], [m].[Status], [m].[Title], [m].[UpdatedAt]
+FROM [Tasks] AS [t]
+INNER JOIN [AspNetUsers] AS [a] ON [t].[AssignedToId] = [a].[Id]
+INNER JOIN [AspNetUsers] AS [a0] ON [t].[CreatedById] = [a0].[Id]
+LEFT JOIN [ProjectPhases] AS [p] ON [t].[ProjectPhaseId] = [p].[Id]
+LEFT JOIN [MaintenanceRequests] AS [m] ON [t].[MaintenanceRequestId] = [m].[Id]
+ORDER BY [t].[CreatedAt] DESC
+2025-11-07 19:24:12.449 +02:00 [INF] Executing ViewResult, running view Index.
+2025-11-07 19:24:12.482 +02:00 [INF] Executed ViewResult - view Index executed in 34.9114ms.
+2025-11-07 19:24:12.491 +02:00 [INF] Executed action BCSApp.Controllers.TaskController.Index (BCSApp) in 126.886ms
+2025-11-07 19:24:12.499 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.TaskController.Index (BCSApp)'
+2025-11-07 19:24:12.504 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Task - 200 null text/html; charset=utf-8 171.9378ms
+2025-11-07 19:24:12.514 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 19:24:12.514 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 19:24:12.538 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 23.6038ms
+2025-11-07 19:24:12.546 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 33.31ms
+2025-11-07 19:24:13.308 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Document - null null
+2025-11-07 19:24:13.321 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.DocumentController.Index (BCSApp)'
+2025-11-07 19:24:13.333 +02:00 [INF] Route matched with {action = "Index", controller = "Document"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller BCSApp.Controllers.DocumentController (BCSApp).
+2025-11-07 19:24:13.350 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[@__p_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[Id] = @__p_0
+2025-11-07 19:24:13.385 +02:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [d].[Id], [d].[CreatedAt], [d].[Description], [d].[DocumentType], [d].[FileName], [d].[FilePath], [d].[FileSize], [d].[FileType], [d].[MaintenanceRequestId], [d].[Name], [d].[ProjectId], [d].[TaskId], [d].[UploadedById], [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName], [p].[Id], [p].[ActualCost], [p].[Budget], [p].[ClientId], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Location], [p].[Name], [p].[ProjectManagerId], [p].[StartDate], [p].[Status], [p].[UpdatedAt], [t].[Id], [t].[ActualCost], [t].[AssignedToId], [t].[CompletedAt], [t].[CreatedAt], [t].[CreatedById], [t].[Description], [t].[DueDate], [t].[EstimatedCost], [t].[MaintenanceRequestId], [t].[Priority], [t].[ProjectPhaseId], [t].[Status], [t].[Title], [t].[UpdatedAt], [m].[Id], [m].[ActualCost], [m].[AssignedToId], [m].[ClientId], [m].[CompletedAt], [m].[CreatedAt], [m].[Description], [m].[DueDate], [m].[EstimatedCost], [m].[Location], [m].[Priority], [m].[ProjectId], [m].[PropertyType], [m].[Status], [m].[Title], [m].[UpdatedAt]
+FROM [Documents] AS [d]
+INNER JOIN [AspNetUsers] AS [a] ON [d].[UploadedById] = [a].[Id]
+LEFT JOIN [Projects] AS [p] ON [d].[ProjectId] = [p].[Id]
+LEFT JOIN [Tasks] AS [t] ON [d].[TaskId] = [t].[Id]
+LEFT JOIN [MaintenanceRequests] AS [m] ON [d].[MaintenanceRequestId] = [m].[Id]
+ORDER BY [d].[CreatedAt] DESC
+2025-11-07 19:24:13.394 +02:00 [INF] Executing ViewResult, running view Index.
+2025-11-07 19:24:13.407 +02:00 [INF] Executed ViewResult - view Index executed in 14.0359ms.
+2025-11-07 19:24:13.412 +02:00 [INF] Executed action BCSApp.Controllers.DocumentController.Index (BCSApp) in 72.575ms
+2025-11-07 19:24:13.416 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.DocumentController.Index (BCSApp)'
+2025-11-07 19:24:13.421 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Document - 200 null text/html; charset=utf-8 113.6568ms
+2025-11-07 19:24:13.425 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 19:24:13.425 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 19:24:13.450 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 24.9205ms
+2025-11-07 19:24:13.457 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 33.3262ms
+2025-11-07 19:24:14.352 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Project - null null
+2025-11-07 19:24:14.363 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.ProjectController.Index (BCSApp)'
+2025-11-07 19:24:14.366 +02:00 [INF] Route matched with {action = "Index", controller = "Project"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller BCSApp.Controllers.ProjectController (BCSApp).
+2025-11-07 19:24:14.372 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[@__p_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[Id] = @__p_0
+2025-11-07 19:24:14.379 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[Id], [p].[ActualCost], [p].[Budget], [p].[ClientId], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Location], [p].[Name], [p].[ProjectManagerId], [p].[StartDate], [p].[Status], [p].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName], [a0].[Id], [a0].[AccessFailedCount], [a0].[Address], [a0].[Company], [a0].[ConcurrencyStamp], [a0].[CreatedAt], [a0].[Email], [a0].[EmailConfirmed], [a0].[FirstName], [a0].[IsActive], [a0].[LastName], [a0].[LockoutEnabled], [a0].[LockoutEnd], [a0].[NormalizedEmail], [a0].[NormalizedUserName], [a0].[PasswordHash], [a0].[Phone], [a0].[PhoneNumber], [a0].[PhoneNumberConfirmed], [a0].[Role], [a0].[SecurityStamp], [a0].[TwoFactorEnabled], [a0].[UpdatedAt], [a0].[UserName], [p0].[Id], [p0].[ActualCost], [p0].[Budget], [p0].[CreatedAt], [p0].[Description], [p0].[EndDate], [p0].[Name], [p0].[Order], [p0].[ProjectId], [p0].[StartDate], [p0].[Status], [p0].[UpdatedAt]
+FROM [Projects] AS [p]
+LEFT JOIN [AspNetUsers] AS [a] ON [p].[ProjectManagerId] = [a].[Id]
+LEFT JOIN [AspNetUsers] AS [a0] ON [p].[ClientId] = [a0].[Id]
+LEFT JOIN [ProjectPhases] AS [p0] ON [p].[Id] = [p0].[ProjectId]
+ORDER BY [p].[Id], [a].[Id], [a0].[Id]
+2025-11-07 19:24:14.387 +02:00 [INF] Executing ViewResult, running view Index.
+2025-11-07 19:24:14.398 +02:00 [INF] Executed ViewResult - view Index executed in 10.9306ms.
+2025-11-07 19:24:14.402 +02:00 [INF] Executed action BCSApp.Controllers.ProjectController.Index (BCSApp) in 32.4832ms
+2025-11-07 19:24:14.404 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.ProjectController.Index (BCSApp)'
+2025-11-07 19:24:14.406 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Project - 200 null text/html; charset=utf-8 54.8386ms
+2025-11-07 19:24:14.413 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 19:24:14.414 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 19:24:14.429 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 14.6302ms
+2025-11-07 19:24:14.435 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 22.1336ms
+2025-11-07 19:24:19.436 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Home/Dashboard - null null
+2025-11-07 19:24:19.454 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.HomeController.Dashboard (BCSApp)'
+2025-11-07 19:24:19.469 +02:00 [INF] Route matched with {action = "Dashboard", controller = "Home"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Dashboard() on controller BCSApp.Controllers.HomeController (BCSApp).
+2025-11-07 19:24:19.486 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[@__p_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[Id] = @__p_0
+2025-11-07 19:24:19.562 +02:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Projects] AS [p]
+2025-11-07 19:24:19.585 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Projects] AS [p]
+WHERE [p].[Status] = N'In Progress'
+2025-11-07 19:24:19.599 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [MaintenanceRequests] AS [m]
+2025-11-07 19:24:19.629 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [MaintenanceRequests] AS [m]
+WHERE [m].[Status] = N'Pending'
+2025-11-07 19:24:19.644 +02:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Tasks] AS [t]
+2025-11-07 19:24:19.662 +02:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Tasks] AS [t]
+WHERE [t].[DueDate] < GETDATE() AND [t].[Status] <> N'Completed'
+2025-11-07 19:24:19.702 +02:00 [INF] Executed DbCommand (5ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Id], [t].[ActualCost], [t].[Budget], [t].[ClientId], [t].[CreatedAt], [t].[Description], [t].[EndDate], [t].[Location], [t].[Name], [t].[ProjectManagerId], [t].[StartDate], [t].[Status], [t].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName], [a0].[Id], [a0].[AccessFailedCount], [a0].[Address], [a0].[Company], [a0].[ConcurrencyStamp], [a0].[CreatedAt], [a0].[Email], [a0].[EmailConfirmed], [a0].[FirstName], [a0].[IsActive], [a0].[LastName], [a0].[LockoutEnabled], [a0].[LockoutEnd], [a0].[NormalizedEmail], [a0].[NormalizedUserName], [a0].[PasswordHash], [a0].[Phone], [a0].[PhoneNumber], [a0].[PhoneNumberConfirmed], [a0].[Role], [a0].[SecurityStamp], [a0].[TwoFactorEnabled], [a0].[UpdatedAt], [a0].[UserName]
+FROM (
+    SELECT TOP(@__p_0) [p].[Id], [p].[ActualCost], [p].[Budget], [p].[ClientId], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Location], [p].[Name], [p].[ProjectManagerId], [p].[StartDate], [p].[Status], [p].[UpdatedAt]
+    FROM [Projects] AS [p]
+    ORDER BY [p].[CreatedAt] DESC
+) AS [t]
+LEFT JOIN [AspNetUsers] AS [a] ON [t].[ProjectManagerId] = [a].[Id]
+LEFT JOIN [AspNetUsers] AS [a0] ON [t].[ClientId] = [a0].[Id]
+ORDER BY [t].[CreatedAt] DESC
+2025-11-07 19:24:19.735 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Id], [t].[ActualCost], [t].[AssignedToId], [t].[ClientId], [t].[CompletedAt], [t].[CreatedAt], [t].[Description], [t].[DueDate], [t].[EstimatedCost], [t].[Location], [t].[Priority], [t].[ProjectId], [t].[PropertyType], [t].[Status], [t].[Title], [t].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName], [a0].[Id], [a0].[AccessFailedCount], [a0].[Address], [a0].[Company], [a0].[ConcurrencyStamp], [a0].[CreatedAt], [a0].[Email], [a0].[EmailConfirmed], [a0].[FirstName], [a0].[IsActive], [a0].[LastName], [a0].[LockoutEnabled], [a0].[LockoutEnd], [a0].[NormalizedEmail], [a0].[NormalizedUserName], [a0].[PasswordHash], [a0].[Phone], [a0].[PhoneNumber], [a0].[PhoneNumberConfirmed], [a0].[Role], [a0].[SecurityStamp], [a0].[TwoFactorEnabled], [a0].[UpdatedAt], [a0].[UserName]
+FROM (
+    SELECT TOP(@__p_0) [m].[Id], [m].[ActualCost], [m].[AssignedToId], [m].[ClientId], [m].[CompletedAt], [m].[CreatedAt], [m].[Description], [m].[DueDate], [m].[EstimatedCost], [m].[Location], [m].[Priority], [m].[ProjectId], [m].[PropertyType], [m].[Status], [m].[Title], [m].[UpdatedAt]
+    FROM [MaintenanceRequests] AS [m]
+    ORDER BY [m].[CreatedAt] DESC
+) AS [t]
+INNER JOIN [AspNetUsers] AS [a] ON [t].[ClientId] = [a].[Id]
+LEFT JOIN [AspNetUsers] AS [a0] ON [t].[AssignedToId] = [a0].[Id]
+ORDER BY [t].[CreatedAt] DESC
+2025-11-07 19:24:19.772 +02:00 [INF] Executed DbCommand (8ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [t0].[Id], [t0].[ActualCost], [t0].[AssignedToId], [t0].[CompletedAt], [t0].[CreatedAt], [t0].[CreatedById], [t0].[Description], [t0].[DueDate], [t0].[EstimatedCost], [t0].[MaintenanceRequestId], [t0].[Priority], [t0].[ProjectPhaseId], [t0].[Status], [t0].[Title], [t0].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName], [a0].[Id], [a0].[AccessFailedCount], [a0].[Address], [a0].[Company], [a0].[ConcurrencyStamp], [a0].[CreatedAt], [a0].[Email], [a0].[EmailConfirmed], [a0].[FirstName], [a0].[IsActive], [a0].[LastName], [a0].[LockoutEnabled], [a0].[LockoutEnd], [a0].[NormalizedEmail], [a0].[NormalizedUserName], [a0].[PasswordHash], [a0].[Phone], [a0].[PhoneNumber], [a0].[PhoneNumberConfirmed], [a0].[Role], [a0].[SecurityStamp], [a0].[TwoFactorEnabled], [a0].[UpdatedAt], [a0].[UserName]
+FROM (
+    SELECT TOP(@__p_0) [t].[Id], [t].[ActualCost], [t].[AssignedToId], [t].[CompletedAt], [t].[CreatedAt], [t].[CreatedById], [t].[Description], [t].[DueDate], [t].[EstimatedCost], [t].[MaintenanceRequestId], [t].[Priority], [t].[ProjectPhaseId], [t].[Status], [t].[Title], [t].[UpdatedAt]
+    FROM [Tasks] AS [t]
+    ORDER BY [t].[CreatedAt] DESC
+) AS [t0]
+INNER JOIN [AspNetUsers] AS [a] ON [t0].[AssignedToId] = [a].[Id]
+INNER JOIN [AspNetUsers] AS [a0] ON [t0].[CreatedById] = [a0].[Id]
+ORDER BY [t0].[CreatedAt] DESC
+2025-11-07 19:24:19.838 +02:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[Status], COUNT(*) AS [Count]
+FROM [Projects] AS [p]
+GROUP BY [p].[Status]
+2025-11-07 19:24:19.879 +02:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [m].[Priority], COUNT(*) AS [Count]
+FROM [MaintenanceRequests] AS [m]
+GROUP BY [m].[Priority]
+2025-11-07 19:24:19.909 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Status], COUNT(*) AS [Count]
+FROM [Tasks] AS [t]
+GROUP BY [t].[Status]
+2025-11-07 19:24:19.924 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[Id], [p].[ActualCost], [p].[Budget], [p].[ClientId], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Location], [p].[Name], [p].[ProjectManagerId], [p].[StartDate], [p].[Status], [p].[UpdatedAt]
+FROM [Projects] AS [p]
+2025-11-07 19:24:19.935 +02:00 [INF] Executing ViewResult, running view Dashboard.
+2025-11-07 19:24:19.983 +02:00 [INF] Executed ViewResult - view Dashboard executed in 49.2605ms.
+2025-11-07 19:24:19.985 +02:00 [INF] Executed action BCSApp.Controllers.HomeController.Dashboard (BCSApp) in 506.5907ms
+2025-11-07 19:24:19.987 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.HomeController.Dashboard (BCSApp)'
+2025-11-07 19:24:19.990 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Home/Dashboard - 200 null text/html; charset=utf-8 553.2214ms
+2025-11-07 19:24:20.004 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 19:24:20.005 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 19:24:20.019 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 14.3567ms
+2025-11-07 19:24:20.029 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 24.8731ms
+2025-11-07 19:24:21.667 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Project - null null
+2025-11-07 19:24:21.680 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.ProjectController.Index (BCSApp)'
+2025-11-07 19:24:21.685 +02:00 [INF] Route matched with {action = "Index", controller = "Project"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller BCSApp.Controllers.ProjectController (BCSApp).
+2025-11-07 19:24:21.692 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[@__p_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[Id] = @__p_0
+2025-11-07 19:24:21.700 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[Id], [p].[ActualCost], [p].[Budget], [p].[ClientId], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Location], [p].[Name], [p].[ProjectManagerId], [p].[StartDate], [p].[Status], [p].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName], [a0].[Id], [a0].[AccessFailedCount], [a0].[Address], [a0].[Company], [a0].[ConcurrencyStamp], [a0].[CreatedAt], [a0].[Email], [a0].[EmailConfirmed], [a0].[FirstName], [a0].[IsActive], [a0].[LastName], [a0].[LockoutEnabled], [a0].[LockoutEnd], [a0].[NormalizedEmail], [a0].[NormalizedUserName], [a0].[PasswordHash], [a0].[Phone], [a0].[PhoneNumber], [a0].[PhoneNumberConfirmed], [a0].[Role], [a0].[SecurityStamp], [a0].[TwoFactorEnabled], [a0].[UpdatedAt], [a0].[UserName], [p0].[Id], [p0].[ActualCost], [p0].[Budget], [p0].[CreatedAt], [p0].[Description], [p0].[EndDate], [p0].[Name], [p0].[Order], [p0].[ProjectId], [p0].[StartDate], [p0].[Status], [p0].[UpdatedAt]
+FROM [Projects] AS [p]
+LEFT JOIN [AspNetUsers] AS [a] ON [p].[ProjectManagerId] = [a].[Id]
+LEFT JOIN [AspNetUsers] AS [a0] ON [p].[ClientId] = [a0].[Id]
+LEFT JOIN [ProjectPhases] AS [p0] ON [p].[Id] = [p0].[ProjectId]
+ORDER BY [p].[Id], [a].[Id], [a0].[Id]
+2025-11-07 19:24:21.704 +02:00 [INF] Executing ViewResult, running view Index.
+2025-11-07 19:24:21.713 +02:00 [INF] Executed ViewResult - view Index executed in 9.6531ms.
+2025-11-07 19:24:21.716 +02:00 [INF] Executed action BCSApp.Controllers.ProjectController.Index (BCSApp) in 27.7645ms
+2025-11-07 19:24:21.718 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.ProjectController.Index (BCSApp)'
+2025-11-07 19:24:21.720 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Project - 200 null text/html; charset=utf-8 53.6429ms
+2025-11-07 19:24:21.770 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 19:24:21.779 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 19:24:21.793 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 14.5118ms
+2025-11-07 19:24:21.800 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 30.0369ms
+2025-11-07 19:24:32.241 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Document - null null
+2025-11-07 19:24:32.253 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.DocumentController.Index (BCSApp)'
+2025-11-07 19:24:32.256 +02:00 [INF] Route matched with {action = "Index", controller = "Document"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller BCSApp.Controllers.DocumentController (BCSApp).
+2025-11-07 19:24:32.266 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[@__p_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[Id] = @__p_0
+2025-11-07 19:24:32.273 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [d].[Id], [d].[CreatedAt], [d].[Description], [d].[DocumentType], [d].[FileName], [d].[FilePath], [d].[FileSize], [d].[FileType], [d].[MaintenanceRequestId], [d].[Name], [d].[ProjectId], [d].[TaskId], [d].[UploadedById], [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName], [p].[Id], [p].[ActualCost], [p].[Budget], [p].[ClientId], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Location], [p].[Name], [p].[ProjectManagerId], [p].[StartDate], [p].[Status], [p].[UpdatedAt], [t].[Id], [t].[ActualCost], [t].[AssignedToId], [t].[CompletedAt], [t].[CreatedAt], [t].[CreatedById], [t].[Description], [t].[DueDate], [t].[EstimatedCost], [t].[MaintenanceRequestId], [t].[Priority], [t].[ProjectPhaseId], [t].[Status], [t].[Title], [t].[UpdatedAt], [m].[Id], [m].[ActualCost], [m].[AssignedToId], [m].[ClientId], [m].[CompletedAt], [m].[CreatedAt], [m].[Description], [m].[DueDate], [m].[EstimatedCost], [m].[Location], [m].[Priority], [m].[ProjectId], [m].[PropertyType], [m].[Status], [m].[Title], [m].[UpdatedAt]
+FROM [Documents] AS [d]
+INNER JOIN [AspNetUsers] AS [a] ON [d].[UploadedById] = [a].[Id]
+LEFT JOIN [Projects] AS [p] ON [d].[ProjectId] = [p].[Id]
+LEFT JOIN [Tasks] AS [t] ON [d].[TaskId] = [t].[Id]
+LEFT JOIN [MaintenanceRequests] AS [m] ON [d].[MaintenanceRequestId] = [m].[Id]
+ORDER BY [d].[CreatedAt] DESC
+2025-11-07 19:24:32.277 +02:00 [INF] Executing ViewResult, running view Index.
+2025-11-07 19:24:32.284 +02:00 [INF] Executed ViewResult - view Index executed in 6.4798ms.
+2025-11-07 19:24:32.302 +02:00 [INF] Executed action BCSApp.Controllers.DocumentController.Index (BCSApp) in 41.387ms
+2025-11-07 19:24:32.305 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.DocumentController.Index (BCSApp)'
+2025-11-07 19:24:32.310 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Document - 200 null text/html; charset=utf-8 67.9145ms
+2025-11-07 19:24:32.310 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 19:24:32.310 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 19:24:32.337 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 27.7554ms
+2025-11-07 19:24:32.341 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 30.7444ms
+2025-11-07 19:24:34.808 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Task - null null
+2025-11-07 19:24:34.824 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.TaskController.Index (BCSApp)'
+2025-11-07 19:24:34.827 +02:00 [INF] Route matched with {action = "Index", controller = "Task"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller BCSApp.Controllers.TaskController (BCSApp).
+2025-11-07 19:24:34.835 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[@__p_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[Id] = @__p_0
+2025-11-07 19:24:34.857 +02:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Id], [t].[ActualCost], [t].[AssignedToId], [t].[CompletedAt], [t].[CreatedAt], [t].[CreatedById], [t].[Description], [t].[DueDate], [t].[EstimatedCost], [t].[MaintenanceRequestId], [t].[Priority], [t].[ProjectPhaseId], [t].[Status], [t].[Title], [t].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName], [a0].[Id], [a0].[AccessFailedCount], [a0].[Address], [a0].[Company], [a0].[ConcurrencyStamp], [a0].[CreatedAt], [a0].[Email], [a0].[EmailConfirmed], [a0].[FirstName], [a0].[IsActive], [a0].[LastName], [a0].[LockoutEnabled], [a0].[LockoutEnd], [a0].[NormalizedEmail], [a0].[NormalizedUserName], [a0].[PasswordHash], [a0].[Phone], [a0].[PhoneNumber], [a0].[PhoneNumberConfirmed], [a0].[Role], [a0].[SecurityStamp], [a0].[TwoFactorEnabled], [a0].[UpdatedAt], [a0].[UserName], [p].[Id], [p].[ActualCost], [p].[Budget], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Name], [p].[Order], [p].[ProjectId], [p].[StartDate], [p].[Status], [p].[UpdatedAt], [m].[Id], [m].[ActualCost], [m].[AssignedToId], [m].[ClientId], [m].[CompletedAt], [m].[CreatedAt], [m].[Description], [m].[DueDate], [m].[EstimatedCost], [m].[Location], [m].[Priority], [m].[ProjectId], [m].[PropertyType], [m].[Status], [m].[Title], [m].[UpdatedAt]
+FROM [Tasks] AS [t]
+INNER JOIN [AspNetUsers] AS [a] ON [t].[AssignedToId] = [a].[Id]
+INNER JOIN [AspNetUsers] AS [a0] ON [t].[CreatedById] = [a0].[Id]
+LEFT JOIN [ProjectPhases] AS [p] ON [t].[ProjectPhaseId] = [p].[Id]
+LEFT JOIN [MaintenanceRequests] AS [m] ON [t].[MaintenanceRequestId] = [m].[Id]
+ORDER BY [t].[CreatedAt] DESC
+2025-11-07 19:24:34.865 +02:00 [INF] Executing ViewResult, running view Index.
+2025-11-07 19:24:34.870 +02:00 [INF] Executed ViewResult - view Index executed in 5.461ms.
+2025-11-07 19:24:34.878 +02:00 [INF] Executed action BCSApp.Controllers.TaskController.Index (BCSApp) in 46.8119ms
+2025-11-07 19:24:34.883 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.TaskController.Index (BCSApp)'
+2025-11-07 19:24:34.888 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Task - 200 null text/html; charset=utf-8 80.6566ms
+2025-11-07 19:24:34.894 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 19:24:34.894 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 19:24:34.909 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 14.9644ms
+2025-11-07 19:24:34.928 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 33.7241ms
+2025-11-07 19:24:35.439 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Maintenance - null null
+2025-11-07 19:24:35.456 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.MaintenanceController.Index (BCSApp)'
+2025-11-07 19:24:35.460 +02:00 [INF] Route matched with {action = "Index", controller = "Maintenance"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller BCSApp.Controllers.MaintenanceController (BCSApp).
+2025-11-07 19:24:35.469 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[@__p_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[Id] = @__p_0
+2025-11-07 19:24:35.479 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [m].[Id], [m].[ActualCost], [m].[AssignedToId], [m].[ClientId], [m].[CompletedAt], [m].[CreatedAt], [m].[Description], [m].[DueDate], [m].[EstimatedCost], [m].[Location], [m].[Priority], [m].[ProjectId], [m].[PropertyType], [m].[Status], [m].[Title], [m].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName], [a0].[Id], [a0].[AccessFailedCount], [a0].[Address], [a0].[Company], [a0].[ConcurrencyStamp], [a0].[CreatedAt], [a0].[Email], [a0].[EmailConfirmed], [a0].[FirstName], [a0].[IsActive], [a0].[LastName], [a0].[LockoutEnabled], [a0].[LockoutEnd], [a0].[NormalizedEmail], [a0].[NormalizedUserName], [a0].[PasswordHash], [a0].[Phone], [a0].[PhoneNumber], [a0].[PhoneNumberConfirmed], [a0].[Role], [a0].[SecurityStamp], [a0].[TwoFactorEnabled], [a0].[UpdatedAt], [a0].[UserName], [p].[Id], [p].[ActualCost], [p].[Budget], [p].[ClientId], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Location], [p].[Name], [p].[ProjectManagerId], [p].[StartDate], [p].[Status], [p].[UpdatedAt], [d].[Id], [d].[CreatedAt], [d].[Description], [d].[DocumentType], [d].[FileName], [d].[FilePath], [d].[FileSize], [d].[FileType], [d].[MaintenanceRequestId], [d].[Name], [d].[ProjectId], [d].[TaskId], [d].[UploadedById]
+FROM [MaintenanceRequests] AS [m]
+INNER JOIN [AspNetUsers] AS [a] ON [m].[ClientId] = [a].[Id]
+LEFT JOIN [AspNetUsers] AS [a0] ON [m].[AssignedToId] = [a0].[Id]
+LEFT JOIN [Projects] AS [p] ON [m].[ProjectId] = [p].[Id]
+LEFT JOIN [Documents] AS [d] ON [m].[Id] = [d].[MaintenanceRequestId]
+ORDER BY [m].[CreatedAt] DESC, [m].[Id], [a].[Id], [a0].[Id], [p].[Id]
+2025-11-07 19:24:35.482 +02:00 [INF] Executing ViewResult, running view Index.
+2025-11-07 19:24:35.486 +02:00 [INF] Executed ViewResult - view Index executed in 4.3546ms.
+2025-11-07 19:24:35.489 +02:00 [INF] Executed action BCSApp.Controllers.MaintenanceController.Index (BCSApp) in 24.9571ms
+2025-11-07 19:24:35.493 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.MaintenanceController.Index (BCSApp)'
+2025-11-07 19:24:35.495 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Maintenance - 200 null text/html; charset=utf-8 56.3798ms
+2025-11-07 19:24:35.507 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 19:24:35.507 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 19:24:35.529 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 22.1938ms
+2025-11-07 19:24:35.533 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 26.2224ms
+2025-11-07 19:24:36.074 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Project - null null
+2025-11-07 19:24:36.087 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.ProjectController.Index (BCSApp)'
+2025-11-07 19:24:36.089 +02:00 [INF] Route matched with {action = "Index", controller = "Project"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller BCSApp.Controllers.ProjectController (BCSApp).
+2025-11-07 19:24:36.098 +02:00 [INF] Executed DbCommand (3ms) [Parameters=[@__p_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[Id] = @__p_0
+2025-11-07 19:24:36.106 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[Id], [p].[ActualCost], [p].[Budget], [p].[ClientId], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Location], [p].[Name], [p].[ProjectManagerId], [p].[StartDate], [p].[Status], [p].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName], [a0].[Id], [a0].[AccessFailedCount], [a0].[Address], [a0].[Company], [a0].[ConcurrencyStamp], [a0].[CreatedAt], [a0].[Email], [a0].[EmailConfirmed], [a0].[FirstName], [a0].[IsActive], [a0].[LastName], [a0].[LockoutEnabled], [a0].[LockoutEnd], [a0].[NormalizedEmail], [a0].[NormalizedUserName], [a0].[PasswordHash], [a0].[Phone], [a0].[PhoneNumber], [a0].[PhoneNumberConfirmed], [a0].[Role], [a0].[SecurityStamp], [a0].[TwoFactorEnabled], [a0].[UpdatedAt], [a0].[UserName], [p0].[Id], [p0].[ActualCost], [p0].[Budget], [p0].[CreatedAt], [p0].[Description], [p0].[EndDate], [p0].[Name], [p0].[Order], [p0].[ProjectId], [p0].[StartDate], [p0].[Status], [p0].[UpdatedAt]
+FROM [Projects] AS [p]
+LEFT JOIN [AspNetUsers] AS [a] ON [p].[ProjectManagerId] = [a].[Id]
+LEFT JOIN [AspNetUsers] AS [a0] ON [p].[ClientId] = [a0].[Id]
+LEFT JOIN [ProjectPhases] AS [p0] ON [p].[Id] = [p0].[ProjectId]
+ORDER BY [p].[Id], [a].[Id], [a0].[Id]
+2025-11-07 19:24:36.117 +02:00 [INF] Executing ViewResult, running view Index.
+2025-11-07 19:24:36.128 +02:00 [INF] Executed ViewResult - view Index executed in 10.7154ms.
+2025-11-07 19:24:36.134 +02:00 [INF] Executed action BCSApp.Controllers.ProjectController.Index (BCSApp) in 41.1249ms
+2025-11-07 19:24:36.139 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.ProjectController.Index (BCSApp)'
+2025-11-07 19:24:36.142 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Project - 200 null text/html; charset=utf-8 68.0961ms
+2025-11-07 19:24:36.147 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 19:24:36.148 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 19:24:36.175 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 27.2771ms
+2025-11-07 19:24:36.177 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 30.4857ms
+2025-11-07 19:24:38.876 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Document - null null
+2025-11-07 19:24:38.890 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.DocumentController.Index (BCSApp)'
+2025-11-07 19:24:38.895 +02:00 [INF] Route matched with {action = "Index", controller = "Document"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller BCSApp.Controllers.DocumentController (BCSApp).
+2025-11-07 19:24:38.907 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[@__p_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[Id] = @__p_0
+2025-11-07 19:24:38.916 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [d].[Id], [d].[CreatedAt], [d].[Description], [d].[DocumentType], [d].[FileName], [d].[FilePath], [d].[FileSize], [d].[FileType], [d].[MaintenanceRequestId], [d].[Name], [d].[ProjectId], [d].[TaskId], [d].[UploadedById], [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName], [p].[Id], [p].[ActualCost], [p].[Budget], [p].[ClientId], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Location], [p].[Name], [p].[ProjectManagerId], [p].[StartDate], [p].[Status], [p].[UpdatedAt], [t].[Id], [t].[ActualCost], [t].[AssignedToId], [t].[CompletedAt], [t].[CreatedAt], [t].[CreatedById], [t].[Description], [t].[DueDate], [t].[EstimatedCost], [t].[MaintenanceRequestId], [t].[Priority], [t].[ProjectPhaseId], [t].[Status], [t].[Title], [t].[UpdatedAt], [m].[Id], [m].[ActualCost], [m].[AssignedToId], [m].[ClientId], [m].[CompletedAt], [m].[CreatedAt], [m].[Description], [m].[DueDate], [m].[EstimatedCost], [m].[Location], [m].[Priority], [m].[ProjectId], [m].[PropertyType], [m].[Status], [m].[Title], [m].[UpdatedAt]
+FROM [Documents] AS [d]
+INNER JOIN [AspNetUsers] AS [a] ON [d].[UploadedById] = [a].[Id]
+LEFT JOIN [Projects] AS [p] ON [d].[ProjectId] = [p].[Id]
+LEFT JOIN [Tasks] AS [t] ON [d].[TaskId] = [t].[Id]
+LEFT JOIN [MaintenanceRequests] AS [m] ON [d].[MaintenanceRequestId] = [m].[Id]
+ORDER BY [d].[CreatedAt] DESC
+2025-11-07 19:24:38.921 +02:00 [INF] Executing ViewResult, running view Index.
+2025-11-07 19:24:38.928 +02:00 [INF] Executed ViewResult - view Index executed in 6.7357ms.
+2025-11-07 19:24:38.934 +02:00 [INF] Executed action BCSApp.Controllers.DocumentController.Index (BCSApp) in 30.569ms
+2025-11-07 19:24:38.939 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.DocumentController.Index (BCSApp)'
+2025-11-07 19:24:38.941 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Document - 200 null text/html; charset=utf-8 66.2397ms
+2025-11-07 19:24:38.952 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 19:24:38.952 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 19:24:38.970 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 18.1358ms
+2025-11-07 19:24:38.976 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 24.3878ms
+2025-11-07 19:24:39.931 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Home/Dashboard - null null
+2025-11-07 19:24:39.943 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.HomeController.Dashboard (BCSApp)'
+2025-11-07 19:24:39.946 +02:00 [INF] Route matched with {action = "Dashboard", controller = "Home"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Dashboard() on controller BCSApp.Controllers.HomeController (BCSApp).
+2025-11-07 19:24:39.953 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[@__p_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[Id] = @__p_0
+2025-11-07 19:24:39.961 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Projects] AS [p]
+2025-11-07 19:24:39.967 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Projects] AS [p]
+WHERE [p].[Status] = N'In Progress'
+2025-11-07 19:24:39.972 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [MaintenanceRequests] AS [m]
+2025-11-07 19:24:39.976 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [MaintenanceRequests] AS [m]
+WHERE [m].[Status] = N'Pending'
+2025-11-07 19:24:39.981 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Tasks] AS [t]
+2025-11-07 19:24:39.984 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Tasks] AS [t]
+WHERE [t].[DueDate] < GETDATE() AND [t].[Status] <> N'Completed'
+2025-11-07 19:24:39.988 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Id], [t].[ActualCost], [t].[Budget], [t].[ClientId], [t].[CreatedAt], [t].[Description], [t].[EndDate], [t].[Location], [t].[Name], [t].[ProjectManagerId], [t].[StartDate], [t].[Status], [t].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName], [a0].[Id], [a0].[AccessFailedCount], [a0].[Address], [a0].[Company], [a0].[ConcurrencyStamp], [a0].[CreatedAt], [a0].[Email], [a0].[EmailConfirmed], [a0].[FirstName], [a0].[IsActive], [a0].[LastName], [a0].[LockoutEnabled], [a0].[LockoutEnd], [a0].[NormalizedEmail], [a0].[NormalizedUserName], [a0].[PasswordHash], [a0].[Phone], [a0].[PhoneNumber], [a0].[PhoneNumberConfirmed], [a0].[Role], [a0].[SecurityStamp], [a0].[TwoFactorEnabled], [a0].[UpdatedAt], [a0].[UserName]
+FROM (
+    SELECT TOP(@__p_0) [p].[Id], [p].[ActualCost], [p].[Budget], [p].[ClientId], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Location], [p].[Name], [p].[ProjectManagerId], [p].[StartDate], [p].[Status], [p].[UpdatedAt]
+    FROM [Projects] AS [p]
+    ORDER BY [p].[CreatedAt] DESC
+) AS [t]
+LEFT JOIN [AspNetUsers] AS [a] ON [t].[ProjectManagerId] = [a].[Id]
+LEFT JOIN [AspNetUsers] AS [a0] ON [t].[ClientId] = [a0].[Id]
+ORDER BY [t].[CreatedAt] DESC
+2025-11-07 19:24:39.993 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Id], [t].[ActualCost], [t].[AssignedToId], [t].[ClientId], [t].[CompletedAt], [t].[CreatedAt], [t].[Description], [t].[DueDate], [t].[EstimatedCost], [t].[Location], [t].[Priority], [t].[ProjectId], [t].[PropertyType], [t].[Status], [t].[Title], [t].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName], [a0].[Id], [a0].[AccessFailedCount], [a0].[Address], [a0].[Company], [a0].[ConcurrencyStamp], [a0].[CreatedAt], [a0].[Email], [a0].[EmailConfirmed], [a0].[FirstName], [a0].[IsActive], [a0].[LastName], [a0].[LockoutEnabled], [a0].[LockoutEnd], [a0].[NormalizedEmail], [a0].[NormalizedUserName], [a0].[PasswordHash], [a0].[Phone], [a0].[PhoneNumber], [a0].[PhoneNumberConfirmed], [a0].[Role], [a0].[SecurityStamp], [a0].[TwoFactorEnabled], [a0].[UpdatedAt], [a0].[UserName]
+FROM (
+    SELECT TOP(@__p_0) [m].[Id], [m].[ActualCost], [m].[AssignedToId], [m].[ClientId], [m].[CompletedAt], [m].[CreatedAt], [m].[Description], [m].[DueDate], [m].[EstimatedCost], [m].[Location], [m].[Priority], [m].[ProjectId], [m].[PropertyType], [m].[Status], [m].[Title], [m].[UpdatedAt]
+    FROM [MaintenanceRequests] AS [m]
+    ORDER BY [m].[CreatedAt] DESC
+) AS [t]
+INNER JOIN [AspNetUsers] AS [a] ON [t].[ClientId] = [a].[Id]
+LEFT JOIN [AspNetUsers] AS [a0] ON [t].[AssignedToId] = [a0].[Id]
+ORDER BY [t].[CreatedAt] DESC
+2025-11-07 19:24:39.999 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [t0].[Id], [t0].[ActualCost], [t0].[AssignedToId], [t0].[CompletedAt], [t0].[CreatedAt], [t0].[CreatedById], [t0].[Description], [t0].[DueDate], [t0].[EstimatedCost], [t0].[MaintenanceRequestId], [t0].[Priority], [t0].[ProjectPhaseId], [t0].[Status], [t0].[Title], [t0].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName], [a0].[Id], [a0].[AccessFailedCount], [a0].[Address], [a0].[Company], [a0].[ConcurrencyStamp], [a0].[CreatedAt], [a0].[Email], [a0].[EmailConfirmed], [a0].[FirstName], [a0].[IsActive], [a0].[LastName], [a0].[LockoutEnabled], [a0].[LockoutEnd], [a0].[NormalizedEmail], [a0].[NormalizedUserName], [a0].[PasswordHash], [a0].[Phone], [a0].[PhoneNumber], [a0].[PhoneNumberConfirmed], [a0].[Role], [a0].[SecurityStamp], [a0].[TwoFactorEnabled], [a0].[UpdatedAt], [a0].[UserName]
+FROM (
+    SELECT TOP(@__p_0) [t].[Id], [t].[ActualCost], [t].[AssignedToId], [t].[CompletedAt], [t].[CreatedAt], [t].[CreatedById], [t].[Description], [t].[DueDate], [t].[EstimatedCost], [t].[MaintenanceRequestId], [t].[Priority], [t].[ProjectPhaseId], [t].[Status], [t].[Title], [t].[UpdatedAt]
+    FROM [Tasks] AS [t]
+    ORDER BY [t].[CreatedAt] DESC
+) AS [t0]
+INNER JOIN [AspNetUsers] AS [a] ON [t0].[AssignedToId] = [a].[Id]
+INNER JOIN [AspNetUsers] AS [a0] ON [t0].[CreatedById] = [a0].[Id]
+ORDER BY [t0].[CreatedAt] DESC
+2025-11-07 19:24:40.004 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[Status], COUNT(*) AS [Count]
+FROM [Projects] AS [p]
+GROUP BY [p].[Status]
+2025-11-07 19:24:40.008 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [m].[Priority], COUNT(*) AS [Count]
+FROM [MaintenanceRequests] AS [m]
+GROUP BY [m].[Priority]
+2025-11-07 19:24:40.013 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Status], COUNT(*) AS [Count]
+FROM [Tasks] AS [t]
+GROUP BY [t].[Status]
+2025-11-07 19:24:40.017 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[Id], [p].[ActualCost], [p].[Budget], [p].[ClientId], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Location], [p].[Name], [p].[ProjectManagerId], [p].[StartDate], [p].[Status], [p].[UpdatedAt]
+FROM [Projects] AS [p]
+2025-11-07 19:24:40.020 +02:00 [INF] Executing ViewResult, running view Dashboard.
+2025-11-07 19:24:40.026 +02:00 [INF] Executed ViewResult - view Dashboard executed in 6.281ms.
+2025-11-07 19:24:40.029 +02:00 [INF] Executed action BCSApp.Controllers.HomeController.Dashboard (BCSApp) in 79.2737ms
+2025-11-07 19:24:40.036 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.HomeController.Dashboard (BCSApp)'
+2025-11-07 19:24:40.038 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Home/Dashboard - 200 null text/html; charset=utf-8 107.5593ms
+2025-11-07 19:24:40.047 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 19:24:40.048 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 19:24:40.057 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 9.747ms
+2025-11-07 19:24:40.066 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 18.8874ms
+2025-11-07 19:24:40.662 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Project - null null
+2025-11-07 19:24:40.679 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.ProjectController.Index (BCSApp)'
+2025-11-07 19:24:40.681 +02:00 [INF] Route matched with {action = "Index", controller = "Project"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller BCSApp.Controllers.ProjectController (BCSApp).
+2025-11-07 19:24:40.689 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[@__p_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[Id] = @__p_0
+2025-11-07 19:24:40.697 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[Id], [p].[ActualCost], [p].[Budget], [p].[ClientId], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Location], [p].[Name], [p].[ProjectManagerId], [p].[StartDate], [p].[Status], [p].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName], [a0].[Id], [a0].[AccessFailedCount], [a0].[Address], [a0].[Company], [a0].[ConcurrencyStamp], [a0].[CreatedAt], [a0].[Email], [a0].[EmailConfirmed], [a0].[FirstName], [a0].[IsActive], [a0].[LastName], [a0].[LockoutEnabled], [a0].[LockoutEnd], [a0].[NormalizedEmail], [a0].[NormalizedUserName], [a0].[PasswordHash], [a0].[Phone], [a0].[PhoneNumber], [a0].[PhoneNumberConfirmed], [a0].[Role], [a0].[SecurityStamp], [a0].[TwoFactorEnabled], [a0].[UpdatedAt], [a0].[UserName], [p0].[Id], [p0].[ActualCost], [p0].[Budget], [p0].[CreatedAt], [p0].[Description], [p0].[EndDate], [p0].[Name], [p0].[Order], [p0].[ProjectId], [p0].[StartDate], [p0].[Status], [p0].[UpdatedAt]
+FROM [Projects] AS [p]
+LEFT JOIN [AspNetUsers] AS [a] ON [p].[ProjectManagerId] = [a].[Id]
+LEFT JOIN [AspNetUsers] AS [a0] ON [p].[ClientId] = [a0].[Id]
+LEFT JOIN [ProjectPhases] AS [p0] ON [p].[Id] = [p0].[ProjectId]
+ORDER BY [p].[Id], [a].[Id], [a0].[Id]
+2025-11-07 19:24:40.707 +02:00 [INF] Executing ViewResult, running view Index.
+2025-11-07 19:24:40.723 +02:00 [INF] Executed ViewResult - view Index executed in 16.5305ms.
+2025-11-07 19:24:40.734 +02:00 [INF] Executed action BCSApp.Controllers.ProjectController.Index (BCSApp) in 48.4226ms
+2025-11-07 19:24:40.743 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.ProjectController.Index (BCSApp)'
+2025-11-07 19:24:40.750 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Project - 200 null text/html; charset=utf-8 88.1525ms
+2025-11-07 19:24:40.795 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 19:24:40.804 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 19:24:40.822 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 18.7368ms
+2025-11-07 19:24:40.832 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 36.2463ms
+2025-11-07 19:24:42.938 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Project/Details/1 - null null
+2025-11-07 19:24:42.953 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.ProjectController.Details (BCSApp)'
+2025-11-07 19:24:42.972 +02:00 [INF] Route matched with {action = "Details", controller = "Project"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Details(System.Nullable`1[System.Int32]) on controller BCSApp.Controllers.ProjectController (BCSApp).
+2025-11-07 19:24:43.105 +02:00 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2025-11-07 19:24:43.153 +02:00 [INF] Executed DbCommand (12ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Id], [t].[ActualCost], [t].[Budget], [t].[ClientId], [t].[CreatedAt], [t].[Description], [t].[EndDate], [t].[Location], [t].[Name], [t].[ProjectManagerId], [t].[StartDate], [t].[Status], [t].[UpdatedAt], [t].[Id0], [t].[AccessFailedCount], [t].[Address], [t].[Company], [t].[ConcurrencyStamp], [t].[CreatedAt0], [t].[Email], [t].[EmailConfirmed], [t].[FirstName], [t].[IsActive], [t].[LastName], [t].[LockoutEnabled], [t].[LockoutEnd], [t].[NormalizedEmail], [t].[NormalizedUserName], [t].[PasswordHash], [t].[Phone], [t].[PhoneNumber], [t].[PhoneNumberConfirmed], [t].[Role], [t].[SecurityStamp], [t].[TwoFactorEnabled], [t].[UpdatedAt0], [t].[UserName], [t].[Id1], [t].[AccessFailedCount0], [t].[Address0], [t].[Company0], [t].[ConcurrencyStamp0], [t].[CreatedAt1], [t].[Email0], [t].[EmailConfirmed0], [t].[FirstName0], [t].[IsActive0], [t].[LastName0], [t].[LockoutEnabled0], [t].[LockoutEnd0], [t].[NormalizedEmail0], [t].[NormalizedUserName0], [t].[PasswordHash0], [t].[Phone0], [t].[PhoneNumber0], [t].[PhoneNumberConfirmed0], [t].[Role0], [t].[SecurityStamp0], [t].[TwoFactorEnabled0], [t].[UpdatedAt1], [t].[UserName0], [p0].[Id], [p0].[ActualCost], [p0].[Budget], [p0].[CreatedAt], [p0].[Description], [p0].[EndDate], [p0].[Name], [p0].[Order], [p0].[ProjectId], [p0].[StartDate], [p0].[Status], [p0].[UpdatedAt], [m].[Id], [m].[ActualCost], [m].[AssignedToId], [m].[ClientId], [m].[CompletedAt], [m].[CreatedAt], [m].[Description], [m].[DueDate], [m].[EstimatedCost], [m].[Location], [m].[Priority], [m].[ProjectId], [m].[PropertyType], [m].[Status], [m].[Title], [m].[UpdatedAt], [d].[Id], [d].[CreatedAt], [d].[Description], [d].[DocumentType], [d].[FileName], [d].[FilePath], [d].[FileSize], [d].[FileType], [d].[MaintenanceRequestId], [d].[Name], [d].[ProjectId], [d].[TaskId], [d].[UploadedById], [t0].[Id], [t0].[AssignedAt], [t0].[ContractorId], [t0].[HourlyRate], [t0].[ProjectId], [t0].[Specialization], [t0].[Status], [t0].[UnassignedAt], [t0].[Id0], [t0].[AccessFailedCount], [t0].[Address], [t0].[Company], [t0].[ConcurrencyStamp], [t0].[CreatedAt], [t0].[Email], [t0].[EmailConfirmed], [t0].[FirstName], [t0].[IsActive], [t0].[LastName], [t0].[LockoutEnabled], [t0].[LockoutEnd], [t0].[NormalizedEmail], [t0].[NormalizedUserName], [t0].[PasswordHash], [t0].[Phone], [t0].[PhoneNumber], [t0].[PhoneNumberConfirmed], [t0].[Role], [t0].[SecurityStamp], [t0].[TwoFactorEnabled], [t0].[UpdatedAt], [t0].[UserName]
+FROM (
+    SELECT TOP(1) [p].[Id], [p].[ActualCost], [p].[Budget], [p].[ClientId], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Location], [p].[Name], [p].[ProjectManagerId], [p].[StartDate], [p].[Status], [p].[UpdatedAt], [a].[Id] AS [Id0], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt] AS [CreatedAt0], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt] AS [UpdatedAt0], [a].[UserName], [a0].[Id] AS [Id1], [a0].[AccessFailedCount] AS [AccessFailedCount0], [a0].[Address] AS [Address0], [a0].[Company] AS [Company0], [a0].[ConcurrencyStamp] AS [ConcurrencyStamp0], [a0].[CreatedAt] AS [CreatedAt1], [a0].[Email] AS [Email0], [a0].[EmailConfirmed] AS [EmailConfirmed0], [a0].[FirstName] AS [FirstName0], [a0].[IsActive] AS [IsActive0], [a0].[LastName] AS [LastName0], [a0].[LockoutEnabled] AS [LockoutEnabled0], [a0].[LockoutEnd] AS [LockoutEnd0], [a0].[NormalizedEmail] AS [NormalizedEmail0], [a0].[NormalizedUserName] AS [NormalizedUserName0], [a0].[PasswordHash] AS [PasswordHash0], [a0].[Phone] AS [Phone0], [a0].[PhoneNumber] AS [PhoneNumber0], [a0].[PhoneNumberConfirmed] AS [PhoneNumberConfirmed0], [a0].[Role] AS [Role0], [a0].[SecurityStamp] AS [SecurityStamp0], [a0].[TwoFactorEnabled] AS [TwoFactorEnabled0], [a0].[UpdatedAt] AS [UpdatedAt1], [a0].[UserName] AS [UserName0]
+    FROM [Projects] AS [p]
+    LEFT JOIN [AspNetUsers] AS [a] ON [p].[ProjectManagerId] = [a].[Id]
+    LEFT JOIN [AspNetUsers] AS [a0] ON [p].[ClientId] = [a0].[Id]
+    WHERE [p].[Id] = @__id_0
+) AS [t]
+LEFT JOIN [ProjectPhases] AS [p0] ON [t].[Id] = [p0].[ProjectId]
+LEFT JOIN [MaintenanceRequests] AS [m] ON [t].[Id] = [m].[ProjectId]
+LEFT JOIN [Documents] AS [d] ON [t].[Id] = [d].[ProjectId]
+LEFT JOIN (
+    SELECT [p1].[Id], [p1].[AssignedAt], [p1].[ContractorId], [p1].[HourlyRate], [p1].[ProjectId], [p1].[Specialization], [p1].[Status], [p1].[UnassignedAt], [a1].[Id] AS [Id0], [a1].[AccessFailedCount], [a1].[Address], [a1].[Company], [a1].[ConcurrencyStamp], [a1].[CreatedAt], [a1].[Email], [a1].[EmailConfirmed], [a1].[FirstName], [a1].[IsActive], [a1].[LastName], [a1].[LockoutEnabled], [a1].[LockoutEnd], [a1].[NormalizedEmail], [a1].[NormalizedUserName], [a1].[PasswordHash], [a1].[Phone], [a1].[PhoneNumber], [a1].[PhoneNumberConfirmed], [a1].[Role], [a1].[SecurityStamp], [a1].[TwoFactorEnabled], [a1].[UpdatedAt], [a1].[UserName]
+    FROM [ProjectContractors] AS [p1]
+    INNER JOIN [AspNetUsers] AS [a1] ON [p1].[ContractorId] = [a1].[Id]
+) AS [t0] ON [t].[Id] = [t0].[ProjectId]
+ORDER BY [t].[Id], [t].[Id0], [t].[Id1], [p0].[Id], [m].[Id], [d].[Id], [t0].[Id]
+2025-11-07 19:24:43.163 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[@__p_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[Id] = @__p_0
+2025-11-07 19:24:43.168 +02:00 [INF] Executing ViewResult, running view Details.
+2025-11-07 19:24:43.179 +02:00 [INF] Executed ViewResult - view Details executed in 11.2649ms.
+2025-11-07 19:24:43.185 +02:00 [INF] Executed action BCSApp.Controllers.ProjectController.Details (BCSApp) in 203.495ms
+2025-11-07 19:24:43.189 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.ProjectController.Details (BCSApp)'
+2025-11-07 19:24:43.192 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Project/Details/1 - 200 null text/html; charset=utf-8 254.5674ms
+2025-11-07 19:24:43.203 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 19:24:43.203 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 19:24:43.222 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 19.0481ms
+2025-11-07 19:24:43.226 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 22.5911ms
+2025-11-07 19:24:46.809 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Maintenance - null null
+2025-11-07 19:24:46.820 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.MaintenanceController.Index (BCSApp)'
+2025-11-07 19:24:46.822 +02:00 [INF] Route matched with {action = "Index", controller = "Maintenance"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller BCSApp.Controllers.MaintenanceController (BCSApp).
+2025-11-07 19:24:46.829 +02:00 [INF] Executed DbCommand (3ms) [Parameters=[@__p_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[Id] = @__p_0
+2025-11-07 19:24:46.840 +02:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [m].[Id], [m].[ActualCost], [m].[AssignedToId], [m].[ClientId], [m].[CompletedAt], [m].[CreatedAt], [m].[Description], [m].[DueDate], [m].[EstimatedCost], [m].[Location], [m].[Priority], [m].[ProjectId], [m].[PropertyType], [m].[Status], [m].[Title], [m].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName], [a0].[Id], [a0].[AccessFailedCount], [a0].[Address], [a0].[Company], [a0].[ConcurrencyStamp], [a0].[CreatedAt], [a0].[Email], [a0].[EmailConfirmed], [a0].[FirstName], [a0].[IsActive], [a0].[LastName], [a0].[LockoutEnabled], [a0].[LockoutEnd], [a0].[NormalizedEmail], [a0].[NormalizedUserName], [a0].[PasswordHash], [a0].[Phone], [a0].[PhoneNumber], [a0].[PhoneNumberConfirmed], [a0].[Role], [a0].[SecurityStamp], [a0].[TwoFactorEnabled], [a0].[UpdatedAt], [a0].[UserName], [p].[Id], [p].[ActualCost], [p].[Budget], [p].[ClientId], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Location], [p].[Name], [p].[ProjectManagerId], [p].[StartDate], [p].[Status], [p].[UpdatedAt], [d].[Id], [d].[CreatedAt], [d].[Description], [d].[DocumentType], [d].[FileName], [d].[FilePath], [d].[FileSize], [d].[FileType], [d].[MaintenanceRequestId], [d].[Name], [d].[ProjectId], [d].[TaskId], [d].[UploadedById]
+FROM [MaintenanceRequests] AS [m]
+INNER JOIN [AspNetUsers] AS [a] ON [m].[ClientId] = [a].[Id]
+LEFT JOIN [AspNetUsers] AS [a0] ON [m].[AssignedToId] = [a0].[Id]
+LEFT JOIN [Projects] AS [p] ON [m].[ProjectId] = [p].[Id]
+LEFT JOIN [Documents] AS [d] ON [m].[Id] = [d].[MaintenanceRequestId]
+ORDER BY [m].[CreatedAt] DESC, [m].[Id], [a].[Id], [a0].[Id], [p].[Id]
+2025-11-07 19:24:46.846 +02:00 [INF] Executing ViewResult, running view Index.
+2025-11-07 19:24:46.853 +02:00 [INF] Executed ViewResult - view Index executed in 7.0514ms.
+2025-11-07 19:24:46.856 +02:00 [INF] Executed action BCSApp.Controllers.MaintenanceController.Index (BCSApp) in 32.285ms
+2025-11-07 19:24:46.858 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.MaintenanceController.Index (BCSApp)'
+2025-11-07 19:24:46.861 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Maintenance - 200 null text/html; charset=utf-8 51.2522ms
+2025-11-07 19:24:46.874 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 19:24:46.874 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 19:24:46.879 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 5.2356ms
+2025-11-07 19:24:46.899 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 25.5451ms
+2025-11-07 19:24:48.377 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Maintenance/Create - null null
+2025-11-07 19:24:48.395 +02:00 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Client)
+2025-11-07 19:24:48.403 +02:00 [INF] AuthenticationScheme: Identity.Application was forbidden.
+2025-11-07 19:24:48.406 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Maintenance/Create - 302 0 null 29.8178ms
+2025-11-07 19:24:48.412 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FMaintenance%2FCreate - null null
+2025-11-07 19:24:48.430 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.AccountController.AccessDenied (BCSApp)'
+2025-11-07 19:24:48.433 +02:00 [INF] Route matched with {action = "AccessDenied", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult AccessDenied() on controller BCSApp.Controllers.AccountController (BCSApp).
+2025-11-07 19:24:48.437 +02:00 [INF] Executing ViewResult, running view AccessDenied.
+2025-11-07 19:24:48.449 +02:00 [INF] Executed ViewResult - view AccessDenied executed in 12.7251ms.
+2025-11-07 19:24:48.452 +02:00 [INF] Executed action BCSApp.Controllers.AccountController.AccessDenied (BCSApp) in 16.4336ms
+2025-11-07 19:24:48.455 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.AccountController.AccessDenied (BCSApp)'
+2025-11-07 19:24:48.456 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Account/AccessDenied?ReturnUrl=%2FMaintenance%2FCreate - 200 null text/html; charset=utf-8 43.7434ms
+2025-11-07 19:24:48.468 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 19:24:48.469 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 19:24:48.488 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 19.4175ms
+2025-11-07 19:24:48.494 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 26.307ms
+2025-11-07 19:25:08.243 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Project - null null
+2025-11-07 19:25:08.256 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.ProjectController.Index (BCSApp)'
+2025-11-07 19:25:08.259 +02:00 [INF] Route matched with {action = "Index", controller = "Project"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller BCSApp.Controllers.ProjectController (BCSApp).
+2025-11-07 19:25:08.268 +02:00 [INF] Executed DbCommand (4ms) [Parameters=[@__p_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[Id] = @__p_0
+2025-11-07 19:25:08.276 +02:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[Id], [p].[ActualCost], [p].[Budget], [p].[ClientId], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Location], [p].[Name], [p].[ProjectManagerId], [p].[StartDate], [p].[Status], [p].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName], [a0].[Id], [a0].[AccessFailedCount], [a0].[Address], [a0].[Company], [a0].[ConcurrencyStamp], [a0].[CreatedAt], [a0].[Email], [a0].[EmailConfirmed], [a0].[FirstName], [a0].[IsActive], [a0].[LastName], [a0].[LockoutEnabled], [a0].[LockoutEnd], [a0].[NormalizedEmail], [a0].[NormalizedUserName], [a0].[PasswordHash], [a0].[Phone], [a0].[PhoneNumber], [a0].[PhoneNumberConfirmed], [a0].[Role], [a0].[SecurityStamp], [a0].[TwoFactorEnabled], [a0].[UpdatedAt], [a0].[UserName], [p0].[Id], [p0].[ActualCost], [p0].[Budget], [p0].[CreatedAt], [p0].[Description], [p0].[EndDate], [p0].[Name], [p0].[Order], [p0].[ProjectId], [p0].[StartDate], [p0].[Status], [p0].[UpdatedAt]
+FROM [Projects] AS [p]
+LEFT JOIN [AspNetUsers] AS [a] ON [p].[ProjectManagerId] = [a].[Id]
+LEFT JOIN [AspNetUsers] AS [a0] ON [p].[ClientId] = [a0].[Id]
+LEFT JOIN [ProjectPhases] AS [p0] ON [p].[Id] = [p0].[ProjectId]
+ORDER BY [p].[Id], [a].[Id], [a0].[Id]
+2025-11-07 19:25:08.282 +02:00 [INF] Executing ViewResult, running view Index.
+2025-11-07 19:25:08.292 +02:00 [INF] Executed ViewResult - view Index executed in 10.3226ms.
+2025-11-07 19:25:08.297 +02:00 [INF] Executed action BCSApp.Controllers.ProjectController.Index (BCSApp) in 34.0225ms
+2025-11-07 19:25:08.303 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.ProjectController.Index (BCSApp)'
+2025-11-07 19:25:08.306 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Project - 200 null text/html; charset=utf-8 63.3588ms
+2025-11-07 19:25:08.374 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 19:25:08.380 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 19:25:08.391 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 11.1107ms
+2025-11-07 19:25:08.402 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 27.6068ms
+2025-11-07 19:25:09.258 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Maintenance - null null
+2025-11-07 19:25:09.270 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.MaintenanceController.Index (BCSApp)'
+2025-11-07 19:25:09.272 +02:00 [INF] Route matched with {action = "Index", controller = "Maintenance"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller BCSApp.Controllers.MaintenanceController (BCSApp).
+2025-11-07 19:25:09.280 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[@__p_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[Id] = @__p_0
+2025-11-07 19:25:09.291 +02:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [m].[Id], [m].[ActualCost], [m].[AssignedToId], [m].[ClientId], [m].[CompletedAt], [m].[CreatedAt], [m].[Description], [m].[DueDate], [m].[EstimatedCost], [m].[Location], [m].[Priority], [m].[ProjectId], [m].[PropertyType], [m].[Status], [m].[Title], [m].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName], [a0].[Id], [a0].[AccessFailedCount], [a0].[Address], [a0].[Company], [a0].[ConcurrencyStamp], [a0].[CreatedAt], [a0].[Email], [a0].[EmailConfirmed], [a0].[FirstName], [a0].[IsActive], [a0].[LastName], [a0].[LockoutEnabled], [a0].[LockoutEnd], [a0].[NormalizedEmail], [a0].[NormalizedUserName], [a0].[PasswordHash], [a0].[Phone], [a0].[PhoneNumber], [a0].[PhoneNumberConfirmed], [a0].[Role], [a0].[SecurityStamp], [a0].[TwoFactorEnabled], [a0].[UpdatedAt], [a0].[UserName], [p].[Id], [p].[ActualCost], [p].[Budget], [p].[ClientId], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Location], [p].[Name], [p].[ProjectManagerId], [p].[StartDate], [p].[Status], [p].[UpdatedAt], [d].[Id], [d].[CreatedAt], [d].[Description], [d].[DocumentType], [d].[FileName], [d].[FilePath], [d].[FileSize], [d].[FileType], [d].[MaintenanceRequestId], [d].[Name], [d].[ProjectId], [d].[TaskId], [d].[UploadedById]
+FROM [MaintenanceRequests] AS [m]
+INNER JOIN [AspNetUsers] AS [a] ON [m].[ClientId] = [a].[Id]
+LEFT JOIN [AspNetUsers] AS [a0] ON [m].[AssignedToId] = [a0].[Id]
+LEFT JOIN [Projects] AS [p] ON [m].[ProjectId] = [p].[Id]
+LEFT JOIN [Documents] AS [d] ON [m].[Id] = [d].[MaintenanceRequestId]
+ORDER BY [m].[CreatedAt] DESC, [m].[Id], [a].[Id], [a0].[Id], [p].[Id]
+2025-11-07 19:25:09.297 +02:00 [INF] Executing ViewResult, running view Index.
+2025-11-07 19:25:09.301 +02:00 [INF] Executed ViewResult - view Index executed in 4.0445ms.
+2025-11-07 19:25:09.304 +02:00 [INF] Executed action BCSApp.Controllers.MaintenanceController.Index (BCSApp) in 28.4714ms
+2025-11-07 19:25:09.307 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.MaintenanceController.Index (BCSApp)'
+2025-11-07 19:25:09.310 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Maintenance - 200 null text/html; charset=utf-8 51.5546ms
+2025-11-07 19:25:09.319 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 19:25:09.319 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 19:25:09.337 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 18.0146ms
+2025-11-07 19:25:09.342 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 23.9634ms
+2025-11-07 19:25:12.577 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Maintenance/AllRequests - null null
+2025-11-07 19:25:12.597 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Maintenance/AllRequests - 404 0 null 20.4253ms
+2025-11-07 19:25:12.607 +02:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/Maintenance/AllRequests, Response status code: 404
+2025-11-07 19:25:14.619 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Maintenance - null null
+2025-11-07 19:25:14.635 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.MaintenanceController.Index (BCSApp)'
+2025-11-07 19:25:14.641 +02:00 [INF] Route matched with {action = "Index", controller = "Maintenance"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller BCSApp.Controllers.MaintenanceController (BCSApp).
+2025-11-07 19:25:14.653 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[@__p_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[Id] = @__p_0
+2025-11-07 19:25:14.672 +02:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [m].[Id], [m].[ActualCost], [m].[AssignedToId], [m].[ClientId], [m].[CompletedAt], [m].[CreatedAt], [m].[Description], [m].[DueDate], [m].[EstimatedCost], [m].[Location], [m].[Priority], [m].[ProjectId], [m].[PropertyType], [m].[Status], [m].[Title], [m].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName], [a0].[Id], [a0].[AccessFailedCount], [a0].[Address], [a0].[Company], [a0].[ConcurrencyStamp], [a0].[CreatedAt], [a0].[Email], [a0].[EmailConfirmed], [a0].[FirstName], [a0].[IsActive], [a0].[LastName], [a0].[LockoutEnabled], [a0].[LockoutEnd], [a0].[NormalizedEmail], [a0].[NormalizedUserName], [a0].[PasswordHash], [a0].[Phone], [a0].[PhoneNumber], [a0].[PhoneNumberConfirmed], [a0].[Role], [a0].[SecurityStamp], [a0].[TwoFactorEnabled], [a0].[UpdatedAt], [a0].[UserName], [p].[Id], [p].[ActualCost], [p].[Budget], [p].[ClientId], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Location], [p].[Name], [p].[ProjectManagerId], [p].[StartDate], [p].[Status], [p].[UpdatedAt], [d].[Id], [d].[CreatedAt], [d].[Description], [d].[DocumentType], [d].[FileName], [d].[FilePath], [d].[FileSize], [d].[FileType], [d].[MaintenanceRequestId], [d].[Name], [d].[ProjectId], [d].[TaskId], [d].[UploadedById]
+FROM [MaintenanceRequests] AS [m]
+INNER JOIN [AspNetUsers] AS [a] ON [m].[ClientId] = [a].[Id]
+LEFT JOIN [AspNetUsers] AS [a0] ON [m].[AssignedToId] = [a0].[Id]
+LEFT JOIN [Projects] AS [p] ON [m].[ProjectId] = [p].[Id]
+LEFT JOIN [Documents] AS [d] ON [m].[Id] = [d].[MaintenanceRequestId]
+ORDER BY [m].[CreatedAt] DESC, [m].[Id], [a].[Id], [a0].[Id], [p].[Id]
+2025-11-07 19:25:14.683 +02:00 [INF] Executing ViewResult, running view Index.
+2025-11-07 19:25:14.691 +02:00 [INF] Executed ViewResult - view Index executed in 8.668ms.
+2025-11-07 19:25:14.696 +02:00 [INF] Executed action BCSApp.Controllers.MaintenanceController.Index (BCSApp) in 46.8859ms
+2025-11-07 19:25:14.700 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.MaintenanceController.Index (BCSApp)'
+2025-11-07 19:25:14.703 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Maintenance - 200 null text/html; charset=utf-8 84.486ms
+2025-11-07 19:25:14.723 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 19:25:14.731 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 8.3352ms
+2025-11-07 19:25:17.375 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Project - null null
+2025-11-07 19:25:17.391 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.ProjectController.Index (BCSApp)'
+2025-11-07 19:25:17.393 +02:00 [INF] Route matched with {action = "Index", controller = "Project"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller BCSApp.Controllers.ProjectController (BCSApp).
+2025-11-07 19:25:17.398 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[@__p_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[Id] = @__p_0
+2025-11-07 19:25:17.403 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[Id], [p].[ActualCost], [p].[Budget], [p].[ClientId], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Location], [p].[Name], [p].[ProjectManagerId], [p].[StartDate], [p].[Status], [p].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName], [a0].[Id], [a0].[AccessFailedCount], [a0].[Address], [a0].[Company], [a0].[ConcurrencyStamp], [a0].[CreatedAt], [a0].[Email], [a0].[EmailConfirmed], [a0].[FirstName], [a0].[IsActive], [a0].[LastName], [a0].[LockoutEnabled], [a0].[LockoutEnd], [a0].[NormalizedEmail], [a0].[NormalizedUserName], [a0].[PasswordHash], [a0].[Phone], [a0].[PhoneNumber], [a0].[PhoneNumberConfirmed], [a0].[Role], [a0].[SecurityStamp], [a0].[TwoFactorEnabled], [a0].[UpdatedAt], [a0].[UserName], [p0].[Id], [p0].[ActualCost], [p0].[Budget], [p0].[CreatedAt], [p0].[Description], [p0].[EndDate], [p0].[Name], [p0].[Order], [p0].[ProjectId], [p0].[StartDate], [p0].[Status], [p0].[UpdatedAt]
+FROM [Projects] AS [p]
+LEFT JOIN [AspNetUsers] AS [a] ON [p].[ProjectManagerId] = [a].[Id]
+LEFT JOIN [AspNetUsers] AS [a0] ON [p].[ClientId] = [a0].[Id]
+LEFT JOIN [ProjectPhases] AS [p0] ON [p].[Id] = [p0].[ProjectId]
+ORDER BY [p].[Id], [a].[Id], [a0].[Id]
+2025-11-07 19:25:17.409 +02:00 [INF] Executing ViewResult, running view Index.
+2025-11-07 19:25:17.420 +02:00 [INF] Executed ViewResult - view Index executed in 10.8335ms.
+2025-11-07 19:25:17.425 +02:00 [INF] Executed action BCSApp.Controllers.ProjectController.Index (BCSApp) in 29.8241ms
+2025-11-07 19:25:17.428 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.ProjectController.Index (BCSApp)'
+2025-11-07 19:25:17.431 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Project - 200 null text/html; charset=utf-8 56.7856ms
+2025-11-07 19:25:17.439 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 19:25:17.441 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 19:25:17.462 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 20.9749ms
+2025-11-07 19:25:17.473 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 33.9236ms
+2025-11-07 19:25:22.411 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Project/Details/1 - null null
+2025-11-07 19:25:22.426 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.ProjectController.Details (BCSApp)'
+2025-11-07 19:25:22.429 +02:00 [INF] Route matched with {action = "Details", controller = "Project"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Details(System.Nullable`1[System.Int32]) on controller BCSApp.Controllers.ProjectController (BCSApp).
+2025-11-07 19:25:22.449 +02:00 [INF] Executed DbCommand (13ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Id], [t].[ActualCost], [t].[Budget], [t].[ClientId], [t].[CreatedAt], [t].[Description], [t].[EndDate], [t].[Location], [t].[Name], [t].[ProjectManagerId], [t].[StartDate], [t].[Status], [t].[UpdatedAt], [t].[Id0], [t].[AccessFailedCount], [t].[Address], [t].[Company], [t].[ConcurrencyStamp], [t].[CreatedAt0], [t].[Email], [t].[EmailConfirmed], [t].[FirstName], [t].[IsActive], [t].[LastName], [t].[LockoutEnabled], [t].[LockoutEnd], [t].[NormalizedEmail], [t].[NormalizedUserName], [t].[PasswordHash], [t].[Phone], [t].[PhoneNumber], [t].[PhoneNumberConfirmed], [t].[Role], [t].[SecurityStamp], [t].[TwoFactorEnabled], [t].[UpdatedAt0], [t].[UserName], [t].[Id1], [t].[AccessFailedCount0], [t].[Address0], [t].[Company0], [t].[ConcurrencyStamp0], [t].[CreatedAt1], [t].[Email0], [t].[EmailConfirmed0], [t].[FirstName0], [t].[IsActive0], [t].[LastName0], [t].[LockoutEnabled0], [t].[LockoutEnd0], [t].[NormalizedEmail0], [t].[NormalizedUserName0], [t].[PasswordHash0], [t].[Phone0], [t].[PhoneNumber0], [t].[PhoneNumberConfirmed0], [t].[Role0], [t].[SecurityStamp0], [t].[TwoFactorEnabled0], [t].[UpdatedAt1], [t].[UserName0], [p0].[Id], [p0].[ActualCost], [p0].[Budget], [p0].[CreatedAt], [p0].[Description], [p0].[EndDate], [p0].[Name], [p0].[Order], [p0].[ProjectId], [p0].[StartDate], [p0].[Status], [p0].[UpdatedAt], [m].[Id], [m].[ActualCost], [m].[AssignedToId], [m].[ClientId], [m].[CompletedAt], [m].[CreatedAt], [m].[Description], [m].[DueDate], [m].[EstimatedCost], [m].[Location], [m].[Priority], [m].[ProjectId], [m].[PropertyType], [m].[Status], [m].[Title], [m].[UpdatedAt], [d].[Id], [d].[CreatedAt], [d].[Description], [d].[DocumentType], [d].[FileName], [d].[FilePath], [d].[FileSize], [d].[FileType], [d].[MaintenanceRequestId], [d].[Name], [d].[ProjectId], [d].[TaskId], [d].[UploadedById], [t0].[Id], [t0].[AssignedAt], [t0].[ContractorId], [t0].[HourlyRate], [t0].[ProjectId], [t0].[Specialization], [t0].[Status], [t0].[UnassignedAt], [t0].[Id0], [t0].[AccessFailedCount], [t0].[Address], [t0].[Company], [t0].[ConcurrencyStamp], [t0].[CreatedAt], [t0].[Email], [t0].[EmailConfirmed], [t0].[FirstName], [t0].[IsActive], [t0].[LastName], [t0].[LockoutEnabled], [t0].[LockoutEnd], [t0].[NormalizedEmail], [t0].[NormalizedUserName], [t0].[PasswordHash], [t0].[Phone], [t0].[PhoneNumber], [t0].[PhoneNumberConfirmed], [t0].[Role], [t0].[SecurityStamp], [t0].[TwoFactorEnabled], [t0].[UpdatedAt], [t0].[UserName]
+FROM (
+    SELECT TOP(1) [p].[Id], [p].[ActualCost], [p].[Budget], [p].[ClientId], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Location], [p].[Name], [p].[ProjectManagerId], [p].[StartDate], [p].[Status], [p].[UpdatedAt], [a].[Id] AS [Id0], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt] AS [CreatedAt0], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt] AS [UpdatedAt0], [a].[UserName], [a0].[Id] AS [Id1], [a0].[AccessFailedCount] AS [AccessFailedCount0], [a0].[Address] AS [Address0], [a0].[Company] AS [Company0], [a0].[ConcurrencyStamp] AS [ConcurrencyStamp0], [a0].[CreatedAt] AS [CreatedAt1], [a0].[Email] AS [Email0], [a0].[EmailConfirmed] AS [EmailConfirmed0], [a0].[FirstName] AS [FirstName0], [a0].[IsActive] AS [IsActive0], [a0].[LastName] AS [LastName0], [a0].[LockoutEnabled] AS [LockoutEnabled0], [a0].[LockoutEnd] AS [LockoutEnd0], [a0].[NormalizedEmail] AS [NormalizedEmail0], [a0].[NormalizedUserName] AS [NormalizedUserName0], [a0].[PasswordHash] AS [PasswordHash0], [a0].[Phone] AS [Phone0], [a0].[PhoneNumber] AS [PhoneNumber0], [a0].[PhoneNumberConfirmed] AS [PhoneNumberConfirmed0], [a0].[Role] AS [Role0], [a0].[SecurityStamp] AS [SecurityStamp0], [a0].[TwoFactorEnabled] AS [TwoFactorEnabled0], [a0].[UpdatedAt] AS [UpdatedAt1], [a0].[UserName] AS [UserName0]
+    FROM [Projects] AS [p]
+    LEFT JOIN [AspNetUsers] AS [a] ON [p].[ProjectManagerId] = [a].[Id]
+    LEFT JOIN [AspNetUsers] AS [a0] ON [p].[ClientId] = [a0].[Id]
+    WHERE [p].[Id] = @__id_0
+) AS [t]
+LEFT JOIN [ProjectPhases] AS [p0] ON [t].[Id] = [p0].[ProjectId]
+LEFT JOIN [MaintenanceRequests] AS [m] ON [t].[Id] = [m].[ProjectId]
+LEFT JOIN [Documents] AS [d] ON [t].[Id] = [d].[ProjectId]
+LEFT JOIN (
+    SELECT [p1].[Id], [p1].[AssignedAt], [p1].[ContractorId], [p1].[HourlyRate], [p1].[ProjectId], [p1].[Specialization], [p1].[Status], [p1].[UnassignedAt], [a1].[Id] AS [Id0], [a1].[AccessFailedCount], [a1].[Address], [a1].[Company], [a1].[ConcurrencyStamp], [a1].[CreatedAt], [a1].[Email], [a1].[EmailConfirmed], [a1].[FirstName], [a1].[IsActive], [a1].[LastName], [a1].[LockoutEnabled], [a1].[LockoutEnd], [a1].[NormalizedEmail], [a1].[NormalizedUserName], [a1].[PasswordHash], [a1].[Phone], [a1].[PhoneNumber], [a1].[PhoneNumberConfirmed], [a1].[Role], [a1].[SecurityStamp], [a1].[TwoFactorEnabled], [a1].[UpdatedAt], [a1].[UserName]
+    FROM [ProjectContractors] AS [p1]
+    INNER JOIN [AspNetUsers] AS [a1] ON [p1].[ContractorId] = [a1].[Id]
+) AS [t0] ON [t].[Id] = [t0].[ProjectId]
+ORDER BY [t].[Id], [t].[Id0], [t].[Id1], [p0].[Id], [m].[Id], [d].[Id], [t0].[Id]
+2025-11-07 19:25:22.459 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[@__p_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[Id] = @__p_0
+2025-11-07 19:25:22.465 +02:00 [INF] Executing ViewResult, running view Details.
+2025-11-07 19:25:22.471 +02:00 [INF] Executed ViewResult - view Details executed in 5.8352ms.
+2025-11-07 19:25:22.475 +02:00 [INF] Executed action BCSApp.Controllers.ProjectController.Details (BCSApp) in 40.8439ms
+2025-11-07 19:25:22.477 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.ProjectController.Details (BCSApp)'
+2025-11-07 19:25:22.480 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Project/Details/1 - 200 null text/html; charset=utf-8 69.1777ms
+2025-11-07 19:25:22.485 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 19:25:22.487 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 19:25:22.498 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 11.5377ms
+2025-11-07 19:25:22.504 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 19.9162ms
+2025-11-07 19:25:27.453 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Task/Create?projectId=1 - null null
+2025-11-07 19:25:27.468 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.TaskController.Create (BCSApp)'
+2025-11-07 19:25:27.474 +02:00 [INF] Route matched with {action = "Create", controller = "Task"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create() on controller BCSApp.Controllers.TaskController (BCSApp).
+2025-11-07 19:25:27.521 +02:00 [INF] Executed DbCommand (5ms) [Parameters=[@__normalizedRoleName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @__normalizedRoleName_0
+2025-11-07 19:25:27.553 +02:00 [INF] Executed DbCommand (5ms) [Parameters=[@__role_Id_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Id], [a0].[AccessFailedCount], [a0].[Address], [a0].[Company], [a0].[ConcurrencyStamp], [a0].[CreatedAt], [a0].[Email], [a0].[EmailConfirmed], [a0].[FirstName], [a0].[IsActive], [a0].[LastName], [a0].[LockoutEnabled], [a0].[LockoutEnd], [a0].[NormalizedEmail], [a0].[NormalizedUserName], [a0].[PasswordHash], [a0].[Phone], [a0].[PhoneNumber], [a0].[PhoneNumberConfirmed], [a0].[Role], [a0].[SecurityStamp], [a0].[TwoFactorEnabled], [a0].[UpdatedAt], [a0].[UserName]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetUsers] AS [a0] ON [a].[UserId] = [a0].[Id]
+WHERE [a].[RoleId] = @__role_Id_0
+2025-11-07 19:25:27.577 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[Id], [p].[ActualCost], [p].[Budget], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Name], [p].[Order], [p].[ProjectId], [p].[StartDate], [p].[Status], [p].[UpdatedAt], [p0].[Id], [p0].[ActualCost], [p0].[Budget], [p0].[ClientId], [p0].[CreatedAt], [p0].[Description], [p0].[EndDate], [p0].[Location], [p0].[Name], [p0].[ProjectManagerId], [p0].[StartDate], [p0].[Status], [p0].[UpdatedAt]
+FROM [ProjectPhases] AS [p]
+INNER JOIN [Projects] AS [p0] ON [p].[ProjectId] = [p0].[Id]
+2025-11-07 19:25:27.600 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [m].[Id], [m].[ActualCost], [m].[AssignedToId], [m].[ClientId], [m].[CompletedAt], [m].[CreatedAt], [m].[Description], [m].[DueDate], [m].[EstimatedCost], [m].[Location], [m].[Priority], [m].[ProjectId], [m].[PropertyType], [m].[Status], [m].[Title], [m].[UpdatedAt]
+FROM [MaintenanceRequests] AS [m]
+WHERE [m].[Status] IN (N'Pending', N'In Progress')
+2025-11-07 19:25:27.643 +02:00 [INF] Executing ViewResult, running view Create.
+2025-11-07 19:25:27.866 +02:00 [INF] Executed ViewResult - view Create executed in 223.1922ms.
+2025-11-07 19:25:27.869 +02:00 [INF] Executed action BCSApp.Controllers.TaskController.Create (BCSApp) in 391.352ms
+2025-11-07 19:25:27.872 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.TaskController.Create (BCSApp)'
+2025-11-07 19:25:27.875 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Task/Create?projectId=1 - 200 null text/html; charset=utf-8 423.1182ms
+2025-11-07 19:25:27.887 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 19:25:27.888 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 19:25:27.896 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 9.2915ms
+2025-11-07 19:25:27.917 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 29.3029ms
+2025-11-07 19:25:30.203 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Task - null null
+2025-11-07 19:25:30.218 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.TaskController.Index (BCSApp)'
+2025-11-07 19:25:30.224 +02:00 [INF] Route matched with {action = "Index", controller = "Task"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller BCSApp.Controllers.TaskController (BCSApp).
+2025-11-07 19:25:30.233 +02:00 [INF] Executed DbCommand (4ms) [Parameters=[@__p_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[Id] = @__p_0
+2025-11-07 19:25:30.243 +02:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Id], [t].[ActualCost], [t].[AssignedToId], [t].[CompletedAt], [t].[CreatedAt], [t].[CreatedById], [t].[Description], [t].[DueDate], [t].[EstimatedCost], [t].[MaintenanceRequestId], [t].[Priority], [t].[ProjectPhaseId], [t].[Status], [t].[Title], [t].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName], [a0].[Id], [a0].[AccessFailedCount], [a0].[Address], [a0].[Company], [a0].[ConcurrencyStamp], [a0].[CreatedAt], [a0].[Email], [a0].[EmailConfirmed], [a0].[FirstName], [a0].[IsActive], [a0].[LastName], [a0].[LockoutEnabled], [a0].[LockoutEnd], [a0].[NormalizedEmail], [a0].[NormalizedUserName], [a0].[PasswordHash], [a0].[Phone], [a0].[PhoneNumber], [a0].[PhoneNumberConfirmed], [a0].[Role], [a0].[SecurityStamp], [a0].[TwoFactorEnabled], [a0].[UpdatedAt], [a0].[UserName], [p].[Id], [p].[ActualCost], [p].[Budget], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Name], [p].[Order], [p].[ProjectId], [p].[StartDate], [p].[Status], [p].[UpdatedAt], [m].[Id], [m].[ActualCost], [m].[AssignedToId], [m].[ClientId], [m].[CompletedAt], [m].[CreatedAt], [m].[Description], [m].[DueDate], [m].[EstimatedCost], [m].[Location], [m].[Priority], [m].[ProjectId], [m].[PropertyType], [m].[Status], [m].[Title], [m].[UpdatedAt]
+FROM [Tasks] AS [t]
+INNER JOIN [AspNetUsers] AS [a] ON [t].[AssignedToId] = [a].[Id]
+INNER JOIN [AspNetUsers] AS [a0] ON [t].[CreatedById] = [a0].[Id]
+LEFT JOIN [ProjectPhases] AS [p] ON [t].[ProjectPhaseId] = [p].[Id]
+LEFT JOIN [MaintenanceRequests] AS [m] ON [t].[MaintenanceRequestId] = [m].[Id]
+ORDER BY [t].[CreatedAt] DESC
+2025-11-07 19:25:30.248 +02:00 [INF] Executing ViewResult, running view Index.
+2025-11-07 19:25:30.254 +02:00 [INF] Executed ViewResult - view Index executed in 6.4943ms.
+2025-11-07 19:25:30.260 +02:00 [INF] Executed action BCSApp.Controllers.TaskController.Index (BCSApp) in 32.1504ms
+2025-11-07 19:25:30.262 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.TaskController.Index (BCSApp)'
+2025-11-07 19:25:30.266 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Task - 200 null text/html; charset=utf-8 63.5146ms
+2025-11-07 19:25:30.278 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 19:25:30.278 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 19:25:30.288 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 10.1621ms
+2025-11-07 19:25:30.308 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 30.0093ms
+2025-11-07 19:25:32.780 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Task/Create - null null
+2025-11-07 19:25:32.797 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.TaskController.Create (BCSApp)'
+2025-11-07 19:25:32.801 +02:00 [INF] Route matched with {action = "Create", controller = "Task"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create() on controller BCSApp.Controllers.TaskController (BCSApp).
+2025-11-07 19:25:32.807 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[@__normalizedRoleName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @__normalizedRoleName_0
+2025-11-07 19:25:32.816 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[@__role_Id_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Id], [a0].[AccessFailedCount], [a0].[Address], [a0].[Company], [a0].[ConcurrencyStamp], [a0].[CreatedAt], [a0].[Email], [a0].[EmailConfirmed], [a0].[FirstName], [a0].[IsActive], [a0].[LastName], [a0].[LockoutEnabled], [a0].[LockoutEnd], [a0].[NormalizedEmail], [a0].[NormalizedUserName], [a0].[PasswordHash], [a0].[Phone], [a0].[PhoneNumber], [a0].[PhoneNumberConfirmed], [a0].[Role], [a0].[SecurityStamp], [a0].[TwoFactorEnabled], [a0].[UpdatedAt], [a0].[UserName]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetUsers] AS [a0] ON [a].[UserId] = [a0].[Id]
+WHERE [a].[RoleId] = @__role_Id_0
+2025-11-07 19:25:32.822 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[Id], [p].[ActualCost], [p].[Budget], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Name], [p].[Order], [p].[ProjectId], [p].[StartDate], [p].[Status], [p].[UpdatedAt], [p0].[Id], [p0].[ActualCost], [p0].[Budget], [p0].[ClientId], [p0].[CreatedAt], [p0].[Description], [p0].[EndDate], [p0].[Location], [p0].[Name], [p0].[ProjectManagerId], [p0].[StartDate], [p0].[Status], [p0].[UpdatedAt]
+FROM [ProjectPhases] AS [p]
+INNER JOIN [Projects] AS [p0] ON [p].[ProjectId] = [p0].[Id]
+2025-11-07 19:25:32.828 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [m].[Id], [m].[ActualCost], [m].[AssignedToId], [m].[ClientId], [m].[CompletedAt], [m].[CreatedAt], [m].[Description], [m].[DueDate], [m].[EstimatedCost], [m].[Location], [m].[Priority], [m].[ProjectId], [m].[PropertyType], [m].[Status], [m].[Title], [m].[UpdatedAt]
+FROM [MaintenanceRequests] AS [m]
+WHERE [m].[Status] IN (N'Pending', N'In Progress')
+2025-11-07 19:25:32.833 +02:00 [INF] Executing ViewResult, running view Create.
+2025-11-07 19:25:32.844 +02:00 [INF] Executed ViewResult - view Create executed in 11.0723ms.
+2025-11-07 19:25:32.853 +02:00 [INF] Executed action BCSApp.Controllers.TaskController.Create (BCSApp) in 49.2476ms
+2025-11-07 19:25:32.858 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.TaskController.Create (BCSApp)'
+2025-11-07 19:25:32.864 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Task/Create - 200 null text/html; charset=utf-8 85.1035ms
+2025-11-07 19:25:32.870 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 19:25:32.872 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 19:25:32.894 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 22.4988ms
+2025-11-07 19:25:32.898 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 28.5829ms
+2025-11-07 19:25:35.927 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Document - null null
+2025-11-07 19:25:35.941 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.DocumentController.Index (BCSApp)'
+2025-11-07 19:25:35.943 +02:00 [INF] Route matched with {action = "Index", controller = "Document"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller BCSApp.Controllers.DocumentController (BCSApp).
+2025-11-07 19:25:35.949 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[@__p_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[Id] = @__p_0
+2025-11-07 19:25:35.958 +02:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [d].[Id], [d].[CreatedAt], [d].[Description], [d].[DocumentType], [d].[FileName], [d].[FilePath], [d].[FileSize], [d].[FileType], [d].[MaintenanceRequestId], [d].[Name], [d].[ProjectId], [d].[TaskId], [d].[UploadedById], [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName], [p].[Id], [p].[ActualCost], [p].[Budget], [p].[ClientId], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Location], [p].[Name], [p].[ProjectManagerId], [p].[StartDate], [p].[Status], [p].[UpdatedAt], [t].[Id], [t].[ActualCost], [t].[AssignedToId], [t].[CompletedAt], [t].[CreatedAt], [t].[CreatedById], [t].[Description], [t].[DueDate], [t].[EstimatedCost], [t].[MaintenanceRequestId], [t].[Priority], [t].[ProjectPhaseId], [t].[Status], [t].[Title], [t].[UpdatedAt], [m].[Id], [m].[ActualCost], [m].[AssignedToId], [m].[ClientId], [m].[CompletedAt], [m].[CreatedAt], [m].[Description], [m].[DueDate], [m].[EstimatedCost], [m].[Location], [m].[Priority], [m].[ProjectId], [m].[PropertyType], [m].[Status], [m].[Title], [m].[UpdatedAt]
+FROM [Documents] AS [d]
+INNER JOIN [AspNetUsers] AS [a] ON [d].[UploadedById] = [a].[Id]
+LEFT JOIN [Projects] AS [p] ON [d].[ProjectId] = [p].[Id]
+LEFT JOIN [Tasks] AS [t] ON [d].[TaskId] = [t].[Id]
+LEFT JOIN [MaintenanceRequests] AS [m] ON [d].[MaintenanceRequestId] = [m].[Id]
+ORDER BY [d].[CreatedAt] DESC
+2025-11-07 19:25:35.961 +02:00 [INF] Executing ViewResult, running view Index.
+2025-11-07 19:25:35.965 +02:00 [INF] Executed ViewResult - view Index executed in 4.4746ms.
+2025-11-07 19:25:35.969 +02:00 [INF] Executed action BCSApp.Controllers.DocumentController.Index (BCSApp) in 22.3956ms
+2025-11-07 19:25:35.972 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.DocumentController.Index (BCSApp)'
+2025-11-07 19:25:35.975 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Document - 200 null text/html; charset=utf-8 47.6663ms
+2025-11-07 19:25:35.984 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 19:25:35.985 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 19:25:36.005 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 19.9507ms
+2025-11-07 19:25:36.008 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 24.918ms
+2025-11-07 19:25:37.304 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Document/Upload - null null
+2025-11-07 19:25:37.316 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.DocumentController.Upload (BCSApp)'
+2025-11-07 19:25:37.323 +02:00 [INF] Route matched with {action = "Upload", controller = "Document"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Upload() on controller BCSApp.Controllers.DocumentController (BCSApp).
+2025-11-07 19:25:37.333 +02:00 [INF] Executed DbCommand (3ms) [Parameters=[@__p_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[Id] = @__p_0
+2025-11-07 19:25:37.339 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[Id], [p].[ActualCost], [p].[Budget], [p].[ClientId], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Location], [p].[Name], [p].[ProjectManagerId], [p].[StartDate], [p].[Status], [p].[UpdatedAt]
+FROM [Projects] AS [p]
+2025-11-07 19:25:37.349 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Id], [t].[ActualCost], [t].[AssignedToId], [t].[CompletedAt], [t].[CreatedAt], [t].[CreatedById], [t].[Description], [t].[DueDate], [t].[EstimatedCost], [t].[MaintenanceRequestId], [t].[Priority], [t].[ProjectPhaseId], [t].[Status], [t].[Title], [t].[UpdatedAt]
+FROM [Tasks] AS [t]
+2025-11-07 19:25:37.357 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [m].[Id], [m].[ActualCost], [m].[AssignedToId], [m].[ClientId], [m].[CompletedAt], [m].[CreatedAt], [m].[Description], [m].[DueDate], [m].[EstimatedCost], [m].[Location], [m].[Priority], [m].[ProjectId], [m].[PropertyType], [m].[Status], [m].[Title], [m].[UpdatedAt]
+FROM [MaintenanceRequests] AS [m]
+2025-11-07 19:25:37.371 +02:00 [INF] Executing ViewResult, running view Upload.
+2025-11-07 19:25:37.427 +02:00 [INF] Executed ViewResult - view Upload executed in 56.0849ms.
+2025-11-07 19:25:37.433 +02:00 [INF] Executed action BCSApp.Controllers.DocumentController.Upload (BCSApp) in 106.5449ms
+2025-11-07 19:25:37.438 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.DocumentController.Upload (BCSApp)'
+2025-11-07 19:25:37.442 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Document/Upload - 200 null text/html; charset=utf-8 138.6021ms
+2025-11-07 19:25:37.450 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 19:25:37.449 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 19:25:37.461 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 11.3692ms
+2025-11-07 19:25:37.481 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 32.701ms
+2025-11-07 19:25:40.898 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Document - null null
+2025-11-07 19:25:40.917 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.DocumentController.Index (BCSApp)'
+2025-11-07 19:25:40.922 +02:00 [INF] Route matched with {action = "Index", controller = "Document"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller BCSApp.Controllers.DocumentController (BCSApp).
+2025-11-07 19:25:40.930 +02:00 [INF] Executed DbCommand (4ms) [Parameters=[@__p_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[Id] = @__p_0
+2025-11-07 19:25:40.940 +02:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [d].[Id], [d].[CreatedAt], [d].[Description], [d].[DocumentType], [d].[FileName], [d].[FilePath], [d].[FileSize], [d].[FileType], [d].[MaintenanceRequestId], [d].[Name], [d].[ProjectId], [d].[TaskId], [d].[UploadedById], [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName], [p].[Id], [p].[ActualCost], [p].[Budget], [p].[ClientId], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Location], [p].[Name], [p].[ProjectManagerId], [p].[StartDate], [p].[Status], [p].[UpdatedAt], [t].[Id], [t].[ActualCost], [t].[AssignedToId], [t].[CompletedAt], [t].[CreatedAt], [t].[CreatedById], [t].[Description], [t].[DueDate], [t].[EstimatedCost], [t].[MaintenanceRequestId], [t].[Priority], [t].[ProjectPhaseId], [t].[Status], [t].[Title], [t].[UpdatedAt], [m].[Id], [m].[ActualCost], [m].[AssignedToId], [m].[ClientId], [m].[CompletedAt], [m].[CreatedAt], [m].[Description], [m].[DueDate], [m].[EstimatedCost], [m].[Location], [m].[Priority], [m].[ProjectId], [m].[PropertyType], [m].[Status], [m].[Title], [m].[UpdatedAt]
+FROM [Documents] AS [d]
+INNER JOIN [AspNetUsers] AS [a] ON [d].[UploadedById] = [a].[Id]
+LEFT JOIN [Projects] AS [p] ON [d].[ProjectId] = [p].[Id]
+LEFT JOIN [Tasks] AS [t] ON [d].[TaskId] = [t].[Id]
+LEFT JOIN [MaintenanceRequests] AS [m] ON [d].[MaintenanceRequestId] = [m].[Id]
+ORDER BY [d].[CreatedAt] DESC
+2025-11-07 19:25:40.946 +02:00 [INF] Executing ViewResult, running view Index.
+2025-11-07 19:25:40.953 +02:00 [INF] Executed ViewResult - view Index executed in 6.9943ms.
+2025-11-07 19:25:40.957 +02:00 [INF] Executed action BCSApp.Controllers.DocumentController.Index (BCSApp) in 32.0393ms
+2025-11-07 19:25:40.961 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.DocumentController.Index (BCSApp)'
+2025-11-07 19:25:40.964 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Document - 200 null text/html; charset=utf-8 65.6522ms
+2025-11-07 19:25:40.975 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 19:25:40.975 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 19:25:40.994 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 18.6152ms
+2025-11-07 19:25:41.003 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 28.6643ms
+2025-11-07 19:25:42.690 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Task - null null
+2025-11-07 19:25:42.704 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.TaskController.Index (BCSApp)'
+2025-11-07 19:25:42.705 +02:00 [INF] Route matched with {action = "Index", controller = "Task"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller BCSApp.Controllers.TaskController (BCSApp).
+2025-11-07 19:25:42.711 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[@__p_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[Id] = @__p_0
+2025-11-07 19:25:42.723 +02:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Id], [t].[ActualCost], [t].[AssignedToId], [t].[CompletedAt], [t].[CreatedAt], [t].[CreatedById], [t].[Description], [t].[DueDate], [t].[EstimatedCost], [t].[MaintenanceRequestId], [t].[Priority], [t].[ProjectPhaseId], [t].[Status], [t].[Title], [t].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName], [a0].[Id], [a0].[AccessFailedCount], [a0].[Address], [a0].[Company], [a0].[ConcurrencyStamp], [a0].[CreatedAt], [a0].[Email], [a0].[EmailConfirmed], [a0].[FirstName], [a0].[IsActive], [a0].[LastName], [a0].[LockoutEnabled], [a0].[LockoutEnd], [a0].[NormalizedEmail], [a0].[NormalizedUserName], [a0].[PasswordHash], [a0].[Phone], [a0].[PhoneNumber], [a0].[PhoneNumberConfirmed], [a0].[Role], [a0].[SecurityStamp], [a0].[TwoFactorEnabled], [a0].[UpdatedAt], [a0].[UserName], [p].[Id], [p].[ActualCost], [p].[Budget], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Name], [p].[Order], [p].[ProjectId], [p].[StartDate], [p].[Status], [p].[UpdatedAt], [m].[Id], [m].[ActualCost], [m].[AssignedToId], [m].[ClientId], [m].[CompletedAt], [m].[CreatedAt], [m].[Description], [m].[DueDate], [m].[EstimatedCost], [m].[Location], [m].[Priority], [m].[ProjectId], [m].[PropertyType], [m].[Status], [m].[Title], [m].[UpdatedAt]
+FROM [Tasks] AS [t]
+INNER JOIN [AspNetUsers] AS [a] ON [t].[AssignedToId] = [a].[Id]
+INNER JOIN [AspNetUsers] AS [a0] ON [t].[CreatedById] = [a0].[Id]
+LEFT JOIN [ProjectPhases] AS [p] ON [t].[ProjectPhaseId] = [p].[Id]
+LEFT JOIN [MaintenanceRequests] AS [m] ON [t].[MaintenanceRequestId] = [m].[Id]
+ORDER BY [t].[CreatedAt] DESC
+2025-11-07 19:25:42.728 +02:00 [INF] Executing ViewResult, running view Index.
+2025-11-07 19:25:42.732 +02:00 [INF] Executed ViewResult - view Index executed in 4.6525ms.
+2025-11-07 19:25:42.747 +02:00 [INF] Executed action BCSApp.Controllers.TaskController.Index (BCSApp) in 38.9469ms
+2025-11-07 19:25:42.754 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.TaskController.Index (BCSApp)'
+2025-11-07 19:25:42.757 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 19:25:42.757 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 19:25:42.760 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Task - 200 null text/html; charset=utf-8 69.5186ms
+2025-11-07 19:25:42.777 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 20.0189ms
+2025-11-07 19:25:42.784 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 26.8792ms
+2025-11-07 19:25:44.455 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Maintenance - null null
+2025-11-07 19:25:44.468 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.MaintenanceController.Index (BCSApp)'
+2025-11-07 19:25:44.470 +02:00 [INF] Route matched with {action = "Index", controller = "Maintenance"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller BCSApp.Controllers.MaintenanceController (BCSApp).
+2025-11-07 19:25:44.477 +02:00 [INF] Executed DbCommand (3ms) [Parameters=[@__p_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[Id] = @__p_0
+2025-11-07 19:25:44.489 +02:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [m].[Id], [m].[ActualCost], [m].[AssignedToId], [m].[ClientId], [m].[CompletedAt], [m].[CreatedAt], [m].[Description], [m].[DueDate], [m].[EstimatedCost], [m].[Location], [m].[Priority], [m].[ProjectId], [m].[PropertyType], [m].[Status], [m].[Title], [m].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName], [a0].[Id], [a0].[AccessFailedCount], [a0].[Address], [a0].[Company], [a0].[ConcurrencyStamp], [a0].[CreatedAt], [a0].[Email], [a0].[EmailConfirmed], [a0].[FirstName], [a0].[IsActive], [a0].[LastName], [a0].[LockoutEnabled], [a0].[LockoutEnd], [a0].[NormalizedEmail], [a0].[NormalizedUserName], [a0].[PasswordHash], [a0].[Phone], [a0].[PhoneNumber], [a0].[PhoneNumberConfirmed], [a0].[Role], [a0].[SecurityStamp], [a0].[TwoFactorEnabled], [a0].[UpdatedAt], [a0].[UserName], [p].[Id], [p].[ActualCost], [p].[Budget], [p].[ClientId], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Location], [p].[Name], [p].[ProjectManagerId], [p].[StartDate], [p].[Status], [p].[UpdatedAt], [d].[Id], [d].[CreatedAt], [d].[Description], [d].[DocumentType], [d].[FileName], [d].[FilePath], [d].[FileSize], [d].[FileType], [d].[MaintenanceRequestId], [d].[Name], [d].[ProjectId], [d].[TaskId], [d].[UploadedById]
+FROM [MaintenanceRequests] AS [m]
+INNER JOIN [AspNetUsers] AS [a] ON [m].[ClientId] = [a].[Id]
+LEFT JOIN [AspNetUsers] AS [a0] ON [m].[AssignedToId] = [a0].[Id]
+LEFT JOIN [Projects] AS [p] ON [m].[ProjectId] = [p].[Id]
+LEFT JOIN [Documents] AS [d] ON [m].[Id] = [d].[MaintenanceRequestId]
+ORDER BY [m].[CreatedAt] DESC, [m].[Id], [a].[Id], [a0].[Id], [p].[Id]
+2025-11-07 19:25:44.494 +02:00 [INF] Executing ViewResult, running view Index.
+2025-11-07 19:25:44.501 +02:00 [INF] Executed ViewResult - view Index executed in 6.3841ms.
+2025-11-07 19:25:44.502 +02:00 [INF] Executed action BCSApp.Controllers.MaintenanceController.Index (BCSApp) in 29.2917ms
+2025-11-07 19:25:44.506 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.MaintenanceController.Index (BCSApp)'
+2025-11-07 19:25:44.507 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Maintenance - 200 null text/html; charset=utf-8 52.0681ms
+2025-11-07 19:25:44.519 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 19:25:44.519 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 19:25:44.548 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 29.7329ms
+2025-11-07 19:25:44.551 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 32.6805ms
+2025-11-07 19:25:44.989 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Task - null null
+2025-11-07 19:25:45.002 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.TaskController.Index (BCSApp)'
+2025-11-07 19:25:45.005 +02:00 [INF] Route matched with {action = "Index", controller = "Task"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller BCSApp.Controllers.TaskController (BCSApp).
+2025-11-07 19:25:45.014 +02:00 [INF] Executed DbCommand (5ms) [Parameters=[@__p_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[Id] = @__p_0
+2025-11-07 19:25:45.029 +02:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Id], [t].[ActualCost], [t].[AssignedToId], [t].[CompletedAt], [t].[CreatedAt], [t].[CreatedById], [t].[Description], [t].[DueDate], [t].[EstimatedCost], [t].[MaintenanceRequestId], [t].[Priority], [t].[ProjectPhaseId], [t].[Status], [t].[Title], [t].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName], [a0].[Id], [a0].[AccessFailedCount], [a0].[Address], [a0].[Company], [a0].[ConcurrencyStamp], [a0].[CreatedAt], [a0].[Email], [a0].[EmailConfirmed], [a0].[FirstName], [a0].[IsActive], [a0].[LastName], [a0].[LockoutEnabled], [a0].[LockoutEnd], [a0].[NormalizedEmail], [a0].[NormalizedUserName], [a0].[PasswordHash], [a0].[Phone], [a0].[PhoneNumber], [a0].[PhoneNumberConfirmed], [a0].[Role], [a0].[SecurityStamp], [a0].[TwoFactorEnabled], [a0].[UpdatedAt], [a0].[UserName], [p].[Id], [p].[ActualCost], [p].[Budget], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Name], [p].[Order], [p].[ProjectId], [p].[StartDate], [p].[Status], [p].[UpdatedAt], [m].[Id], [m].[ActualCost], [m].[AssignedToId], [m].[ClientId], [m].[CompletedAt], [m].[CreatedAt], [m].[Description], [m].[DueDate], [m].[EstimatedCost], [m].[Location], [m].[Priority], [m].[ProjectId], [m].[PropertyType], [m].[Status], [m].[Title], [m].[UpdatedAt]
+FROM [Tasks] AS [t]
+INNER JOIN [AspNetUsers] AS [a] ON [t].[AssignedToId] = [a].[Id]
+INNER JOIN [AspNetUsers] AS [a0] ON [t].[CreatedById] = [a0].[Id]
+LEFT JOIN [ProjectPhases] AS [p] ON [t].[ProjectPhaseId] = [p].[Id]
+LEFT JOIN [MaintenanceRequests] AS [m] ON [t].[MaintenanceRequestId] = [m].[Id]
+ORDER BY [t].[CreatedAt] DESC
+2025-11-07 19:25:45.033 +02:00 [INF] Executing ViewResult, running view Index.
+2025-11-07 19:25:45.037 +02:00 [INF] Executed ViewResult - view Index executed in 3.789ms.
+2025-11-07 19:25:45.042 +02:00 [INF] Executed action BCSApp.Controllers.TaskController.Index (BCSApp) in 33.3866ms
+2025-11-07 19:25:45.045 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.TaskController.Index (BCSApp)'
+2025-11-07 19:25:45.048 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Task - 200 null text/html; charset=utf-8 59.4758ms
+2025-11-07 19:25:45.054 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 19:25:45.055 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 19:25:45.068 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 13.6086ms
+2025-11-07 19:25:45.075 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 22.2112ms
+2025-11-07 19:25:47.502 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Task/Create - null null
+2025-11-07 19:25:47.516 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.TaskController.Create (BCSApp)'
+2025-11-07 19:25:47.517 +02:00 [INF] Route matched with {action = "Create", controller = "Task"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create() on controller BCSApp.Controllers.TaskController (BCSApp).
+2025-11-07 19:25:47.524 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[@__normalizedRoleName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @__normalizedRoleName_0
+2025-11-07 19:25:47.529 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[@__role_Id_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Id], [a0].[AccessFailedCount], [a0].[Address], [a0].[Company], [a0].[ConcurrencyStamp], [a0].[CreatedAt], [a0].[Email], [a0].[EmailConfirmed], [a0].[FirstName], [a0].[IsActive], [a0].[LastName], [a0].[LockoutEnabled], [a0].[LockoutEnd], [a0].[NormalizedEmail], [a0].[NormalizedUserName], [a0].[PasswordHash], [a0].[Phone], [a0].[PhoneNumber], [a0].[PhoneNumberConfirmed], [a0].[Role], [a0].[SecurityStamp], [a0].[TwoFactorEnabled], [a0].[UpdatedAt], [a0].[UserName]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetUsers] AS [a0] ON [a].[UserId] = [a0].[Id]
+WHERE [a].[RoleId] = @__role_Id_0
+2025-11-07 19:25:47.536 +02:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[Id], [p].[ActualCost], [p].[Budget], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Name], [p].[Order], [p].[ProjectId], [p].[StartDate], [p].[Status], [p].[UpdatedAt], [p0].[Id], [p0].[ActualCost], [p0].[Budget], [p0].[ClientId], [p0].[CreatedAt], [p0].[Description], [p0].[EndDate], [p0].[Location], [p0].[Name], [p0].[ProjectManagerId], [p0].[StartDate], [p0].[Status], [p0].[UpdatedAt]
+FROM [ProjectPhases] AS [p]
+INNER JOIN [Projects] AS [p0] ON [p].[ProjectId] = [p0].[Id]
+2025-11-07 19:25:47.542 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [m].[Id], [m].[ActualCost], [m].[AssignedToId], [m].[ClientId], [m].[CompletedAt], [m].[CreatedAt], [m].[Description], [m].[DueDate], [m].[EstimatedCost], [m].[Location], [m].[Priority], [m].[ProjectId], [m].[PropertyType], [m].[Status], [m].[Title], [m].[UpdatedAt]
+FROM [MaintenanceRequests] AS [m]
+WHERE [m].[Status] IN (N'Pending', N'In Progress')
+2025-11-07 19:25:47.545 +02:00 [INF] Executing ViewResult, running view Create.
+2025-11-07 19:25:47.551 +02:00 [INF] Executed ViewResult - view Create executed in 6.7029ms.
+2025-11-07 19:25:47.553 +02:00 [INF] Executed action BCSApp.Controllers.TaskController.Create (BCSApp) in 32.5462ms
+2025-11-07 19:25:47.558 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.TaskController.Create (BCSApp)'
+2025-11-07 19:25:47.563 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Task/Create - 200 null text/html; charset=utf-8 61.7564ms
+2025-11-07 19:25:47.573 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 19:25:47.574 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 19:25:47.595 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 20.5414ms
+2025-11-07 19:25:47.601 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 28.6127ms
+2025-11-07 19:25:49.594 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Maintenance - null null
+2025-11-07 19:25:49.610 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.MaintenanceController.Index (BCSApp)'
+2025-11-07 19:25:49.612 +02:00 [INF] Route matched with {action = "Index", controller = "Maintenance"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller BCSApp.Controllers.MaintenanceController (BCSApp).
+2025-11-07 19:25:49.623 +02:00 [INF] Executed DbCommand (4ms) [Parameters=[@__p_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[Id] = @__p_0
+2025-11-07 19:25:49.644 +02:00 [INF] Executed DbCommand (9ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [m].[Id], [m].[ActualCost], [m].[AssignedToId], [m].[ClientId], [m].[CompletedAt], [m].[CreatedAt], [m].[Description], [m].[DueDate], [m].[EstimatedCost], [m].[Location], [m].[Priority], [m].[ProjectId], [m].[PropertyType], [m].[Status], [m].[Title], [m].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName], [a0].[Id], [a0].[AccessFailedCount], [a0].[Address], [a0].[Company], [a0].[ConcurrencyStamp], [a0].[CreatedAt], [a0].[Email], [a0].[EmailConfirmed], [a0].[FirstName], [a0].[IsActive], [a0].[LastName], [a0].[LockoutEnabled], [a0].[LockoutEnd], [a0].[NormalizedEmail], [a0].[NormalizedUserName], [a0].[PasswordHash], [a0].[Phone], [a0].[PhoneNumber], [a0].[PhoneNumberConfirmed], [a0].[Role], [a0].[SecurityStamp], [a0].[TwoFactorEnabled], [a0].[UpdatedAt], [a0].[UserName], [p].[Id], [p].[ActualCost], [p].[Budget], [p].[ClientId], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Location], [p].[Name], [p].[ProjectManagerId], [p].[StartDate], [p].[Status], [p].[UpdatedAt], [d].[Id], [d].[CreatedAt], [d].[Description], [d].[DocumentType], [d].[FileName], [d].[FilePath], [d].[FileSize], [d].[FileType], [d].[MaintenanceRequestId], [d].[Name], [d].[ProjectId], [d].[TaskId], [d].[UploadedById]
+FROM [MaintenanceRequests] AS [m]
+INNER JOIN [AspNetUsers] AS [a] ON [m].[ClientId] = [a].[Id]
+LEFT JOIN [AspNetUsers] AS [a0] ON [m].[AssignedToId] = [a0].[Id]
+LEFT JOIN [Projects] AS [p] ON [m].[ProjectId] = [p].[Id]
+LEFT JOIN [Documents] AS [d] ON [m].[Id] = [d].[MaintenanceRequestId]
+ORDER BY [m].[CreatedAt] DESC, [m].[Id], [a].[Id], [a0].[Id], [p].[Id]
+2025-11-07 19:25:49.655 +02:00 [INF] Executing ViewResult, running view Index.
+2025-11-07 19:25:49.662 +02:00 [INF] Executed ViewResult - view Index executed in 7.2458ms.
+2025-11-07 19:25:49.667 +02:00 [INF] Executed action BCSApp.Controllers.MaintenanceController.Index (BCSApp) in 49.2075ms
+2025-11-07 19:25:49.670 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.MaintenanceController.Index (BCSApp)'
+2025-11-07 19:25:49.672 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Maintenance - 200 null text/html; charset=utf-8 78.1453ms
+2025-11-07 19:25:49.683 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 19:25:49.684 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 19:25:49.702 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 17.6651ms
+2025-11-07 19:25:49.707 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 24.1587ms
+2025-11-07 19:25:50.236 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Project - null null
+2025-11-07 19:25:50.248 +02:00 [INF] Executing endpoint 'BCSApp.Controllers.ProjectController.Index (BCSApp)'
+2025-11-07 19:25:50.252 +02:00 [INF] Route matched with {action = "Index", controller = "Project"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller BCSApp.Controllers.ProjectController (BCSApp).
+2025-11-07 19:25:50.259 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[@__p_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[Id] = @__p_0
+2025-11-07 19:25:50.268 +02:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[Id], [p].[ActualCost], [p].[Budget], [p].[ClientId], [p].[CreatedAt], [p].[Description], [p].[EndDate], [p].[Location], [p].[Name], [p].[ProjectManagerId], [p].[StartDate], [p].[Status], [p].[UpdatedAt], [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[Company], [a].[ConcurrencyStamp], [a].[CreatedAt], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[IsActive], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[Phone], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[Role], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UpdatedAt], [a].[UserName], [a0].[Id], [a0].[AccessFailedCount], [a0].[Address], [a0].[Company], [a0].[ConcurrencyStamp], [a0].[CreatedAt], [a0].[Email], [a0].[EmailConfirmed], [a0].[FirstName], [a0].[IsActive], [a0].[LastName], [a0].[LockoutEnabled], [a0].[LockoutEnd], [a0].[NormalizedEmail], [a0].[NormalizedUserName], [a0].[PasswordHash], [a0].[Phone], [a0].[PhoneNumber], [a0].[PhoneNumberConfirmed], [a0].[Role], [a0].[SecurityStamp], [a0].[TwoFactorEnabled], [a0].[UpdatedAt], [a0].[UserName], [p0].[Id], [p0].[ActualCost], [p0].[Budget], [p0].[CreatedAt], [p0].[Description], [p0].[EndDate], [p0].[Name], [p0].[Order], [p0].[ProjectId], [p0].[StartDate], [p0].[Status], [p0].[UpdatedAt]
+FROM [Projects] AS [p]
+LEFT JOIN [AspNetUsers] AS [a] ON [p].[ProjectManagerId] = [a].[Id]
+LEFT JOIN [AspNetUsers] AS [a0] ON [p].[ClientId] = [a0].[Id]
+LEFT JOIN [ProjectPhases] AS [p0] ON [p].[Id] = [p0].[ProjectId]
+ORDER BY [p].[Id], [a].[Id], [a0].[Id]
+2025-11-07 19:25:50.275 +02:00 [INF] Executing ViewResult, running view Index.
+2025-11-07 19:25:50.283 +02:00 [INF] Executed ViewResult - view Index executed in 7.6763ms.
+2025-11-07 19:25:50.288 +02:00 [INF] Executed action BCSApp.Controllers.ProjectController.Index (BCSApp) in 33.0954ms
+2025-11-07 19:25:50.292 +02:00 [INF] Executed endpoint 'BCSApp.Controllers.ProjectController.Index (BCSApp)'
+2025-11-07 19:25:50.297 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Project - 200 null text/html; charset=utf-8 62.1169ms
+2025-11-07 19:25:50.307 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_vs/browserLink - null null
+2025-11-07 19:25:50.308 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-07 19:25:50.329 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_framework/aspnetcore-browser-refresh.js - 200 16497 application/javascript; charset=utf-8 20.8537ms
+2025-11-07 19:25:50.333 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 26.7388ms

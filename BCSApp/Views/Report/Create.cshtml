@@ -1,0 +1,132 @@
+@model BCSApp.Models.Report
+@{
+    ViewData["Title"] = "Create Report";
+    var maintenanceRequests = ViewBag.MaintenanceRequests as List<MaintenanceRequest>;
+    var selectedMaintenanceRequestId = ViewBag.SelectedMaintenanceRequestId as int?;
+}
+
+<div class="max-w-3xl mx-auto">
+    <div class="bg-gradient-to-r from-brand-navy to-brand-blue rounded-xl p-6 text-white mb-6">
+        <div class="flex items-center justify-between">
+            <div>
+                <h1 class="text-3xl font-bold mb-2">Create Report</h1>
+                <p class="text-blue-100">Create a new maintenance report</p>
+            </div>
+            <a asp-action="Index" class="px-4 py-2 bg-white bg-opacity-20 rounded-lg hover:bg-opacity-30 transition-colors">
+                <i class="fas fa-arrow-left mr-2"></i> Back to Reports
+            </a>
+        </div>
+    </div>
+
+    <div class="bg-white rounded-xl shadow-lg p-6">
+        @if (TempData["Success"] != null)
+        {
+            <div class="bg-green-100 border border-green-400 text-green-700 px-4 py-3 rounded relative mb-4" role="alert">
+                <span class="block sm:inline">@TempData["Success"]</span>
+            </div>
+        }
+        @if (TempData["Info"] != null)
+        {
+            <div class="bg-blue-100 border border-blue-400 text-blue-700 px-4 py-3 rounded relative mb-4" role="alert">
+                <span class="block sm:inline">@TempData["Info"]</span>
+            </div>
+        }
+
+        <form asp-action="Create" method="post" enctype="multipart/form-data">
+            @Html.AntiForgeryToken()
+
+            @if (!ViewData.ModelState.IsValid)
+            {
+                <div class="bg-red-100 border border-red-400 text-red-700 px-4 py-3 rounded relative mb-4" role="alert">
+                    <ul class="list-disc list-inside">
+                        @foreach (var error in ViewData.ModelState.Values.SelectMany(v => v.Errors))
+                        {
+                            <li>@error.ErrorMessage</li>
+                        }
+                    </ul>
+                </div>
+            }
+
+            <div class="space-y-4">
+                <div>
+                    <label asp-for="MaintenanceRequestId" class="block text-sm font-medium text-gray-700 mb-2">
+                        Maintenance Request <span class="text-red-500">*</span>
+                    </label>
+                    @if (maintenanceRequests != null && maintenanceRequests.Any())
+                    {
+                        <select asp-for="MaintenanceRequestId" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-brand-blue focus:border-transparent" required>
+                            <option value="">-- Select Maintenance Request --</option>
+                            @foreach (var mr in maintenanceRequests)
+                            {
+                                @if (selectedMaintenanceRequestId.HasValue && selectedMaintenanceRequestId.Value == mr.Id)
+                                {
+                                    <option value="@mr.Id" selected="selected">@mr.Title - @mr.Location (@mr.Status)</option>
+                                }
+                                else
+                                {
+                                    <option value="@mr.Id">@mr.Title - @mr.Location (@mr.Status)</option>
+                                }
+                            }
+                        </select>
+                        <span asp-validation-for="MaintenanceRequestId" class="text-red-500 text-sm"></span>
+                    }
+                    else
+                    {
+                        <div class="bg-yellow-50 border border-yellow-200 rounded-md p-4">
+                            <div class="flex">
+                                <div class="flex-shrink-0">
+                                    <i class="fas fa-exclamation-triangle text-yellow-400"></i>
+                                </div>
+                                <div class="ml-3">
+                                    <h3 class="text-sm font-medium text-yellow-800">No Maintenance Requests Available</h3>
+                                    <div class="mt-2 text-sm text-yellow-700">
+                                        <p>You don't have any maintenance requests assigned to you yet. Please contact an administrator or project manager to have a maintenance request assigned to you before creating a report.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <input type="hidden" asp-for="MaintenanceRequestId" value="0" />
+                    }
+                </div>
+
+                <div>
+                    <label asp-for="Title" class="block text-sm font-medium text-gray-700 mb-2">
+                        Report Title <span class="text-red-500">*</span>
+                    </label>
+                    <input asp-for="Title" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-brand-blue focus:border-transparent" placeholder="Enter report title" required />
+                    <span asp-validation-for="Title" class="text-red-500 text-sm"></span>
+                </div>
+
+                <div>
+                    <label asp-for="Description" class="block text-sm font-medium text-gray-700 mb-2">
+                        Report Description <span class="text-red-500">*</span>
+                    </label>
+                    <textarea asp-for="Description" rows="8" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-brand-blue focus:border-transparent" placeholder="Enter report description" required></textarea>
+                    <span asp-validation-for="Description" class="text-red-500 text-sm"></span>
+                </div>
+
+                <div>
+                    <label for="file" class="block text-sm font-medium text-gray-700 mb-2">
+                        Attach File (Optional)
+                    </label>
+                    <input type="file" name="file" id="file" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-brand-blue focus:border-transparent" accept=".pdf,.doc,.docx,.jpg,.jpeg,.png" />
+                    <p class="text-xs text-gray-500 mt-1">Accepted formats: PDF, DOC, DOCX, JPG, JPEG, PNG</p>
+                </div>
+
+                <div class="flex items-center justify-end space-x-4 pt-4">
+                    <a asp-action="Index" class="px-6 py-2 border border-gray-300 rounded-md text-gray-700 hover:bg-gray-50 transition-colors">
+                        Cancel
+                    </a>
+                    <button type="submit" class="px-6 py-2 bg-brand-blue text-white rounded-md hover:bg-blue-600 transition-colors">
+                        <i class="fas fa-save mr-2"></i> Create Report
+                    </button>
+                </div>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}
+

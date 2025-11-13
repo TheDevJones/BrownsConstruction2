@@ -1,0 +1,257 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = BCSApp
+build_property.RootNamespace = BCSApp
+build_property.ProjectDir = D:\BCA3\INSY7315\POE\Prog7314-FinalV2-main\BCSApp\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = D:\BCA3\INSY7315\POE\Prog7314-FinalV2-main\BCSApp
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Account/AccessDenied.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxBY2Nlc3NEZW5pZWQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Account/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxMb2dpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Account/Register.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxSZWdpc3Rlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Admin/AdminDashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cQWRtaW5EYXNoYm9hcmQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Admin/AssignmentManager.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cQXNzaWdubWVudE1hbmFnZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Admin/CreateReport.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cQ3JlYXRlUmVwb3J0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Admin/Graphs.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cR3JhcGhzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Admin/Reports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cUmVwb3J0cy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Admin/Users.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cVXNlcnMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/AIAnalysis/AIAnalysis.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQUlBbmFseXNpc1xBSUFuYWx5c2lzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/AIAnalysis/CostEstimation.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQUlBbmFseXNpc1xDb3N0RXN0aW1hdGlvbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/AIAnalysis/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQUlBbmFseXNpc1xEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/AIAnalysis/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQUlBbmFseXNpc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/AIAnalysis/PredictiveMaintenance.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQUlBbmFseXNpc1xQcmVkaWN0aXZlTWFpbnRlbmFuY2UuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/AIAnalysis/RiskAnalysis.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQUlBbmFseXNpc1xSaXNrQW5hbHlzaXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Client/ClientDashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2xpZW50XENsaWVudERhc2hib2FyZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Client/NotificationPanel.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2xpZW50XE5vdGlmaWNhdGlvblBhbmVsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Client/RequestForm.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2xpZW50XFJlcXVlc3RGb3JtLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Contractor/CompletionReportForm.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ29udHJhY3RvclxDb21wbGV0aW9uUmVwb3J0Rm9ybS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Contractor/ContractorDashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ29udHJhY3RvclxDb250cmFjdG9yRGFzaGJvYXJkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Contractor/TaskList.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ29udHJhY3RvclxUYXNrTGlzdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Contractor/UploadCenter.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ29udHJhY3RvclxVcGxvYWRDZW50ZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Document/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRG9jdW1lbnRcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Document/Upload.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRG9jdW1lbnRcVXBsb2FkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Home/Dashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxEYXNoYm9hcmQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Maintenance/AllRequests.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWFpbnRlbmFuY2VcQWxsUmVxdWVzdHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Maintenance/ClientRequests.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWFpbnRlbmFuY2VcQ2xpZW50UmVxdWVzdHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Maintenance/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWFpbnRlbmFuY2VcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Maintenance/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWFpbnRlbmFuY2VcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Message/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWVzc2FnZVxDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Message/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWVzc2FnZVxEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Message/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWVzc2FnZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Message/Sent.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWVzc2FnZVxTZW50LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Message/ViewStatus.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWVzc2FnZVxWaWV3U3RhdHVzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/ProjectManager/ContractorReports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvamVjdE1hbmFnZXJcQ29udHJhY3RvclJlcG9ydHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/ProjectManager/ContractorTracker.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvamVjdE1hbmFnZXJcQ29udHJhY3RvclRyYWNrZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/ProjectManager/FileReview.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvamVjdE1hbmFnZXJcRmlsZVJldmlldy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/ProjectManager/PMDashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvamVjdE1hbmFnZXJcUE1EYXNoYm9hcmQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/ProjectManager/TimelineView.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvamVjdE1hbmFnZXJcVGltZWxpbmVWaWV3LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/ProjectManager/ViewReport.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvamVjdE1hbmFnZXJcVmlld1JlcG9ydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Project/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvamVjdFxDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Project/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvamVjdFxEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Project/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvamVjdFxFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Project/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvamVjdFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Report/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVwb3J0XENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Report/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVwb3J0XERldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Report/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVwb3J0XEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Shared/Components/UserRole/Default.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXENvbXBvbmVudHNcVXNlclJvbGVcRGVmYXVsdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Task/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGFza1xDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Task/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGFza1xEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Task/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGFza1xFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Task/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGFza1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/BCA3/INSY7315/POE/Prog7314-FinalV2-main/BCSApp/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-ro9btefni6

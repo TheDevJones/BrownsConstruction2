@@ -1,0 +1,67 @@
+@model Message
+@{
+    ViewData["Title"] = "Message Status";
+}
+
+<div class="max-w-3xl mx-auto">
+    <div class="bg-gradient-to-r from-brand-navy to-brand-blue rounded-xl p-6 text-white mb-6">
+        <h1 class="text-3xl font-bold mb-2">Message Status</h1>
+        <p class="text-blue-100">View message details and read status</p>
+    </div>
+
+    <div class="bg-white rounded-xl shadow-lg p-6 space-y-6">
+        <div>
+            <label class="block text-sm font-medium text-gray-700 mb-1">Subject</label>
+            <p class="text-lg font-semibold text-gray-900">@Model.Subject</p>
+        </div>
+
+        <div>
+            <label class="block text-sm font-medium text-gray-700 mb-1">Recipient</label>
+            <p class="text-gray-900">@(Model.Recipient?.FirstName + " " + Model.Recipient?.LastName) (@Model.Recipient?.Email)</p>
+        </div>
+
+        <div>
+            <label class="block text-sm font-medium text-gray-700 mb-1">Message</label>
+            <div class="bg-gray-50 rounded-lg p-4 text-gray-900">
+                @Model.Content
+            </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-4">
+            <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">Sent At</label>
+                <p class="text-gray-900">@Model.CreatedAt.ToString("MMM dd, yyyy HH:mm")</p>
+            </div>
+            <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">Read Status</label>
+                @if (Model.IsRead)
+                {
+                    <span class="inline-flex items-center px-3 py-1 rounded-full text-sm font-semibold bg-green-100 text-green-800">
+                        <i class="fas fa-check-circle mr-2"></i> Read
+                    </span>
+                }
+                else
+                {
+                    <span class="inline-flex items-center px-3 py-1 rounded-full text-sm font-semibold bg-yellow-100 text-yellow-800">
+                        <i class="fas fa-clock mr-2"></i> Unread
+                    </span>
+                }
+            </div>
+            @if (Model.ReadAt.HasValue)
+            {
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">Read At</label>
+                    <p class="text-gray-900">@Model.ReadAt.Value.ToString("MMM dd, yyyy HH:mm")</p>
+                </div>
+            }
+        </div>
+
+        <div>
+            <a asp-action="Index" class="px-6 py-2 bg-gray-200 text-gray-700 rounded-lg hover:bg-gray-300 transition-colors">
+                <i class="fas fa-arrow-left mr-2"></i> Back to Messages
+            </a>
+        </div>
+    </div>
+</div>
+
+

@@ -1,0 +1,105 @@
+@model List<Project>
+@{
+    ViewData["Title"] = "Timeline View";
+}
+
+<div class="space-y-6">
+    <div class="bg-gradient-to-r from-brand-navy to-brand-blue rounded-xl p-6 text-white">
+        <h1 class="text-3xl font-bold mb-2">Timeline View</h1>
+        <p class="text-blue-100">Track construction progress across all projects</p>
+    </div>
+
+    <div class="bg-white rounded-xl shadow-lg p-6">
+        @if (Model != null && Model.Any())
+        {
+            <div class="space-y-8">
+                @foreach (var project in Model)
+                {
+                    <div class="border-l-4 border-brand-blue pl-6 pb-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <div>
+                                <h3 class="text-xl font-semibold text-gray-900">@project.Name</h3>
+                                <p class="text-sm text-gray-600">@project.Location</p>
+                            </div>
+                            <span class="px-3 py-1 text-sm font-semibold rounded-full @(project.Status == "In Progress" ? "bg-green-100 text-green-800" : "bg-blue-100 text-blue-800")">
+                                @project.Status
+                            </span>
+                        </div>
+
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-4">
+                            <div>
+                                <p class="text-xs text-gray-500">Start Date</p>
+                                <p class="text-sm font-medium text-gray-900">@project.StartDate.ToString("MMM dd, yyyy")</p>
+                            </div>
+                            <div>
+                                <p class="text-xs text-gray-500">End Date</p>
+                                <p class="text-sm font-medium text-gray-900">@project.EndDate.ToString("MMM dd, yyyy")</p>
+                            </div>
+                            <div>
+                                <p class="text-xs text-gray-500">Budget</p>
+                                <p class="text-sm font-medium text-gray-900">R @project.Budget.ToString("N2")</p>
+                            </div>
+                            <div>
+                                <p class="text-xs text-gray-500">Progress</p>
+                                @{
+                                    var progress = 0;
+                                    if (project.Phases != null && project.Phases.Any())
+                                    {
+                                        var completedPhases = project.Phases.Count(p => p.Status == "Completed");
+                                        var totalPhases = project.Phases.Count;
+                                        progress = totalPhases > 0 ? (int)((completedPhases * 100.0) / totalPhases) : 0;
+                                    }
+                                    else if (project.Status == "Completed")
+                                    {
+                                        progress = 100;
+                                    }
+                                    else if (project.Status == "In Progress")
+                                    {
+                                        // Calculate based on time elapsed
+                                        var totalDays = (project.EndDate - project.StartDate).TotalDays;
+                                        var elapsedDays = (DateTime.Now - project.StartDate).TotalDays;
+                                        if (totalDays > 0 && elapsedDays > 0)
+                                        {
+                                            progress = Math.Min(90, (int)((elapsedDays / totalDays) * 100));
+                                        }
+                                    }
+                                }
+                                <p class="text-sm font-medium text-gray-900">@progress%</p>
+                            </div>
+                        </div>
+
+                        @if (project.Phases != null && project.Phases.Any())
+                        {
+                            <div class="mt-4">
+                                <h4 class="text-sm font-semibold text-gray-700 mb-2">Project Phases</h4>
+                                <div class="space-y-2">
+                                    @foreach (var phase in project.Phases.OrderBy(p => p.StartDate))
+                                    {
+                                        <div class="flex items-center justify-between p-2 bg-gray-50 rounded">
+                                            <span class="text-sm text-gray-900">@phase.Name</span>
+                                            <span class="text-xs text-gray-600">@phase.StartDate.ToString("MMM dd") - @phase.EndDate.ToString("MMM dd")</span>
+                                        </div>
+                                    }
+                                </div>
+                            </div>
+                        }
+
+                        <div class="mt-4">
+                            <a asp-controller="Project" asp-action="Details" asp-route-id="@project.Id" class="text-brand-blue hover:text-blue-600 text-sm">
+                                <i class="fas fa-arrow-right mr-1"></i> View Details
+                            </a>
+                        </div>
+                    </div>
+                }
+            </div>
+        }
+        else
+        {
+            <div class="text-center py-12">
+                <i class="fas fa-calendar-alt text-gray-400 text-4xl mb-4"></i>
+                <p class="text-gray-600">No projects found.</p>
+            </div>
+        }
+    </div>
+</div>
+

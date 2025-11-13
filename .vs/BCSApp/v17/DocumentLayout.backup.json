@@ -1,0 +1,504 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|d:\\bca3\\insy7315\\poe\\prog7314-finalv2-main\\bcsapp\\services\\firestoreservice\\firestoreservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|solutionrelative:bcsapp\\services\\firestoreservice\\firestoreservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|d:\\bca3\\insy7315\\poe\\prog7314-finalv2-main\\bcsapp\\services\\firestoreservice\\firestoresyncservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|solutionrelative:bcsapp\\services\\firestoreservice\\firestoresyncservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|d:\\bca3\\insy7315\\poe\\prog7314-finalv2-main\\bcsapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|solutionrelative:bcsapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\downloads\\browns-construction-service-firebase-adminsdk-fbsvc-b4b761ad43.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|d:\\bca3\\insy7315\\poe\\prog7314-finalv2-main\\bcsapp\\services\\deepseekservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|solutionrelative:bcsapp\\services\\deepseekservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|d:\\bca3\\insy7315\\poe\\prog7314-finalv2-main\\bcsapp\\services\\ideepseekservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|solutionrelative:bcsapp\\services\\ideepseekservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|d:\\bca3\\insy7315\\poe\\prog7314-finalv2-main\\bcsapp\\controllers\\aianalysiscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|solutionrelative:bcsapp\\controllers\\aianalysiscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|d:\\bca3\\insy7315\\poe\\prog7314-finalv2-main\\bcsapp\\views\\aianalysis\\riskanalysis.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|solutionrelative:bcsapp\\views\\aianalysis\\riskanalysis.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|d:\\bca3\\insy7315\\poe\\prog7314-finalv2-main\\bcsapp\\views\\aianalysis\\aianalysis.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|solutionrelative:bcsapp\\views\\aianalysis\\aianalysis.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|d:\\bca3\\insy7315\\poe\\prog7314-finalv2-main\\bcsapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|solutionrelative:bcsapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|d:\\bca3\\insy7315\\poe\\prog7314-finalv2-main\\bcsapp\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|solutionrelative:bcsapp\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|d:\\bca3\\insy7315\\poe\\prog7314-finalv2-main\\bcsapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|solutionrelative:bcsapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|d:\\bca3\\insy7315\\poe\\prog7314-finalv2-main\\bcsapp\\firestore_integration.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|solutionrelative:bcsapp\\firestore_integration.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|d:\\bca3\\insy7315\\poe\\prog7314-finalv2-main\\bcsapp\\firebase(key)\\browns-construction-service-firebase-adminsdk-fbsvc-b575c0fbeb.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|solutionrelative:bcsapp\\firebase(key)\\browns-construction-service-firebase-adminsdk-fbsvc-b575c0fbeb.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|d:\\bca3\\insy7315\\poe\\prog7314-finalv2-main\\bcsapp\\services\\firestoreservice\\ifirestoresyncservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|solutionrelative:bcsapp\\services\\firestoreservice\\ifirestoresyncservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|d:\\bca3\\insy7315\\poe\\prog7314-finalv2-main\\bcsapp\\controllers\\maintenancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|solutionrelative:bcsapp\\controllers\\maintenancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|d:\\bca3\\insy7315\\poe\\prog7314-finalv2-main\\bcsapp\\controllers\\projectmanagercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|solutionrelative:bcsapp\\controllers\\projectmanagercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|d:\\bca3\\insy7315\\poe\\prog7314-finalv2-main\\bcsapp\\services\\externalapi\\iexternalapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|solutionrelative:bcsapp\\services\\externalapi\\iexternalapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|d:\\bca3\\insy7315\\poe\\prog7314-finalv2-main\\bcsapp\\services\\externalapi\\externalapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|solutionrelative:bcsapp\\services\\externalapi\\externalapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|d:\\bca3\\insy7315\\poe\\prog7314-finalv2-main\\bcsapp\\migrations\\20251029131552_increaseauditlogcolumnsizes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|solutionrelative:bcsapp\\migrations\\20251029131552_increaseauditlogcolumnsizes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|d:\\bca3\\insy7315\\poe\\prog7314-finalv2-main\\bcsapp\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|solutionrelative:bcsapp\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|d:\\bca3\\insy7315\\poe\\prog7314-finalv2-main\\bcsapp\\models\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|solutionrelative:bcsapp\\models\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|d:\\bca3\\insy7315\\poe\\prog7314-finalv2-main\\bcsapp\\views\\maintenance\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|solutionrelative:bcsapp\\views\\maintenance\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|d:\\bca3\\insy7315\\poe\\prog7314-finalv2-main\\bcsapp\\views\\maintenance\\allrequests.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|solutionrelative:bcsapp\\views\\maintenance\\allrequests.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|d:\\bca3\\insy7315\\poe\\prog7314-finalv2-main\\bcsapp\\views\\maintenance\\clientrequests.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|solutionrelative:bcsapp\\views\\maintenance\\clientrequests.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|d:\\bca3\\insy7315\\poe\\prog7314-finalv2-main\\bcsapp\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|solutionrelative:bcsapp\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|d:\\bca3\\insy7315\\poe\\prog7314-finalv2-main\\bcsapp\\views\\home\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|solutionrelative:bcsapp\\views\\home\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|d:\\bca3\\insy7315\\poe\\prog7314-finalv2-main\\bcsapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|solutionrelative:bcsapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|d:\\bca3\\insy7315\\poe\\prog7314-finalv2-main\\bcsapp\\models\\maintenancerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|solutionrelative:bcsapp\\models\\maintenancerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|d:\\bca3\\insy7315\\poe\\prog7314-finalv2-main\\bcsapp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25E3EFD1-CD18-42E8-994F-3D6668D24FB3}|BCSApp\\BCSApp.csproj|solutionrelative:bcsapp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "browns-construction-service-firebase-adminsdk-fbsvc-b4b761ad43.json",
+              "DocumentMoniker": "D:\\downloads\\browns-construction-service-firebase-adminsdk-fbsvc-b4b761ad43.json",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\downloads\\browns-construction-service-firebase-adminsdk-fbsvc-b4b761ad43.json",
+              "ToolTip": "D:\\downloads\\browns-construction-service-firebase-adminsdk-fbsvc-b4b761ad43.json",
+              "RelativeToolTip": "..\\..\\..\\..\\downloads\\browns-construction-service-firebase-adminsdk-fbsvc-b4b761ad43.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-13T11:39:24.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IDeepSeekService.cs",
+              "DocumentMoniker": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Services\\IDeepSeekService.cs",
+              "RelativeDocumentMoniker": "BCSApp\\Services\\IDeepSeekService.cs",
+              "ToolTip": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Services\\IDeepSeekService.cs",
+              "RelativeToolTip": "BCSApp\\Services\\IDeepSeekService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T10:13:29.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DeepSeekService.cs",
+              "DocumentMoniker": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Services\\DeepSeekService.cs",
+              "RelativeDocumentMoniker": "BCSApp\\Services\\DeepSeekService.cs",
+              "ToolTip": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Services\\DeepSeekService.cs",
+              "RelativeToolTip": "BCSApp\\Services\\DeepSeekService.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAYwE8AAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T10:12:49.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AIAnalysis.cshtml",
+              "DocumentMoniker": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Views\\AIAnalysis\\AIAnalysis.cshtml",
+              "RelativeDocumentMoniker": "BCSApp\\Views\\AIAnalysis\\AIAnalysis.cshtml",
+              "ToolTip": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Views\\AIAnalysis\\AIAnalysis.cshtml",
+              "RelativeToolTip": "BCSApp\\Views\\AIAnalysis\\AIAnalysis.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T10:10:26.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AIAnalysisController.cs",
+              "DocumentMoniker": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Controllers\\AIAnalysisController.cs",
+              "RelativeDocumentMoniker": "BCSApp\\Controllers\\AIAnalysisController.cs",
+              "ToolTip": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Controllers\\AIAnalysisController.cs",
+              "RelativeToolTip": "BCSApp\\Controllers\\AIAnalysisController.cs",
+              "ViewState": "AgIAAM8EAAAAAAAAAAAAAOMEAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T10:10:11.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FirestoreSyncService.cs",
+              "DocumentMoniker": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Services\\FirestoreService\\FirestoreSyncService.cs",
+              "RelativeDocumentMoniker": "BCSApp\\Services\\FirestoreService\\FirestoreSyncService.cs",
+              "ToolTip": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Services\\FirestoreService\\FirestoreSyncService.cs",
+              "RelativeToolTip": "BCSApp\\Services\\FirestoreService\\FirestoreSyncService.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAqwH8AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T09:45:53.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "BCSApp\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "BCSApp\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAALcAAAAAAAAAAAAAAMUAAAAcAQAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-09T14:12:29.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\appsettings.json",
+              "RelativeDocumentMoniker": "BCSApp\\appsettings.json",
+              "ToolTip": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\appsettings.json",
+              "RelativeToolTip": "BCSApp\\appsettings.json",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-07T17:00:34.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FirestoreServices.cs",
+              "DocumentMoniker": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Services\\FirestoreService\\FirestoreServices.cs",
+              "RelativeDocumentMoniker": "BCSApp\\Services\\FirestoreService\\FirestoreServices.cs",
+              "ToolTip": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Services\\FirestoreService\\FirestoreServices.cs",
+              "RelativeToolTip": "BCSApp\\Services\\FirestoreService\\FirestoreServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T17:14:40.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RiskAnalysis.cshtml",
+              "DocumentMoniker": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Views\\AIAnalysis\\RiskAnalysis.cshtml",
+              "RelativeDocumentMoniker": "BCSApp\\Views\\AIAnalysis\\RiskAnalysis.cshtml",
+              "ToolTip": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Views\\AIAnalysis\\RiskAnalysis.cshtml",
+              "RelativeToolTip": "BCSApp\\Views\\AIAnalysis\\RiskAnalysis.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T10:49:33.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "browns-construction-service-firebase-adminsdk-fbsvc-b575c0fbeb.json",
+              "DocumentMoniker": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Firebase(key)\\browns-construction-service-firebase-adminsdk-fbsvc-b575c0fbeb.json",
+              "RelativeDocumentMoniker": "BCSApp\\Firebase(key)\\browns-construction-service-firebase-adminsdk-fbsvc-b575c0fbeb.json",
+              "ToolTip": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Firebase(key)\\browns-construction-service-firebase-adminsdk-fbsvc-b575c0fbeb.json",
+              "RelativeToolTip": "BCSApp\\Firebase(key)\\browns-construction-service-firebase-adminsdk-fbsvc-b575c0fbeb.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-12T12:22:49.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "BCSApp\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "BCSApp\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T14:03:36.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Program.cs",
+              "RelativeDocumentMoniker": "BCSApp\\Program.cs",
+              "ToolTip": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Program.cs",
+              "RelativeToolTip": "BCSApp\\Program.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T17:16:01.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IFirestoreSyncService.cs",
+              "DocumentMoniker": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Services\\FirestoreService\\IFirestoreSyncService.cs",
+              "RelativeDocumentMoniker": "BCSApp\\Services\\FirestoreService\\IFirestoreSyncService.cs",
+              "ToolTip": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Services\\FirestoreService\\IFirestoreSyncService.cs",
+              "RelativeToolTip": "BCSApp\\Services\\FirestoreService\\IFirestoreSyncService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T09:45:55.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProjectManagerController.cs",
+              "DocumentMoniker": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Controllers\\ProjectManagerController.cs",
+              "RelativeDocumentMoniker": "BCSApp\\Controllers\\ProjectManagerController.cs",
+              "ToolTip": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Controllers\\ProjectManagerController.cs",
+              "RelativeToolTip": "BCSApp\\Controllers\\ProjectManagerController.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAQwO0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T15:07:33.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ExternalApiService.cs",
+              "DocumentMoniker": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Services\\ExternalApi\\ExternalApiService.cs",
+              "RelativeDocumentMoniker": "BCSApp\\Services\\ExternalApi\\ExternalApiService.cs",
+              "ToolTip": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Services\\ExternalApi\\ExternalApiService.cs",
+              "RelativeToolTip": "BCSApp\\Services\\ExternalApi\\ExternalApiService.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T15:33:32.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FIRESTORE_INTEGRATION.md",
+              "DocumentMoniker": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\FIRESTORE_INTEGRATION.md",
+              "RelativeDocumentMoniker": "BCSApp\\FIRESTORE_INTEGRATION.md",
+              "ToolTip": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\FIRESTORE_INTEGRATION.md",
+              "RelativeToolTip": "BCSApp\\FIRESTORE_INTEGRATION.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-11-13T09:57:35.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20251029131552_IncreaseAuditLogColumnSizes.cs",
+              "DocumentMoniker": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Migrations\\20251029131552_IncreaseAuditLogColumnSizes.cs",
+              "RelativeDocumentMoniker": "BCSApp\\Migrations\\20251029131552_IncreaseAuditLogColumnSizes.cs",
+              "ToolTip": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Migrations\\20251029131552_IncreaseAuditLogColumnSizes.cs",
+              "RelativeToolTip": "BCSApp\\Migrations\\20251029131552_IncreaseAuditLogColumnSizes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T13:15:53.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "BCSApp\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "BCSApp\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAABYwCsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T13:13:31.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AuditLog.cs",
+              "DocumentMoniker": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Models\\AuditLog.cs",
+              "RelativeDocumentMoniker": "BCSApp\\Models\\AuditLog.cs",
+              "ToolTip": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Models\\AuditLog.cs",
+              "RelativeToolTip": "BCSApp\\Models\\AuditLog.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAYwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T13:11:10.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MaintenanceController.cs",
+              "DocumentMoniker": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Controllers\\MaintenanceController.cs",
+              "RelativeDocumentMoniker": "BCSApp\\Controllers\\MaintenanceController.cs",
+              "ToolTip": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Controllers\\MaintenanceController.cs",
+              "RelativeToolTip": "BCSApp\\Controllers\\MaintenanceController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T14:10:47.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IExternalApiService.cs",
+              "DocumentMoniker": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Services\\ExternalApi\\IExternalApiService.cs",
+              "RelativeDocumentMoniker": "BCSApp\\Services\\ExternalApi\\IExternalApiService.cs",
+              "ToolTip": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Services\\ExternalApi\\IExternalApiService.cs",
+              "RelativeToolTip": "BCSApp\\Services\\ExternalApi\\IExternalApiService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T15:34:30.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AllRequests.cshtml",
+              "DocumentMoniker": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Views\\Maintenance\\AllRequests.cshtml",
+              "RelativeDocumentMoniker": "BCSApp\\Views\\Maintenance\\AllRequests.cshtml",
+              "ToolTip": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Views\\Maintenance\\AllRequests.cshtml",
+              "RelativeToolTip": "BCSApp\\Views\\Maintenance\\AllRequests.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-09T14:15:46.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ClientRequests.cshtml",
+              "DocumentMoniker": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Views\\Maintenance\\ClientRequests.cshtml",
+              "RelativeDocumentMoniker": "BCSApp\\Views\\Maintenance\\ClientRequests.cshtml",
+              "ToolTip": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Views\\Maintenance\\ClientRequests.cshtml",
+              "RelativeToolTip": "BCSApp\\Views\\Maintenance\\ClientRequests.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-09T14:14:58.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Views\\Home\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "BCSApp\\Views\\Home\\Dashboard.cshtml",
+              "ToolTip": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Views\\Home\\Dashboard.cshtml",
+              "RelativeToolTip": "BCSApp\\Views\\Home\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-09T14:13:55.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "BCSApp\\Views\\Account\\Login.cshtml",
+              "ToolTip": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "BCSApp\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-09T14:13:29.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Views\\Maintenance\\Create.cshtml",
+              "RelativeDocumentMoniker": "BCSApp\\Views\\Maintenance\\Create.cshtml",
+              "ToolTip": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Views\\Maintenance\\Create.cshtml",
+              "RelativeToolTip": "BCSApp\\Views\\Maintenance\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-09T14:16:28.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "BCSApp\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "BCSApp\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwCIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T14:07:17.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "MaintenanceRequest.cs",
+              "DocumentMoniker": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Models\\MaintenanceRequest.cs",
+              "RelativeDocumentMoniker": "BCSApp\\Models\\MaintenanceRequest.cs",
+              "ToolTip": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Models\\MaintenanceRequest.cs",
+              "RelativeToolTip": "BCSApp\\Models\\MaintenanceRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T14:00:21.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Models\\User.cs",
+              "RelativeDocumentMoniker": "BCSApp\\Models\\User.cs",
+              "ToolTip": "D:\\BCA3\\INSY7315\\POE\\Prog7314-FinalV2-main\\BCSApp\\Models\\User.cs",
+              "RelativeToolTip": "BCSApp\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T13:59:48.139Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

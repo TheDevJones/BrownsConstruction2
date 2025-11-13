@@ -1,0 +1,146 @@
+@{
+    ViewData["Title"] = "Project Manager Dashboard";
+    var dashboardData = ViewBag.DashboardData as dynamic;
+}
+
+<div class="space-y-6">
+    <div class="bg-gradient-to-r from-brand-navy to-brand-blue rounded-xl p-6 text-white">
+        <h1 class="text-3xl font-bold mb-2">Project Manager Dashboard</h1>
+        <p class="text-blue-100">Track construction and maintenance progress</p>
+    </div>
+
+    <!-- Statistics Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-white rounded-xl p-6 shadow-lg border-l-4 border-brand-orange">
+            <div class="flex items-center justify-between">
+                <div>
+                    <p class="text-sm font-medium text-gray-600">Total Projects</p>
+                    <p class="text-3xl font-bold text-gray-900">@dashboardData?.TotalProjects</p>
+                </div>
+                <div class="w-12 h-12 bg-brand-orange bg-opacity-20 rounded-lg flex items-center justify-center">
+                    <i class="fas fa-project-diagram text-brand-orange text-xl"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-xl p-6 shadow-lg border-l-4 border-green-500">
+            <div class="flex items-center justify-between">
+                <div>
+                    <p class="text-sm font-medium text-gray-600">Active Projects</p>
+                    <p class="text-3xl font-bold text-gray-900">@dashboardData?.ActiveProjects</p>
+                </div>
+                <div class="w-12 h-12 bg-green-500 bg-opacity-20 rounded-lg flex items-center justify-center">
+                    <i class="fas fa-play-circle text-green-500 text-xl"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-xl p-6 shadow-lg border-l-4 border-blue-500">
+            <div class="flex items-center justify-between">
+                <div>
+                    <p class="text-sm font-medium text-gray-600">Maintenance Requests</p>
+                    <p class="text-3xl font-bold text-gray-900">@dashboardData?.TotalMaintenanceRequests</p>
+                </div>
+                <div class="w-12 h-12 bg-blue-500 bg-opacity-20 rounded-lg flex items-center justify-center">
+                    <i class="fas fa-tools text-blue-500 text-xl"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-xl p-6 shadow-lg border-l-4 border-red-500">
+            <div class="flex items-center justify-between">
+                <div>
+                    <p class="text-sm font-medium text-gray-600">Pending Maintenance</p>
+                    <p class="text-3xl font-bold text-gray-900">@dashboardData?.PendingMaintenanceRequests</p>
+                </div>
+                <div class="w-12 h-12 bg-red-500 bg-opacity-20 rounded-lg flex items-center justify-center">
+                    <i class="fas fa-exclamation-triangle text-red-500 text-xl"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <a asp-action="TimelineView" class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow border-2 border-transparent hover:border-brand-orange">
+            <div class="flex flex-col items-center text-center">
+                <div class="w-16 h-16 bg-brand-orange bg-opacity-20 rounded-full flex items-center justify-center mb-4">
+                    <i class="fas fa-calendar-alt text-brand-orange text-2xl"></i>
+                </div>
+                <h3 class="text-lg font-semibold text-gray-900 mb-2">Timeline View</h3>
+                <p class="text-sm text-gray-600">View project timelines</p>
+            </div>
+        </a>
+
+        <a asp-action="ContractorTracker" class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow border-2 border-transparent hover:border-brand-blue">
+            <div class="flex flex-col items-center text-center">
+                <div class="w-16 h-16 bg-brand-blue bg-opacity-20 rounded-full flex items-center justify-center mb-4">
+                    <i class="fas fa-users text-brand-blue text-2xl"></i>
+                </div>
+                <h3 class="text-lg font-semibold text-gray-900 mb-2">Contractor Tracker</h3>
+                <p class="text-sm text-gray-600">Track contractor progress</p>
+            </div>
+        </a>
+
+        <a asp-action="FileReview" class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow border-2 border-transparent hover:border-purple-500">
+            <div class="flex flex-col items-center text-center">
+                <div class="w-16 h-16 bg-purple-500 bg-opacity-20 rounded-full flex items-center justify-center mb-4">
+                    <i class="fas fa-file-check text-purple-500 text-2xl"></i>
+                </div>
+                <h3 class="text-lg font-semibold text-gray-900 mb-2">File Review</h3>
+                <p class="text-sm text-gray-600">Review and approve documents</p>
+            </div>
+        </a>
+
+        <a asp-controller="Maintenance" asp-action="AllRequests" class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow border-2 border-transparent hover:border-green-500">
+            <div class="flex flex-col items-center text-center">
+                <div class="w-16 h-16 bg-green-500 bg-opacity-20 rounded-full flex items-center justify-center mb-4">
+                    <i class="fas fa-tools text-green-500 text-2xl"></i>
+                </div>
+                <h3 class="text-lg font-semibold text-gray-900 mb-2">All Maintenance</h3>
+                <p class="text-sm text-gray-600">View all maintenance requests</p>
+            </div>
+        </a>
+    </div>
+
+    <!-- Recent Activity -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="bg-white rounded-xl shadow-lg p-6">
+            <h3 class="text-lg font-semibold text-gray-900 mb-4">Recent Projects</h3>
+            <div class="space-y-3">
+                @foreach (var project in dashboardData?.RecentProjects as List<Project> ?? new List<Project>())
+                {
+                    <div class="flex items-center justify-between p-3 bg-gray-50 rounded-lg">
+                        <div>
+                            <p class="font-medium text-gray-900">@project.Name</p>
+                            <p class="text-sm text-gray-600">@project.Location</p>
+                        </div>
+                        <span class="px-2 py-1 text-xs font-medium rounded-full @(project.Status == "In Progress" ? "bg-green-100 text-green-800" : "bg-blue-100 text-blue-800")">
+                            @project.Status
+                        </span>
+                    </div>
+                }
+            </div>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-lg p-6">
+            <h3 class="text-lg font-semibold text-gray-900 mb-4">Recent Maintenance Requests</h3>
+            <div class="space-y-3">
+                @foreach (var request in dashboardData?.RecentMaintenanceRequests as List<MaintenanceRequest> ?? new List<MaintenanceRequest>())
+                {
+                    <div class="flex items-center justify-between p-3 bg-gray-50 rounded-lg">
+                        <div>
+                            <p class="font-medium text-gray-900">@request.Title</p>
+                            <p class="text-sm text-gray-600">@request.Location</p>
+                        </div>
+                        <span class="px-2 py-1 text-xs font-medium rounded-full @(request.Priority == "High" ? "bg-red-100 text-red-800" : "bg-yellow-100 text-yellow-800")">
+                            @request.Priority
+                        </span>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</div>
+
+

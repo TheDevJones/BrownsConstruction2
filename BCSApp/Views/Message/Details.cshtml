@@ -1,0 +1,106 @@
+@model Message
+@using Microsoft.AspNetCore.Identity
+@inject UserManager<ApplicationUser> UserManager
+@{
+    ViewData["Title"] = "Message Details";
+    var userRole = "";
+    if (User.Identity?.IsAuthenticated == true)
+    {
+        var user = await UserManager.GetUserAsync(User);
+        userRole = user?.Role ?? "";
+    }
+}
+
+<div class="max-w-4xl mx-auto">
+    <div class="bg-gradient-to-r from-brand-navy to-brand-blue rounded-xl p-6 text-white mb-6">
+        <div class="flex items-center justify-between">
+            <div>
+                <h1 class="text-3xl font-bold mb-2">Message Details</h1>
+                <p class="text-blue-100">View message information</p>
+            </div>
+            <a asp-action="Index" class="px-4 py-2 bg-white bg-opacity-20 rounded-lg hover:bg-opacity-30 transition-colors">
+                <i class="fas fa-arrow-left mr-2"></i> Back to Inbox
+            </a>
+        </div>
+    </div>
+
+    <div class="bg-white rounded-xl shadow-lg p-6 space-y-6">
+        <!-- Message Information -->
+        <div>
+            <h2 class="text-xl font-semibold text-gray-900 mb-4">Message Information</h2>
+            <dl class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div>
+                    <dt class="text-sm font-medium text-gray-500">Subject</dt>
+                    <dd class="mt-1 text-lg font-semibold text-gray-900">@Model.Subject</dd>
+                </div>
+                <div>
+                    <dt class="text-sm font-medium text-gray-500">Status</dt>
+                    <dd class="mt-1">
+                        @if (Model.IsRead)
+                        {
+                            <span class="px-2 py-1 text-xs font-semibold rounded-full bg-green-100 text-green-800">
+                                <i class="fas fa-check-circle mr-1"></i> Read
+                            </span>
+                        }
+                        else
+                        {
+                            <span class="px-2 py-1 text-xs font-semibold rounded-full bg-yellow-100 text-yellow-800">
+                                <i class="fas fa-envelope mr-1"></i> Unread
+                            </span>
+                        }
+                    </dd>
+                </div>
+                <div>
+                    <dt class="text-sm font-medium text-gray-500">From</dt>
+                    <dd class="mt-1 text-sm text-gray-900">@Model.Sender?.FirstName @Model.Sender?.LastName (@Model.Sender?.Email)</dd>
+                </div>
+                <div>
+                    <dt class="text-sm font-medium text-gray-500">To</dt>
+                    <dd class="mt-1 text-sm text-gray-900">@Model.Recipient?.FirstName @Model.Recipient?.LastName (@Model.Recipient?.Email)</dd>
+                </div>
+                <div>
+                    <dt class="text-sm font-medium text-gray-500">Sent At</dt>
+                    <dd class="mt-1 text-sm text-gray-900">@Model.CreatedAt.ToString("MMMM dd, yyyy 'at' HH:mm")</dd>
+                </div>
+                @if (Model.IsRead && Model.ReadAt.HasValue)
+                {
+                    <div>
+                        <dt class="text-sm font-medium text-gray-500">Read At</dt>
+                        <dd class="mt-1 text-sm text-gray-900">@Model.ReadAt.Value.ToString("MMMM dd, yyyy 'at' HH:mm")</dd>
+                    </div>
+                }
+            </dl>
+        </div>
+
+        <!-- Message Content -->
+        <div>
+            <h3 class="text-lg font-semibold text-gray-900 mb-2">Message</h3>
+            <div class="bg-gray-50 rounded-lg p-4">
+                <p class="text-sm text-gray-700 whitespace-pre-wrap">@Model.Content</p>
+            </div>
+        </div>
+
+        <!-- Actions -->
+        <div class="flex items-center justify-end space-x-4 pt-4 border-t">
+            @if (!Model.IsRead && userRole != "Admin")
+            {
+                <form asp-action="MarkAsRead" asp-route-id="@Model.Id" method="post" class="inline">
+                    @Html.AntiForgeryToken()
+                    <button type="submit" class="px-6 py-2 bg-green-600 text-white rounded-md hover:bg-green-700 transition-colors">
+                        <i class="fas fa-check mr-2"></i> Mark as Read
+                    </button>
+                </form>
+            }
+            <a asp-action="Index" class="px-6 py-2 border border-gray-300 rounded-md text-gray-700 hover:bg-gray-50 transition-colors">
+                Back to Inbox
+            </a>
+            @if (userRole == "Admin" || userRole == "ProjectManager")
+            {
+                <a asp-action="Create" class="px-6 py-2 bg-brand-blue text-white rounded-md hover:bg-blue-600 transition-colors">
+                    <i class="fas fa-reply mr-2"></i> Reply
+                </a>
+            }
+        </div>
+    </div>
+</div>
+

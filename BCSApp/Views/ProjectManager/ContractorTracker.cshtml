@@ -1,0 +1,70 @@
+@{
+    ViewData["Title"] = "Contractor Tracker";
+    var contractorData = ViewBag.ContractorData as List<dynamic>;
+}
+
+<div class="space-y-6">
+    <div class="bg-gradient-to-r from-brand-navy to-brand-blue rounded-xl p-6 text-white">
+        <h1 class="text-3xl font-bold mb-2">Contractor Tracker</h1>
+        <p class="text-blue-100">Monitor contractor performance and assignments</p>
+    </div>
+
+    <div class="bg-white rounded-xl shadow-lg p-6">
+        @if (contractorData != null && contractorData.Any())
+        {
+            <div class="overflow-x-auto">
+                <table class="min-w-full divide-y divide-gray-200">
+                    <thead class="bg-gray-50">
+                        <tr>
+                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase">Contractor</th>
+                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase">Email</th>
+                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase">Assigned Tasks</th>
+                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase">Completed</th>
+                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase">Maintenance</th>
+                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase">Completion Rate</th>
+                        </tr>
+                    </thead>
+                    <tbody class="bg-white divide-y divide-gray-200">
+                        @foreach (var data in contractorData)
+                        {
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm font-medium">
+                                    @data.Contractor.FirstName @data.Contractor.LastName
+                                </td>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-600">
+                                    @data.Contractor.Email
+                                </td>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm">
+                                    @data.AssignedTasks
+                                </td>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm">
+                                    @data.CompletedTasks
+                                </td>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm">
+                                    @data.AssignedMaintenance
+                                </td>
+                                <td class="px-6 py-4 whitespace-nowrap">
+                                    <div class="flex items-center">
+                                        <div class="w-24 bg-gray-200 rounded-full h-2 mr-2">
+                                            <div class="bg-green-500 h-2 rounded-full" style="width: @data.CompletionRate%"></div>
+                                        </div>
+                                        <span class="text-sm text-gray-700">@data.CompletionRate.ToString("F1")%</span>
+                                    </div>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        }
+        else
+        {
+            <div class="text-center py-12">
+                <i class="fas fa-users text-gray-400 text-4xl mb-4"></i>
+                <p class="text-gray-600">No contractors found.</p>
+            </div>
+        }
+    </div>
+</div>
+
+

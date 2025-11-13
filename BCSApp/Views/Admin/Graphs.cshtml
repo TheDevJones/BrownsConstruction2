@@ -1,0 +1,198 @@
+@{
+    ViewData["Title"] = "Graphs";
+    var stats = ViewBag.Stats as dynamic;
+}
+
+<div class="space-y-6">
+    <div class="bg-gradient-to-r from-brand-navy to-brand-blue rounded-xl p-6 text-white">
+        <h1 class="text-3xl font-bold mb-2">Graphs & Analytics</h1>
+        <p class="text-blue-100">Visual analytics and insights</p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="bg-white rounded-xl p-6 shadow-lg overflow-hidden">
+            <h3 class="text-lg font-semibold text-gray-900 mb-4">Users by Role</h3>
+            <div class="relative h-64 w-full overflow-hidden">
+                <canvas id="usersByRoleChart" style="max-width: 100%; max-height: 100%;"></canvas>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-xl p-6 shadow-lg overflow-hidden">
+            <h3 class="text-lg font-semibold text-gray-900 mb-4">Projects by Status</h3>
+            <div class="relative h-64 w-full overflow-hidden">
+                <canvas id="projectsByStatusChart" style="max-width: 100%; max-height: 100%;"></canvas>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-xl p-6 shadow-lg overflow-hidden">
+            <h3 class="text-lg font-semibold text-gray-900 mb-4">Maintenance by Status</h3>
+            <div class="relative h-64 w-full overflow-hidden">
+                <canvas id="maintenanceByStatusChart" style="max-width: 100%; max-height: 100%;"></canvas>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-xl p-6 shadow-lg overflow-hidden">
+            <h3 class="text-lg font-semibold text-gray-900 mb-4">Maintenance by Priority</h3>
+            <div class="relative h-64 w-full overflow-hidden">
+                <canvas id="maintenanceByPriorityChart" style="max-width: 100%; max-height: 100%;"></canvas>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-xl p-6 shadow-lg overflow-hidden">
+            <h3 class="text-lg font-semibold text-gray-900 mb-4">Tasks by Status</h3>
+            <div class="relative h-64 w-full overflow-hidden">
+                <canvas id="tasksByStatusChart" style="max-width: 100%; max-height: 100%;"></canvas>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Users by Role Chart
+            const usersByRoleData = @Html.Raw(Json.Serialize(stats?.UsersByRole));
+            if (usersByRoleData) {
+                const ctx1 = document.getElementById('usersByRoleChart').getContext('2d');
+                new Chart(ctx1, {
+                    type: 'doughnut',
+                    data: {
+                        labels: usersByRoleData.map(u => u.role),
+                        datasets: [{
+                            data: usersByRoleData.map(u => u.count),
+                            backgroundColor: ['#FF6B35', '#3B82F6', '#10B981', '#F59E0B', '#8B5CF6']
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: true,
+                        aspectRatio: 2,
+                        plugins: {
+                            legend: {
+                                position: 'bottom'
+                            }
+                        }
+                    }
+                });
+            }
+
+            // Projects by Status Chart
+            const projectsByStatusData = @Html.Raw(Json.Serialize(stats?.ProjectsByStatus));
+            if (projectsByStatusData) {
+                const ctx2 = document.getElementById('projectsByStatusChart').getContext('2d');
+                new Chart(ctx2, {
+                    type: 'bar',
+                    data: {
+                        labels: projectsByStatusData.map(p => p.status),
+                        datasets: [{
+                            label: 'Projects',
+                            data: projectsByStatusData.map(p => p.count),
+                            backgroundColor: '#3B82F6'
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: true,
+                        aspectRatio: 2,
+                        plugins: {
+                            legend: {
+                                display: false
+                            }
+                        },
+                        scales: {
+                            y: {
+                                beginAtZero: true
+                            }
+                        }
+                    }
+                });
+            }
+
+            // Maintenance by Status Chart
+            const maintenanceByStatusData = @Html.Raw(Json.Serialize(stats?.MaintenanceByStatus));
+            if (maintenanceByStatusData) {
+                const ctx3 = document.getElementById('maintenanceByStatusChart').getContext('2d');
+                new Chart(ctx3, {
+                    type: 'pie',
+                    data: {
+                        labels: maintenanceByStatusData.map(m => m.status),
+                        datasets: [{
+                            data: maintenanceByStatusData.map(m => m.count),
+                            backgroundColor: ['#10B981', '#F59E0B', '#EF4444', '#3B82F6']
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: true,
+                        aspectRatio: 2,
+                        plugins: {
+                            legend: {
+                                position: 'bottom'
+                            }
+                        }
+                    }
+                });
+            }
+
+            // Maintenance by Priority Chart
+            const maintenanceByPriorityData = @Html.Raw(Json.Serialize(stats?.MaintenanceByPriority));
+            if (maintenanceByPriorityData) {
+                const ctx4 = document.getElementById('maintenanceByPriorityChart').getContext('2d');
+                new Chart(ctx4, {
+                    type: 'bar',
+                    data: {
+                        labels: maintenanceByPriorityData.map(m => m.priority),
+                        datasets: [{
+                            label: 'Maintenance Requests',
+                            data: maintenanceByPriorityData.map(m => m.count),
+                            backgroundColor: ['#EF4444', '#F59E0B', '#10B981']
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: true,
+                        aspectRatio: 2,
+                        plugins: {
+                            legend: {
+                                display: false
+                            }
+                        },
+                        scales: {
+                            y: {
+                                beginAtZero: true
+                            }
+                        }
+                    }
+                });
+            }
+
+            // Tasks by Status Chart
+            const tasksByStatusData = @Html.Raw(Json.Serialize(stats?.TasksByStatus));
+            if (tasksByStatusData) {
+                const ctx5 = document.getElementById('tasksByStatusChart').getContext('2d');
+                new Chart(ctx5, {
+                    type: 'doughnut',
+                    data: {
+                        labels: tasksByStatusData.map(t => t.status),
+                        datasets: [{
+                            data: tasksByStatusData.map(t => t.count),
+                            backgroundColor: ['#10B981', '#3B82F6', '#F59E0B', '#EF4444']
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: true,
+                        aspectRatio: 2,
+                        plugins: {
+                            legend: {
+                                position: 'bottom'
+                            }
+                        }
+                    }
+                });
+            }
+        });
+    </script>
+}
+
+

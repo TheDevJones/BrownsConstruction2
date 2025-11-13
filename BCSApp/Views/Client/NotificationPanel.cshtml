@@ -1,0 +1,58 @@
+@model List<Notification>
+@{
+    ViewData["Title"] = "Notification Panel";
+}
+
+<div class="space-y-6">
+    <div class="bg-gradient-to-r from-brand-navy to-brand-blue rounded-xl p-6 text-white">
+        <h1 class="text-3xl font-bold mb-2">Notification Panel</h1>
+        <p class="text-blue-100">View all your notifications</p>
+    </div>
+
+    <div class="bg-white rounded-xl shadow-lg p-6">
+        @if (Model != null && Model.Any())
+        {
+            <div class="space-y-4">
+                @foreach (var notification in Model)
+                {
+                    <div class="flex items-start justify-between p-4 border rounded-lg @(notification.Status == "Pending" ? "bg-blue-50 border-blue-200" : "bg-gray-50 border-gray-200")">
+                        <div class="flex-1">
+                            <div class="flex items-center space-x-2 mb-2">
+                                <h3 class="font-semibold text-gray-900">@notification.Title</h3>
+                                @if (notification.Status == "Pending")
+                                {
+                                    <span class="px-2 py-1 text-xs font-semibold rounded-full bg-blue-100 text-blue-800">New</span>
+                                }
+                            </div>
+                            <p class="text-sm text-gray-600 mb-2">@notification.Message</p>
+                            <p class="text-xs text-gray-500">@notification.CreatedAt.ToString("MMM dd, yyyy HH:mm")</p>
+                        </div>
+                        <div class="ml-4">
+                            @if (notification.Status == "Pending")
+                            {
+                                <form method="post" asp-action="MarkNotificationRead" asp-route-id="@notification.Id" class="inline">
+                                    <button type="submit" class="text-blue-600 hover:text-blue-700 text-sm">
+                                        <i class="fas fa-check mr-1"></i> Mark Read
+                                    </button>
+                                </form>
+                            }
+                            else
+                            {
+                                <span class="text-xs text-gray-500">Read</span>
+                            }
+                        </div>
+                    </div>
+                }
+            </div>
+        }
+        else
+        {
+            <div class="text-center py-12">
+                <i class="fas fa-bell text-gray-400 text-4xl mb-4"></i>
+                <p class="text-gray-600">No notifications.</p>
+            </div>
+        }
+    </div>
+</div>
+
+

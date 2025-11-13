@@ -1,0 +1,116 @@
+@{
+    ViewData["Title"] = "Contractor Dashboard";
+    var dashboardData = ViewBag.DashboardData as dynamic;
+}
+
+<div class="space-y-6">
+    <div class="bg-gradient-to-r from-brand-navy to-brand-blue rounded-xl p-6 text-white">
+        <h1 class="text-3xl font-bold mb-2">Contractor Dashboard</h1>
+        <p class="text-blue-100">View your tasks and update status</p>
+    </div>
+
+    <!-- Statistics Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-white rounded-xl p-6 shadow-lg border-l-4 border-brand-orange">
+            <div class="flex items-center justify-between">
+                <div>
+                    <p class="text-sm font-medium text-gray-600">Assigned Tasks</p>
+                    <p class="text-3xl font-bold text-gray-900">@dashboardData?.AssignedTasks</p>
+                </div>
+                <div class="w-12 h-12 bg-brand-orange bg-opacity-20 rounded-lg flex items-center justify-center">
+                    <i class="fas fa-tasks text-brand-orange text-xl"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-xl p-6 shadow-lg border-l-4 border-green-500">
+            <div class="flex items-center justify-between">
+                <div>
+                    <p class="text-sm font-medium text-gray-600">Completed Tasks</p>
+                    <p class="text-3xl font-bold text-gray-900">@dashboardData?.CompletedTasks</p>
+                </div>
+                <div class="w-12 h-12 bg-green-500 bg-opacity-20 rounded-lg flex items-center justify-center">
+                    <i class="fas fa-check-circle text-green-500 text-xl"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-xl p-6 shadow-lg border-l-4 border-blue-500">
+            <div class="flex items-center justify-between">
+                <div>
+                    <p class="text-sm font-medium text-gray-600">Pending Tasks</p>
+                    <p class="text-3xl font-bold text-gray-900">@dashboardData?.PendingTasks</p>
+                </div>
+                <div class="w-12 h-12 bg-blue-500 bg-opacity-20 rounded-lg flex items-center justify-center">
+                    <i class="fas fa-clock text-blue-500 text-xl"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-xl p-6 shadow-lg border-l-4 border-purple-500">
+            <div class="flex items-center justify-between">
+                <div>
+                    <p class="text-sm font-medium text-gray-600">Maintenance</p>
+                    <p class="text-3xl font-bold text-gray-900">@dashboardData?.AssignedMaintenance</p>
+                </div>
+                <div class="w-12 h-12 bg-purple-500 bg-opacity-20 rounded-lg flex items-center justify-center">
+                    <i class="fas fa-tools text-purple-500 text-xl"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <a asp-action="TaskList" class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow border-2 border-transparent hover:border-brand-orange">
+            <div class="flex flex-col items-center text-center">
+                <div class="w-16 h-16 bg-brand-orange bg-opacity-20 rounded-full flex items-center justify-center mb-4">
+                    <i class="fas fa-list-check text-brand-orange text-2xl"></i>
+                </div>
+                <h3 class="text-lg font-semibold text-gray-900 mb-2">Task List</h3>
+                <p class="text-sm text-gray-600">View all assigned tasks</p>
+            </div>
+        </a>
+
+        <a asp-action="UploadCenter" class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow border-2 border-transparent hover:border-brand-blue">
+            <div class="flex flex-col items-center text-center">
+                <div class="w-16 h-16 bg-brand-blue bg-opacity-20 rounded-full flex items-center justify-center mb-4">
+                    <i class="fas fa-cloud-upload-alt text-brand-blue text-2xl"></i>
+                </div>
+                <h3 class="text-lg font-semibold text-gray-900 mb-2">Upload Center</h3>
+                <p class="text-sm text-gray-600">Upload photos and reports</p>
+            </div>
+        </a>
+
+        <a asp-controller="Report" asp-action="Create" class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow border-2 border-transparent hover:border-green-500">
+            <div class="flex flex-col items-center text-center">
+                <div class="w-16 h-16 bg-green-500 bg-opacity-20 rounded-full flex items-center justify-center mb-4">
+                    <i class="fas fa-file-alt text-green-500 text-2xl"></i>
+                </div>
+                <h3 class="text-lg font-semibold text-gray-900 mb-2">Completion Report</h3>
+                <p class="text-sm text-gray-600">Submit completion reports</p>
+            </div>
+        </a>
+    </div>
+
+    <!-- Recent Tasks -->
+    <div class="bg-white rounded-xl shadow-lg p-6">
+        <h3 class="text-lg font-semibold text-gray-900 mb-4">Recent Tasks</h3>
+        <div class="space-y-3">
+            @foreach (var task in dashboardData?.RecentTasks as List<BCSApp.Models.Task> ?? new List<BCSApp.Models.Task>())
+            {
+                <div class="flex items-center justify-between p-3 bg-gray-50 rounded-lg">
+                    <div>
+                        <p class="font-medium text-gray-900">@task.Title</p>
+                        <p class="text-sm text-gray-600">Due: @task.DueDate.ToString("MMM dd, yyyy")</p>
+                    </div>
+                    <span class="px-2 py-1 text-xs font-medium rounded-full @(task.Status == "Completed" ? "bg-green-100 text-green-800" : "bg-yellow-100 text-yellow-800")">
+                        @task.Status
+                    </span>
+                </div>
+            }
+        </div>
+    </div>
+</div>
+
+

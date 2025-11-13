@@ -1,0 +1,147 @@
+@model BCSApp.Models.Report
+@{
+    ViewData["Title"] = "Report Details";
+}
+
+<div class="max-w-4xl mx-auto">
+    <div class="bg-gradient-to-r from-brand-navy to-brand-blue rounded-xl p-6 text-white mb-6">
+        <div class="flex items-center justify-between">
+            <div>
+                <h1 class="text-3xl font-bold mb-2">Report Details</h1>
+                <p class="text-blue-100">View report information</p>
+            </div>
+            <a asp-action="Index" class="px-4 py-2 bg-white bg-opacity-20 rounded-lg hover:bg-opacity-30 transition-colors">
+                <i class="fas fa-arrow-left mr-2"></i> Back to Reports
+            </a>
+        </div>
+    </div>
+
+    <div class="bg-white rounded-xl shadow-lg p-6 space-y-6">
+        <!-- Report Information -->
+        <div>
+            <h2 class="text-xl font-semibold text-gray-900 mb-4">Report Information</h2>
+            <dl class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div>
+                    <dt class="text-sm font-medium text-gray-500">Title</dt>
+                    <dd class="mt-1 text-sm text-gray-900">@Model.Title</dd>
+                </div>
+                <div>
+                    <dt class="text-sm font-medium text-gray-500">Status</dt>
+                    <dd class="mt-1">
+                        @{
+                            var statusColor = Model.Status switch
+                            {
+                                "Draft" => "bg-gray-100 text-gray-800",
+                                "Submitted" => "bg-blue-100 text-blue-800",
+                                "Approved" => "bg-green-100 text-green-800",
+                                "Rejected" => "bg-red-100 text-red-800",
+                                _ => "bg-gray-100 text-gray-800"
+                            };
+                        }
+                        <span class="px-2 py-1 text-xs font-semibold rounded-full @statusColor">
+                            @Model.Status
+                        </span>
+                    </dd>
+                </div>
+                <div>
+                    <dt class="text-sm font-medium text-gray-500">Created At</dt>
+                    <dd class="mt-1 text-sm text-gray-900">@Model.CreatedAt.ToString("MMMM dd, yyyy 'at' HH:mm")</dd>
+                </div>
+                @if (Model.SubmittedAt.HasValue)
+                {
+                    <div>
+                        <dt class="text-sm font-medium text-gray-500">Submitted At</dt>
+                        <dd class="mt-1 text-sm text-gray-900">@Model.SubmittedAt.Value.ToString("MMMM dd, yyyy 'at' HH:mm")</dd>
+                    </div>
+                }
+            </dl>
+        </div>
+
+        <!-- Description -->
+        <div>
+            <h3 class="text-lg font-semibold text-gray-900 mb-2">Description</h3>
+            <div class="bg-gray-50 rounded-lg p-4">
+                <p class="text-sm text-gray-700 whitespace-pre-wrap">@Model.Description</p>
+            </div>
+        </div>
+
+        <!-- Maintenance Request Information -->
+        @if (Model.MaintenanceRequest != null)
+        {
+            <div>
+                <h3 class="text-lg font-semibold text-gray-900 mb-4">Related Maintenance Request</h3>
+                <div class="bg-blue-50 rounded-lg p-4">
+                    <dl class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <dt class="text-sm font-medium text-gray-500">Title</dt>
+                            <dd class="mt-1 text-sm text-gray-900">@Model.MaintenanceRequest.Title</dd>
+                        </div>
+                        <div>
+                            <dt class="text-sm font-medium text-gray-500">Location</dt>
+                            <dd class="mt-1 text-sm text-gray-900">@Model.MaintenanceRequest.Location</dd>
+                        </div>
+                        <div>
+                            <dt class="text-sm font-medium text-gray-500">Status</dt>
+                            <dd class="mt-1 text-sm text-gray-900">@Model.MaintenanceRequest.Status</dd>
+                        </div>
+                        <div>
+                            <dt class="text-sm font-medium text-gray-500">Priority</dt>
+                            <dd class="mt-1 text-sm text-gray-900">@Model.MaintenanceRequest.Priority</dd>
+                        </div>
+                        @if (Model.MaintenanceRequest.Client != null)
+                        {
+                            <div>
+                                <dt class="text-sm font-medium text-gray-500">Client</dt>
+                                <dd class="mt-1 text-sm text-gray-900">@Model.MaintenanceRequest.Client.FirstName @Model.MaintenanceRequest.Client.LastName</dd>
+                            </div>
+                        }
+                    </dl>
+                    <div class="mt-4">
+                        <a asp-controller="Maintenance" asp-action="Details" asp-route-id="@Model.MaintenanceRequest.Id" class="text-brand-blue hover:text-blue-600 text-sm">
+                            <i class="fas fa-external-link-alt mr-1"></i> View Maintenance Request Details
+                        </a>
+                    </div>
+                </div>
+            </div>
+        }
+
+        <!-- File Attachment -->
+        @if (!string.IsNullOrEmpty(Model.FilePath))
+        {
+            <div>
+                <h3 class="text-lg font-semibold text-gray-900 mb-2">Attached File</h3>
+                <div class="bg-gray-50 rounded-lg p-4">
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center">
+                            <i class="fas fa-file-alt text-gray-400 text-2xl mr-3"></i>
+                            <div>
+                                <p class="text-sm font-medium text-gray-900">@Model.FileName</p>
+                                <p class="text-xs text-gray-500">File attached</p>
+                            </div>
+                        </div>
+                        <a href="@Model.FilePath" target="_blank" class="px-4 py-2 bg-brand-blue text-white rounded-md hover:bg-blue-600 transition-colors">
+                            <i class="fas fa-download mr-2"></i> Download
+                        </a>
+                    </div>
+                </div>
+            </div>
+        }
+
+        <!-- Actions -->
+        <div class="flex items-center justify-end space-x-4 pt-4 border-t">
+            @if (Model.Status == "Draft")
+            {
+                <form asp-action="Submit" asp-route-id="@Model.Id" method="post" class="inline">
+                    @Html.AntiForgeryToken()
+                    <button type="submit" class="px-6 py-2 bg-green-600 text-white rounded-md hover:bg-green-700 transition-colors" onclick="return confirm('Are you sure you want to submit this report? Once submitted, you cannot edit it.');">
+                        <i class="fas fa-paper-plane mr-2"></i> Submit Report
+                    </button>
+                </form>
+            }
+            <a asp-action="Index" class="px-6 py-2 border border-gray-300 rounded-md text-gray-700 hover:bg-gray-50 transition-colors">
+                Back to List
+            </a>
+        </div>
+    </div>
+</div>
+
